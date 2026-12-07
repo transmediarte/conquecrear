@@ -67,6 +67,20 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#1FD16B">
   <script type="application/ld+json" set:html={jsonld} />
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="594dedd5-1c04-4807-9d0e-20782203931f" data-domains="conquecrear.com"></script>
+  <script is:inline>
+    // Clics en enlaces externos: los de afiliado (rel="sponsored") se cuentan aparte.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="http"]');
+      if (!a || a.hostname === location.hostname || !window.umami) return;
+      var afiliado = /sponsored/.test(a.getAttribute('rel') || '');
+      window.umami.track(afiliado ? 'clic-afiliado' : 'clic-externo', {
+        destino: a.hostname,
+        herramienta: a.dataset.herramienta || '',
+        pagina: location.pathname
+      });
+    });
+  </script>
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>

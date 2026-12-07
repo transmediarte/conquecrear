@@ -112,7 +112,13 @@ import Base from '../../layouts/Base.astro';
         pon('r-mes', eur.format(facturacion / 12));
         pon('r-horas', num.format(horas) + ' h');
       }
-      ids.forEach(function (id) { document.getElementById(id).addEventListener('input', calcular); });
+      var usada = false;
+      ids.forEach(function (id) {
+        document.getElementById(id).addEventListener('input', function () {
+          calcular();
+          if (!usada && window.umami) { usada = true; window.umami.track('calculadora-tarifa'); }
+        });
+      });
       calcular();
     })();
   </script>
