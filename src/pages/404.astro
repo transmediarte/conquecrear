@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base titulo="Página no encontrada">
+  <section class="contenedor seccion" style="display:flex; flex-direction:column; gap:20px; align-items:flex-start">
+    <span aria-hidden="true" style="font-family:var(--display); font-weight:800; font-size:140px; line-height:1; color:var(--verde)">¿</span>
+    <h1 style="font-weight:800; font-size:clamp(40px, 6vw, 60px)">Esta página no existe</h1>
+    <p style="margin:0; font-size:19px; color:var(--gris)">Puede que la hayamos movido o que el enlace tenga un error.</p>
+    <a class="boton boton-verde" href="/">Volver al inicio</a>
+  </section>
+</Base>

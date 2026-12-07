@@ -1,0 +1,39 @@
+---
+import Base from '../../../layouts/Base.astro';
+import TarjetaArticulo from '../../../components/TarjetaArticulo.astro';
+import { fases } from '../../../data/fases.js';
+import { articulos } from '../../../data/articulos.js';
+
+export function getStaticPaths() {
+  return fases.flatMap((f) => f.subcategorias.map((s) => ({ params: { fase: f.slug, sub: s.slug }, props: { fase: f, sub: s } })));
+}
+
+const { fase, sub } = Astro.props;
+const lista = articulos.filter((a) => a.fase === fase.slug && a.subcategoria === sub.slug);
+const otras = fase.subcategorias.filter((s) => s.slug !== sub.slug);
+---
+<Base titulo={`${sub.nombre}`} descripcion={sub.descripcion} faseActiva={fase.slug}>
+  <section style={`background:${fase.suave}; border-bottom:2px solid var(--tinta)`}>
+    <div class="contenedor" style="padding-top:48px; padding-bottom:48px; display:flex; flex-direction:column; gap:16px">
+      <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> / <a href={`/${fase.slug}/`}>{fase.nombre}</a> / {sub.nombre}</nav>
+      <span class="etiqueta" style={`align-self:flex-start; background:${fase.color}`}>{fase.nombre}</span>
+      <h1 style="font-weight:800; font-size:clamp(44px, 7vw, 72px); line-height:1; letter-spacing:-0.03em">{sub.nombre}</h1>
+      <p style="margin:0; font-size:19px; max-width:620px; color:var(--gris)">{sub.descripcion}</p>
+    </div>
+  </section>
+
+  <section class="contenedor seccion">
+    {lista.length > 0
+      ? <div class="rejilla" style="grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:24px">{lista.map((a) => <TarjetaArticulo articulo={a} />)}</div>
+      : <div class="vacio">Todavía no hay artículos en {sub.nombre}. Estamos probando las herramientas antes de recomendarlas.</div>}
+  </section>
+
+  {otras.length > 0 && (
+    <section class="contenedor" style="padding-bottom:40px">
+      <h2 style="font-weight:800; font-size:28px; margin-bottom:16px">Más en {fase.nombre}</h2>
+      <div style="display:flex; flex-wrap:wrap; gap:12px">
+        {otras.map((s) => <a class="boton boton-borde" href={`/${fase.slug}/${s.slug}/`}>{s.nombre}</a>)}
+      </div>
+    </section>
+  )}
+</Base>

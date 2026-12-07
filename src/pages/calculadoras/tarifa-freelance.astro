@@ -1,0 +1,119 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base titulo="Calculadora de tarifa freelance para creativos" descripcion="Calcula cuánto cobrar por hora como diseñador, ilustrador o creativo freelance en España, con tus gastos, la cuota de autónomo y el IRPF." faseActiva="calculadoras">
+  <section style="background:var(--lavanda); border-bottom:2px solid var(--tinta)">
+    <div class="contenedor" style="padding-top:48px; padding-bottom:48px; display:flex; flex-direction:column; gap:16px">
+      <nav class="migas" aria-label="Ruta" style="color:var(--tinta)"><a href="/" style="color:var(--tinta)">Inicio</a> / <a href="/calculadoras/" style="color:var(--tinta)">Calculadoras</a> / Tarifa freelance</nav>
+      <h1 style="font-weight:800; font-size:clamp(40px, 6.5vw, 68px); line-height:1; letter-spacing:-0.03em"><span aria-hidden="true">¿</span>Cuánto cobro?</h1>
+      <p style="margin:0; font-size:19px; max-width:640px">Calcula tu tarifa por hora a partir de lo que quieres ganar de verdad, tus gastos, la cuota de autónomo y los impuestos.</p>
+    </div>
+  </section>
+
+  <section class="contenedor seccion" style="display:flex; flex-wrap:wrap; gap:32px; align-items:flex-start">
+    <form id="calc" style="flex:1 1 460px; min-width:0; display:flex; flex-direction:column; gap:20px; padding:clamp(24px, 4vw, 36px); border-radius:28px; background:#fff; border:2px solid var(--tinta)" onsubmit="return false">
+      <h2 style="font-weight:800; font-size:28px">Tus datos</h2>
+
+      <div class="campo">
+        <label for="neto">¿Cuánto quieres ganar limpio al año?</label>
+        <span class="ayuda" id="ayuda-neto">Lo que te queda después de pagar impuestos, cuota y gastos.</span>
+        <div class="entrada"><input id="neto" type="number" inputmode="decimal" min="0" step="500" value="24000" aria-describedby="ayuda-neto"><span>€</span></div>
+      </div>
+
+      <div class="campo">
+        <label for="gastos">Gastos del negocio al año</label>
+        <span class="ayuda" id="ayuda-gastos">Software, equipo, hosting, formación, gestoría, coworking…</span>
+        <div class="entrada"><input id="gastos" type="number" inputmode="decimal" min="0" step="100" value="3000" aria-describedby="ayuda-gastos"><span>€</span></div>
+      </div>
+
+      <div class="campo">
+        <label for="cuota">Cuota mensual de autónomo</label>
+        <span class="ayuda" id="ayuda-cuota">Depende de tus rendimientos. Consulta tu tramo en la Seguridad Social; el valor de ejemplo es orientativo.</span>
+        <div class="entrada"><input id="cuota" type="number" inputmode="decimal" min="0" step="10" value="300" aria-describedby="ayuda-cuota"><span>€/mes</span></div>
+      </div>
+
+      <div class="campo">
+        <label for="irpf">Tipo de IRPF efectivo estimado</label>
+        <span class="ayuda" id="ayuda-irpf">El porcentaje medio que acabas pagando en la renta sobre tu rendimiento. Si no lo sabes, pregunta a tu gestoría.</span>
+        <div class="entrada"><input id="irpf" type="number" inputmode="decimal" min="0" max="60" step="1" value="18" aria-describedby="ayuda-irpf"><span>%</span></div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:20px">
+        <div class="campo">
+          <label for="horas">Horas facturables por semana</label>
+          <span class="ayuda" id="ayuda-horas">Solo las que cobras: no cuentes correos ni administración.</span>
+          <div class="entrada"><input id="horas" type="number" inputmode="decimal" min="1" max="80" step="1" value="25" aria-describedby="ayuda-horas"><span>h</span></div>
+        </div>
+        <div class="campo">
+          <label for="semanas">Semanas de trabajo al año</label>
+          <span class="ayuda" id="ayuda-semanas">Descuenta vacaciones, festivos y bajas.</span>
+          <div class="entrada"><input id="semanas" type="number" inputmode="decimal" min="1" max="52" step="1" value="44" aria-describedby="ayuda-semanas"><span>sem.</span></div>
+        </div>
+      </div>
+    </form>
+
+    <aside style="flex:1 1 340px; min-width:0; position:sticky; top:20px; display:flex; flex-direction:column; gap:16px">
+      <div aria-live="polite" style="border-radius:28px; background:var(--tinta); color:var(--papel); padding:32px; display:flex; flex-direction:column; gap:8px">
+        <span style="font-size:15px; color:#D9D6CC">Tu tarifa mínima por hora</span>
+        <span id="r-hora" style="font-family:var(--display); font-weight:800; font-size:clamp(52px, 7vw, 72px); line-height:1; color:var(--verde)">—</span>
+        <span style="font-size:15px; color:#D9D6CC">sin IVA</span>
+      </div>
+      <dl style="margin:0; border-radius:24px; background:#fff; border:2px solid var(--tinta); padding:24px; display:grid; grid-template-columns:1fr auto; gap:12px 16px; font-size:16px">
+        <dt>Con IVA (21 %)</dt><dd id="r-iva" style="margin:0; font-weight:700; text-align:right">—</dd>
+        <dt>Jornada de 8 horas</dt><dd id="r-dia" style="margin:0; font-weight:700; text-align:right">—</dd>
+        <dt>Facturación anual necesaria</dt><dd id="r-anual" style="margin:0; font-weight:700; text-align:right">—</dd>
+        <dt>Facturación mensual media</dt><dd id="r-mes" style="margin:0; font-weight:700; text-align:right">—</dd>
+        <dt>Horas facturables al año</dt><dd id="r-horas" style="margin:0; font-weight:700; text-align:right">—</dd>
+      </dl>
+      <p style="margin:0; font-size:14px; line-height:1.55; color:var(--gris)">Es una estimación orientativa, no asesoramiento fiscal. No incluye la retención de IRPF que aplicas en facturas a empresas, que es un adelanto del impuesto y no cambia lo que acabas pagando.</p>
+    </aside>
+  </section>
+
+  <section class="contenedor" style="padding-bottom:40px">
+    <div class="prosa">
+      <h2>Cómo calculamos tu tarifa</h2>
+      <p>Partimos de lo que quieres ganar limpio. Le sumamos lo que se llevará el IRPF, la cuota de autónomo de todo el año y tus gastos: eso es lo que tienes que facturar. Después lo repartimos entre las horas que de verdad puedes cobrar.</p>
+      <p>El error más habitual es dividir entre todas las horas que trabajas. Una buena parte de tu semana se va en buscar clientes, responder correos, hacer presupuestos y facturar, y esas horas nadie te las paga. Por eso la calculadora te pide solo las horas facturables.</p>
+    </div>
+  </section>
+
+  <style>
+    .campo { display:flex; flex-direction:column; gap:6px; }
+    .campo label { font-weight:700; font-size:16px; }
+    .ayuda { font-size:14px; line-height:1.45; color:var(--gris); }
+    .entrada { display:flex; align-items:center; border:2px solid var(--tinta); border-radius:14px; background:var(--papel); overflow:hidden; }
+    .entrada input { flex:1; min-width:0; border:0; background:transparent; padding:14px 16px; font-family:inherit; font-size:18px; font-weight:600; color:var(--tinta); }
+    .entrada input:focus { outline:none; }
+    .entrada:focus-within { box-shadow:0 0 0 3px var(--verde); }
+    .entrada span { padding:0 16px; font-weight:600; color:var(--gris); white-space:nowrap; }
+    dt { color:var(--gris); }
+    @media (max-width: 760px) { aside { position: static !important; } }
+  </style>
+
+  <script is:inline>
+    (function () {
+      var ids = ['neto', 'gastos', 'cuota', 'irpf', 'horas', 'semanas'];
+      var eur = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+      var eur2 = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      var num = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0 });
+      function v(id) { var n = parseFloat(document.getElementById(id).value.replace(',', '.')); return isNaN(n) ? 0 : n; }
+      function pon(id, txt) { document.getElementById(id).textContent = txt; }
+      function calcular() {
+        var irpf = Math.min(Math.max(v('irpf'), 0), 60) / 100;
+        var rendimiento = v('neto') / (1 - irpf);
+        var facturacion = rendimiento + v('gastos') + v('cuota') * 12;
+        var horas = v('horas') * v('semanas');
+        if (horas <= 0) { ['r-hora', 'r-iva', 'r-dia', 'r-anual', 'r-mes', 'r-horas'].forEach(function (i) { pon(i, '—'); }); return; }
+        var hora = facturacion / horas;
+        pon('r-hora', eur2.format(hora));
+        pon('r-iva', eur2.format(hora * 1.21));
+        pon('r-dia', eur.format(hora * 8));
+        pon('r-anual', eur.format(facturacion));
+        pon('r-mes', eur.format(facturacion / 12));
+        pon('r-horas', num.format(horas) + ' h');
+      }
+      ids.forEach(function (id) { document.getElementById(id).addEventListener('input', calcular); });
+      calcular();
+    })();
+  </script>
+</Base>

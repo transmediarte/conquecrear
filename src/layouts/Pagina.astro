@@ -1,0 +1,15 @@
+---
+import Base from './Base.astro';
+const { titulo, descripcion, antetitulo } = Astro.props;
+---
+<Base titulo={titulo} descripcion={descripcion}>
+  <section style="background:var(--verde-suave); border-bottom:2px solid var(--tinta)">
+    <div class="contenedor" style="padding-top:48px; padding-bottom:48px; display:flex; flex-direction:column; gap:14px">
+      {antetitulo && <span class="etiqueta" style="align-self:flex-start; background:var(--verde)">{antetitulo}</span>}
+      <h1 style="font-weight:800; font-size:clamp(40px, 6vw, 64px); line-height:1.02; letter-spacing:-0.03em">{titulo}</h1>
+    </div>
+  </section>
+  <section class="contenedor seccion">
+    <div class="prosa"><slot /></div>
+  </section>
+</Base>

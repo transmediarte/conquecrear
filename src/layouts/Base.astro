@@ -1,0 +1,65 @@
+---
+import '../styles/global.css';
+import { fases } from '../data/fases.js';
+
+// Mientras la web no esté lista para el público, no se indexa en Google.
+// Cambiar a true el día del lanzamiento (y actualizar public/robots.txt).
+const LANZADA = false;
+
+const { titulo, descripcion = 'Comparativas honestas y herramientas probadas de verdad para diseñadores, ilustradores y creativos.', faseActiva = null } = Astro.props;
+const tituloCompleto = titulo ? `${titulo} · Con Qué Crear` : 'Con Qué Crear · Elige bien. Crea mejor.';
+const canonica = new URL(Astro.url.pathname, Astro.site).href;
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{tituloCompleto}</title>
+  <meta name="description" content={descripcion}>
+  <link rel="canonical" href={canonica}>
+  {!LANZADA && <meta name="robots" content="noindex, nofollow">}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content={tituloCompleto}>
+  <meta property="og:description" content={descripcion}>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content={canonica}>
+  <meta property="og:locale" content="es_ES">
+  <meta name="theme-color" content="#1FD16B">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="contenedor cabecera">
+    <a href="/" class="logo" aria-label="Con Qué Crear, inicio">
+      <span class="logo-simbolo" aria-hidden="true">¿</span>
+      <span class="logo-nombre">Con Qué Crear</span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      {fases.map((f) => (
+        <a href={`/${f.slug}/`} aria-current={faseActiva === f.slug ? 'page' : undefined}>{f.nombre}</a>
+      ))}
+      <a href="/calculadoras/" aria-current={faseActiva === 'calculadoras' ? 'page' : undefined}>Calculadoras</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <slot />
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-dentro">
+      <div style="display:flex; flex-direction:column; gap:12px; flex:1 1 420px; min-width:0">
+        <span style="font-family:var(--display); font-weight:800; font-size:22px"><span style="color:var(--verde-texto)" aria-hidden="true">¿</span>Con Qué Crear</span>
+        <p>Algunos enlaces son de afiliado: si contratas a través de ellos, recibimos una comisión sin coste para ti. Nunca decide qué recomendamos ni en qué orden. <a href="/afiliacion/">Más información</a>.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <a href="/como-probamos/">Cómo probamos</a>
+        <a href="/sobre-el-autor/">Sobre el autor</a>
+        <a href="/aviso-legal/">Aviso legal</a>
+        <a href="/privacidad/">Privacidad</a>
+        <a href="/cookies/">Cookies</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,20 @@
+---
+import { getFase } from '../data/fases.js';
+import { tipos } from '../data/articulos.js';
+const { articulo } = Astro.props;
+const fase = getFase(articulo.fase);
+---
+<article class="tarjeta">
+  <div class="tarjeta-imagen" aria-hidden="true" style={fase ? `background:${fase.suave}; border-bottom-color:${fase.borde}` : ''}>Ilustración del artículo</div>
+  <div class="tarjeta-cuerpo">
+    <div style="display:flex; flex-wrap:wrap; gap:8px">
+      {fase && <span class="etiqueta" style={`background:${fase.color}`}>{fase.nombre}</span>}
+      {articulo.tipo && <span class="etiqueta" style="background:#fff; border:1.5px solid var(--tinta)">{tipos[articulo.tipo] ?? articulo.tipo}</span>}
+      {articulo.probado && <span class="etiqueta etiqueta-probado">✓ Probado de verdad</span>}
+    </div>
+    <h3><a href={articulo.url}>{articulo.titulo}</a></h3>
+    {articulo.veredicto
+      ? <p><strong style="color:var(--tinta)">Veredicto:</strong> {articulo.veredicto}</p>
+      : articulo.descripcion && <p>{articulo.descripcion}</p>}
+  </div>
+</article>
