@@ -14,7 +14,7 @@ const destacados = deLaFase.filter((a) => a.destacado).slice(0, 3);
 const recientes = deLaFase.filter((a) => !a.destacado).slice(0, 9);
 const cuenta = (sub) => deLaFase.filter((a) => a.subcategoria === sub).length;
 ---
-<Base titulo={fase.nombre} descripcion={fase.lema} faseActiva={fase.slug}>
+<Base titulo={fase.nombre} descripcion={fase.lema} faseActiva={fase.slug} migas={[{ nombre: 'Inicio', url: '/' }, { nombre: fase.nombre, url: `/${fase.slug}/` }]}>
   <section style={`background:${fase.color}`}>
     <div class="contenedor" style="padding-top:56px; padding-bottom:56px; display:flex; flex-wrap:wrap; gap:40px; align-items:center">
       <div style="flex:1 1 480px; min-width:0; display:flex; flex-direction:column; gap:18px">

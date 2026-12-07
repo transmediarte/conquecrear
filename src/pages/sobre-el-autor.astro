@@ -1,10 +1,38 @@
 ---
 import Pagina from '../layouts/Pagina.astro';
+const sitio = Astro.site.href;
+const persona = {
+  '@type': 'Person',
+  '@id': `${sitio}sobre-el-autor/#persona`,
+  name: 'Sergio García Cabezas',
+  url: `${sitio}sobre-el-autor/`,
+  jobTitle: 'Profesor universitario de UX, accesibilidad e IA aplicada al diseño',
+  description: 'Profesor universitario, doctor en Educación, diseñador de producto digital, ilustrador y músico.',
+  knowsAbout: ['Diseño UX/UI', 'Accesibilidad digital', 'Inteligencia artificial aplicada al diseño', 'Diseño de producto digital', 'Ilustración', 'Analítica web', 'Narrativa transmedia'],
+  sameAs: ['https://transmediarte.com', 'https://orcid.org/0000-0002-1731-2196']
+};
 ---
-<Pagina titulo="Sergio García Cabezas" antetitulo="Sobre el autor" descripcion="Quién está detrás de Con Qué Crear.">
-  <div class="hueco" style="width:160px; height:160px; border-radius:50%; padding:12px; margin-bottom:28px; font-size:13px">Foto del autor</div>
-  <p>Soy profesor universitario de UX, accesibilidad e inteligencia artificial aplicada al diseño, y doctor en Educación. También soy diseñador de producto digital, ilustrador y músico.</p>
-  <p>Cada curso veo a muchos alumnos y profesionales perder horas comparando herramientas, pagando suscripciones que no necesitan o eligiendo por moda. Con Qué Crear nace para ahorrarte ese trabajo: probar las herramientas con criterio y contarte con claridad cuál te conviene según lo que quieres hacer.</p>
-  <h2>[Completar]</h2>
-  <p>[Espacio para que añadas lo que quieras contar: tu trayectoria, tus proyectos, tus redes y cómo contactar contigo.]</p>
+<Pagina titulo="Sergio García Cabezas" antetitulo="Sobre el autor" descripcion="Quién está detrás de Con Qué Crear: profesor universitario de UX, accesibilidad e IA aplicada al diseño, diseñador, ilustrador y músico." esquema={persona}>
+  <div class="hueco" style="width:180px; height:180px; border-radius:50%; padding:12px; margin-bottom:28px; font-size:13px">Foto del autor</div>
+
+  <p>Soy profesor universitario, doctor en Educación, diseñador de producto digital, ilustrador y músico. Llevo años enseñando y usando a diario las herramientas de las que hablo en esta web, y la mayor parte de lo que publico aquí sale de esa doble mirada: la del profesional que las necesita para trabajar y la del docente que tiene que explicar a sus alumnos cuál elegir y por qué.</p>
+
+  <h2>Qué hago</h2>
+  <ul>
+    <li><strong>Docencia universitaria.</strong> Imparto asignaturas de experiencia de usuario, diseño de interfaces, accesibilidad, proyectos web, analítica e inteligencia artificial aplicada al diseño en grados y másteres de diseño, publicidad y narrativa transmedia en varias universidades de Madrid. He dirigido un máster universitario en ilustración, narrativa y diseño.</li>
+    <li><strong>Accesibilidad.</strong> He trabajado como consultor de accesibilidad para organismos como la UNESCO, la OEI y el Ministerio de Educación.</li>
+    <li><strong>Diseño de producto digital.</strong> Dirijo Umbralis, un estudio de diseño de producto digital, y he sido director de marketing y comunicación de una empresa tecnológica.</li>
+    <li><strong>Creación.</strong> Bajo el nombre de Transmediarte publico ilustración, música, cómic y narrativa.</li>
+  </ul>
+
+  <h2>Por qué existe Con Qué Crear</h2>
+  <p>Cada curso veo a muchos alumnos y profesionales perder horas comparando herramientas, pagar suscripciones que no necesitan o elegir por moda. Con Qué Crear nace para ahorrarte ese trabajo: probar las herramientas con criterio y contarte con claridad cuál te conviene según lo que quieres hacer, también cuando la respuesta es «ninguna de pago».</p>
+  <p>Algunos enlaces de la web son de afiliado, y así se financia. La regla es sencilla: la comisión nunca decide qué recomiendo ni en qué orden. Lo explico con detalle en <a href="/afiliacion/">cómo nos financiamos</a> y en <a href="/como-probamos/">cómo probamos</a>.</p>
+
+  <h2>Dónde encontrarme</h2>
+  <ul>
+    <li>Web personal y proyectos creativos: <a href="https://transmediarte.com" rel="me">transmediarte.com</a></li>
+    <li>Perfil académico: <a href="https://orcid.org/0000-0002-1731-2196" rel="me">ORCID</a></li>
+    <li>Contacto: <a href="mailto:sergio@transmediarte.com">sergio@transmediarte.com</a></li>
+  </ul>
 </Pagina>

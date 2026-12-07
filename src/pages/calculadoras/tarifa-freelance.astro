@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 ---
-<Base titulo="Calculadora de tarifa freelance para creativos" descripcion="Calcula cuánto cobrar por hora como diseñador, ilustrador o creativo freelance en España, con tus gastos, la cuota de autónomo y el IRPF." faseActiva="calculadoras">
+<Base titulo="Calculadora de tarifa freelance para creativos" descripcion="Calcula cuánto cobrar por hora como diseñador, ilustrador o creativo freelance en España, con tus gastos, la cuota de autónomo y el IRPF." faseActiva="calculadoras" migas={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Calculadoras', url: '/calculadoras/' }, { nombre: 'Tarifa freelance', url: '/calculadoras/tarifa-freelance/' }]} esquema={{ '@type': 'WebApplication', name: 'Calculadora de tarifa freelance para creativos', applicationCategory: 'FinanceApplication', operatingSystem: 'Web', inLanguage: 'es-ES', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, url: 'https://conquecrear.com/calculadoras/tarifa-freelance/' }}>
   <section style="background:var(--lavanda); border-bottom:2px solid var(--tinta)">
     <div class="contenedor" style="padding-top:48px; padding-bottom:48px; display:flex; flex-direction:column; gap:16px">
       <nav class="migas" aria-label="Ruta" style="color:var(--tinta)"><a href="/" style="color:var(--tinta)">Inicio</a> / <a href="/calculadoras/" style="color:var(--tinta)">Calculadoras</a> / Tarifa freelance</nav>

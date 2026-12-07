@@ -13,11 +13,28 @@ const fase = getFase(articulo.fase);
 const sub = fase?.subcategorias.find((s) => s.slug === articulo.subcategoria);
 const { Content } = articulo;
 const fecha = (f) => f ? new Date(f).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+const sitio = Astro.site.href;
+const urlArt = new URL(articulo.url, Astro.site).href;
+const esquemaArt = {
+  '@type': articulo.tipo === 'analisis' ? 'Review' : 'Article',
+  headline: articulo.titulo,
+  description: articulo.descripcion,
+  datePublished: articulo.fecha ? new Date(articulo.fecha).toISOString() : undefined,
+  dateModified: new Date(articulo.actualizado || articulo.fecha || Date.now()).toISOString(),
+  inLanguage: 'es-ES',
+  url: urlArt,
+  mainEntityOfPage: urlArt,
+  image: new URL('/og.png', Astro.site).href,
+  author: { '@id': `${sitio}sobre-el-autor/#persona`, '@type': 'Person', name: 'Sergio García Cabezas', url: `${sitio}sobre-el-autor/` },
+  publisher: { '@id': `${sitio}#organizacion` },
+  ...(articulo.tipo === 'analisis' && articulo.herramientas?.length ? { itemReviewed: { '@type': 'SoftwareApplication', name: articulo.producto || articulo.herramientas[0], applicationCategory: 'MultimediaApplication' } } : {}),
+  ...(articulo.tipo === 'analisis' && articulo.puntuacion ? { reviewRating: { '@type': 'Rating', ratingValue: articulo.puntuacion, bestRating: 10, worstRating: 0 } } : {})
+};
 const relacionados = articulos
   .filter((a) => a.slug !== articulo.slug && (a.subcategoria === articulo.subcategoria || (a.herramientas || []).some((h) => (articulo.herramientas || []).includes(h))))
   .slice(0, 3);
 ---
-<Base titulo={articulo.titulo} descripcion={articulo.descripcion} faseActiva={articulo.fase}>
+<Base titulo={articulo.titulo} descripcion={articulo.descripcion} faseActiva={articulo.fase} tipoOg="article" esquema={esquemaArt} migas={[{ nombre: 'Inicio', url: '/' }, { nombre: fase.nombre, url: `/${fase.slug}/` }, { nombre: sub?.nombre, url: `/${fase.slug}/${sub?.slug}/` }, { nombre: articulo.titulo, url: articulo.url }]}>
   <article class="contenedor" style="padding-top:24px; padding-bottom:56px">
     <header style="display:flex; flex-direction:column; gap:18px; max-width:860px">
       <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> / <a href={`/${fase.slug}/`}>{fase.nombre}</a> / <a href={`/${fase.slug}/${sub?.slug}/`}>{sub?.nombre}</a></nav>

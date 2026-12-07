@@ -1,8 +1,8 @@
 ---
 import Base from './Base.astro';
-const { titulo, descripcion, antetitulo } = Astro.props;
+const { titulo, descripcion, antetitulo, esquema = null } = Astro.props;
 ---
-<Base titulo={titulo} descripcion={descripcion}>
+<Base titulo={titulo} descripcion={descripcion} esquema={esquema} migas={[{ nombre: 'Inicio', url: '/' }, { nombre: titulo, url: Astro.url.pathname }]}>
   <section style="background:var(--verde-suave); border-bottom:2px solid var(--tinta)">
     <div class="contenedor" style="padding-top:48px; padding-bottom:48px; display:flex; flex-direction:column; gap:14px">
       {antetitulo && <span class="etiqueta" style="align-self:flex-start; background:var(--verde)">{antetitulo}</span>}

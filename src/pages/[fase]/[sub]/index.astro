@@ -12,7 +12,7 @@ const { fase, sub } = Astro.props;
 const lista = articulos.filter((a) => a.fase === fase.slug && a.subcategoria === sub.slug);
 const otras = fase.subcategorias.filter((s) => s.slug !== sub.slug);
 ---
-<Base titulo={`${sub.nombre}`} descripcion={sub.descripcion} faseActiva={fase.slug}>
+<Base titulo={`${sub.nombre}`} descripcion={sub.descripcion} faseActiva={fase.slug} migas={[{ nombre: 'Inicio', url: '/' }, { nombre: fase.nombre, url: `/${fase.slug}/` }, { nombre: sub.nombre, url: `/${fase.slug}/${sub.slug}/` }]}>
   <section style={`background:${fase.suave}; border-bottom:2px solid var(--tinta)`}>
     <div class="contenedor" style="padding-top:48px; padding-bottom:48px; display:flex; flex-direction:column; gap:16px">
       <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> / <a href={`/${fase.slug}/`}>{fase.nombre}</a> / {sub.nombre}</nav>

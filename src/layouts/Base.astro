@@ -6,9 +6,41 @@ import { fases } from '../data/fases.js';
 // Cambiar a true el día del lanzamiento (y actualizar public/robots.txt).
 const LANZADA = false;
 
-const { titulo, descripcion = 'Comparativas honestas y herramientas probadas de verdad para diseñadores, ilustradores y creativos.', faseActiva = null } = Astro.props;
+const { titulo, descripcion = 'Comparativas honestas y herramientas probadas de verdad para diseñadores, ilustradores y creativos.', faseActiva = null, tipoOg = 'website', migas = null, esquema = null } = Astro.props;
 const tituloCompleto = titulo ? `${titulo} · Con Qué Crear` : 'Con Qué Crear · Elige bien. Crea mejor.';
 const canonica = new URL(Astro.url.pathname, Astro.site).href;
+const imagenOg = new URL('/og.png', Astro.site).href;
+const sitio = Astro.site.href;
+
+// Datos estructurados comunes a toda la web
+const grafo = [
+  {
+    '@type': 'WebSite',
+    '@id': `${sitio}#web`,
+    url: sitio,
+    name: 'Con Qué Crear',
+    description: 'Comparativas honestas y herramientas probadas de verdad para diseñadores, ilustradores y creativos.',
+    inLanguage: 'es-ES',
+    publisher: { '@id': `${sitio}#organizacion` }
+  },
+  {
+    '@type': 'Organization',
+    '@id': `${sitio}#organizacion`,
+    name: 'Con Qué Crear',
+    url: sitio,
+    logo: { '@type': 'ImageObject', url: new URL('/apple-touch-icon.png', Astro.site).href },
+    founder: { '@id': `${sitio}sobre-el-autor/#persona` }
+  }
+];
+// Migas de pan: lista de { nombre, url }
+if (migas && migas.length) {
+  grafo.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: migas.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: m.nombre, item: new URL(m.url, Astro.site).href }))
+  });
+}
+if (esquema) grafo.push(...(Array.isArray(esquema) ? esquema : [esquema]));
+const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': grafo });
 ---
 <!doctype html>
 <html lang="es">
@@ -20,12 +52,21 @@ const canonica = new URL(Astro.url.pathname, Astro.site).href;
   <link rel="canonical" href={canonica}>
   {!LANZADA && <meta name="robots" content="noindex, nofollow">}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="sitemap" href="/sitemap.xml">
+  <meta property="og:site_name" content="Con Qué Crear">
   <meta property="og:title" content={tituloCompleto}>
   <meta property="og:description" content={descripcion}>
-  <meta property="og:type" content="website">
+  <meta property="og:type" content={tipoOg}>
   <meta property="og:url" content={canonica}>
   <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content={imagenOg}>
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Con Qué Crear. Elige bien. Crea mejor.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#1FD16B">
+  <script type="application/ld+json" set:html={jsonld} />
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
