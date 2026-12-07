@@ -44,7 +44,7 @@ const relacionados = articulos
         {articulo.probado && <span class="etiqueta etiqueta-probado">✓ Probado de verdad</span>}
       </div>
       <h1 style="font-weight:800; font-size:clamp(38px, 6vw, 60px); line-height:1.02; letter-spacing:-0.03em">{articulo.titulo}</h1>
-      <p style="margin:0; font-size:15px; color:var(--gris)">Por <a href="/sobre-el-autor/" style="color:var(--tinta); font-weight:700">Sergio García Cabezas</a> · {articulo.actualizado ? `Actualizado el ${fecha(articulo.actualizado)}` : fecha(articulo.fecha)}</p>
+      <p style="margin:0; font-size:15px; color:var(--gris); display:flex; align-items:center; gap:10px; flex-wrap:wrap"><img src="/sergio-garcia-cabezas.webp" alt="" width="40" height="40" loading="lazy" style="width:40px; height:40px; border-radius:50%; object-fit:cover"><span>Por <a href="/sobre-el-autor/" style="color:var(--tinta); font-weight:700">Sergio García Cabezas</a> · {articulo.actualizado ? `Actualizado el ${fecha(articulo.actualizado)}` : fecha(articulo.fecha)}</span></p>
       {articulo.veredicto && <p style="margin:0; padding:18px 22px; border-radius:18px; background:var(--amarillo-suave); font-size:18px; line-height:1.5"><strong>Veredicto:</strong> {articulo.veredicto}</p>}
     </header>
     <div class="prosa" style="margin-top:40px">

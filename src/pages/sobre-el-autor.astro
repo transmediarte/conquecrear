@@ -6,6 +6,7 @@ const persona = {
   '@id': `${sitio}sobre-el-autor/#persona`,
   name: 'Sergio García Cabezas',
   url: `${sitio}sobre-el-autor/`,
+  image: `${sitio}sergio-garcia-cabezas.webp`,
   jobTitle: 'Profesor universitario de UX, accesibilidad e IA aplicada al diseño',
   description: 'Profesor universitario, doctor en Educación, diseñador de producto digital, ilustrador y músico.',
   knowsAbout: ['Diseño UX/UI', 'Accesibilidad digital', 'Inteligencia artificial aplicada al diseño', 'Diseño de producto digital', 'Ilustración', 'Analítica web', 'Narrativa transmedia'],
@@ -13,7 +14,7 @@ const persona = {
 };
 ---
 <Pagina titulo="Sergio García Cabezas" antetitulo="Sobre el autor" descripcion="Quién está detrás de Con Qué Crear: profesor universitario de UX, accesibilidad e IA aplicada al diseño, diseñador, ilustrador y músico." esquema={persona}>
-  <div class="hueco" style="width:180px; height:180px; border-radius:50%; padding:12px; margin-bottom:28px; font-size:13px">Foto del autor</div>
+  <img src="/sergio-garcia-cabezas.webp" alt="Sergio García Cabezas, con gafas y gorra, sobre fondo oscuro" width="200" height="200" style="width:200px; height:200px; border-radius:50%; object-fit:cover; border:4px solid var(--verde); margin-bottom:28px" fetchpriority="high">
 
   <p>Soy profesor universitario, doctor en Educación, diseñador de producto digital, ilustrador y músico. Llevo años enseñando y usando a diario las herramientas de las que hablo en esta web, y la mayor parte de lo que publico aquí sale de esa doble mirada: la del profesional que las necesita para trabajar y la del docente que tiene que explicar a sus alumnos cuál elegir y por qué.</p>
 
