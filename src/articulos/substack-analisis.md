@@ -11,8 +11,7 @@ probado: true
 veredicto: "Bueno, bonito y gratis. Para opinar y tener tu newsletter sin complicarte, cuesta mucho encontrar algo mejor."
 herramientas: []
 producto: "Substack"
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
 Publico en Substack para poder opinar de cosas y tener una newsletter. No cobro a mis lectores: lo uso gratis, y para eso es difícil pedirle más. Bueno, bonito y gratis.

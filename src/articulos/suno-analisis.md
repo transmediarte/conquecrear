@@ -11,8 +11,7 @@ probado: true
 veredicto: "Impresionante para hacer canciones desde cero, y una barbaridad si sabes algo de música: te eleva al máximo. Eso sí, es IA pura."
 herramientas: []
 producto: "Suno"
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
 Suno es muy impresionante. Lo uso con el plan de pago, sobre todo para dos cosas: los arreglos de mis canciones y la música de videojuegos.
@@ -25,7 +24,7 @@ Para un creativo que no es músico, abre una puerta que antes estaba cerrada: te
 
 ## Lo que hace bien
 
-Es verdad que te hace canciones desde cero, pero donde de verdad brilla es si sabes un poco de música. Si haces tus propias bases o cantas, es la hostia: te eleva al máximo.
+Es verdad que te hace canciones desde cero, pero donde de verdad brilla es si sabes un poco de música. Si haces tus propias bases o cantas, es una pasada: te eleva al máximo.
 
 - **Calidad sorprendente en estilos populares.** Pop, rock, electrónica, lofi o bandas sonoras suenan muy creíbles en las versiones recientes.
 - **Rapidez.** De la idea a una canción completa en minutos, y con varias versiones para elegir.

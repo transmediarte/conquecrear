@@ -9,8 +9,7 @@ actualizado: 2026-12-09
 destacado: false
 probado: false
 herramientas: []
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
 «¿Cuánto me cobras por un logo?» es la pregunta que más miedo da a quien empieza. La respuesta honesta es que depende, pero «depende» no es un presupuesto. Esta guía te da un método para calcular un precio que puedas explicar y defender, en lugar de inventarte una cifra.

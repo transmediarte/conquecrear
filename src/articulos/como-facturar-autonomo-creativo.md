@@ -9,8 +9,7 @@ actualizado: 2026-12-09
 destacado: false
 probado: false
 herramientas: []
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
 Tu primera factura da más respeto del que merece. En cuanto entiendes qué tiene que llevar y por qué, se convierte en un trámite de cinco minutos. Esta guía explica lo esencial para un diseñador, ilustrador o creativo autónomo en España. No sustituye a una gestoría, pero te evita los errores más habituales.

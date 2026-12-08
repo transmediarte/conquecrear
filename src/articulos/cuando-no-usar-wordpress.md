@@ -9,8 +9,7 @@ actualizado: 2026-12-09
 destacado: false
 probado: true
 herramientas: [hostinger]
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
 Durante años usé WordPress para todo. Hoy ya no tiene sentido: por velocidad y por la facilidad que me dan los constructores de webs y la inteligencia artificial. Puede tener su uso, pero nunca tan masivo como hace unos años.

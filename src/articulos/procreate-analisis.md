@@ -14,7 +14,6 @@ producto: "Procreate"
 imagen: /articulos/procreate-analisis.webp
 imagenAlt: "iPad con una ilustración a medio colorear y un Apple Pencil trazando una pincelada de color"
 borrador: false
-# PENDIENTE: OK de Sergio al texto
 ---
 
 ## Mi experiencia con Procreate
