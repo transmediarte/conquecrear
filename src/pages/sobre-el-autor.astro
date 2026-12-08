@@ -14,7 +14,10 @@ const persona = {
 };
 ---
 <Pagina titulo="Sergio García Cabezas" antetitulo="Sobre el autor" descripcion="Quién está detrás de Con Qué Crear: profesor universitario de UX, accesibilidad e IA aplicada al diseño, diseñador, ilustrador y músico." esquema={persona}>
-  <img src="/sergio-garcia-cabezas.webp" alt="Sergio García Cabezas, con gafas y gorra, sobre fondo oscuro" width="200" height="200" style="width:200px; height:200px; border-radius:50%; object-fit:cover; border:4px solid var(--verde); margin-bottom:28px" fetchpriority="high">
+  <div style="position:relative; width:200px; margin-bottom:28px">
+    <img src="/sergio-garcia-cabezas.webp" alt="Sergio García Cabezas, con gafas y gorra, sobre fondo oscuro" width="200" height="200" style="display:block; width:200px; height:200px; border-radius:50%; object-fit:cover; border:4px solid var(--verde)" fetchpriority="high">
+    <span style="position:absolute; right:-14px; bottom:-6px; width:68px; height:68px; border-radius:50%; background:var(--papel); border:2px solid var(--tinta); display:flex; align-items:center; justify-content:center"><img src="/mascota.svg" alt="" width="42" height="45" style="width:42px; height:auto"></span>
+  </div>
 
   <p>Soy profesor universitario, doctor en Educación, diseñador de producto digital, ilustrador y músico. Llevo años enseñando y usando a diario las herramientas de las que hablo en esta web, y la mayor parte de lo que publico aquí sale de esa doble mirada: la del profesional que las necesita para trabajar y la del docente que tiene que explicar a sus alumnos cuál elegir y por qué.</p>
 
@@ -36,4 +39,5 @@ const persona = {
     <li>Perfil académico: <a href="https://orcid.org/0000-0002-1731-2196" rel="me">ORCID</a></li>
     <li>Contacto: <a href="mailto:sergio@transmediarte.com">sergio@transmediarte.com</a></li>
   </ul>
+  <p style="display:flex; align-items:center; gap:12px; margin-top:40px; font-size:15px; color:var(--gris)"><img src="/mascota.svg" alt="" width="28" height="30" style="width:28px; height:auto; flex:none">Y sí, la cabeza con gafas y barba del logo soy yo.</p>
 </Pagina>

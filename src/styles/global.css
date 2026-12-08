@@ -39,6 +39,7 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.1; letter-spacing: -0.0
 .logo:hover { color: var(--tinta); }
 .logo-simbolo { width: 48px; height: 48px; border-radius: 14px; background: var(--verde); display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 800; font-size: 34px; line-height: 1; }
 .logo-nombre { font-family: var(--display); font-weight: 800; font-size: 24px; letter-spacing: -0.02em; }
+.logo-img { display: block; height: 58px; width: auto; }
 .menu { display: flex; flex-wrap: wrap; gap: 2px; align-items: center; }
 .menu a { padding: 12px 14px; font-weight: 600; color: var(--tinta); text-decoration: none; border-bottom: 3px solid transparent; }
 .menu a[aria-current="page"] { border-bottom-color: var(--verde); }
@@ -62,6 +63,7 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.1; letter-spacing: -0.0
   .logo { min-width: 0; gap: 10px; }
   .logo-simbolo { width: 40px; height: 40px; border-radius: 12px; font-size: 28px; }
   .logo-nombre { font-size: 20px; white-space: nowrap; }
+  .logo-img { height: 46px; }
   .menu-boton { width: 48px; padding: 0; justify-content: center; }
   .menu-boton span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
