@@ -27,7 +27,7 @@ No es una prueba de unas semanas. Es la experiencia de años con el día a día 
 
 **La sencillez.** El panel de control de Hostinger, hPanel, es de los más claros que he usado. Crear una web, conectar un dominio o instalar un certificado de seguridad se hace en unos pocos clics y sin pelearse con menús técnicos. Si vienes del diseño y no del desarrollo, se agradece mucho.
 
-**Que ahora sirve también para proyectos grandes.** Durante años, el hosting compartido tenía un techo claro: estaba bien para webs sencillas o WordPress, pero en cuanto querías una aplicación moderna tenías que irte a un servidor propio. Desde que Hostinger admite aplicaciones Node.js en el plan Unlimited (antes llamado Business) y en los planes Cloud, puedes alojar proyectos hechos con frameworks actuales sin montar ni mantener un servidor.
+**Que ahora sirve también para proyectos grandes.** Durante años, el hosting compartido tenía un techo claro: estaba bien para webs sencillas o WordPress, pero en cuanto querías una aplicación moderna tenías que irte a un servidor propio. Desde que Hostinger admite aplicaciones Node.js en el plan Unlimited (antes Business Web Hosting) y en los planes Cloud, puedes alojar proyectos hechos con frameworks actuales sin montar ni mantener un servidor.
 
 ## Lo que menos me gusta
 
@@ -46,7 +46,7 @@ Mis consejos para que no te pille por sorpresa:
 ## Qué plan elegir
 
 - **Premium — desde %%precio:hostinger:premium%%/mes** (renueva a %%renovacion:hostinger:premium%%/mes). Suficiente para un portfolio, una web personal o la de un pequeño estudio. Incluye dominio gratuito el primer año.
-- **Unlimited — desde %%precio:hostinger:unlimited%%/mes** (renueva a %%renovacion:hostinger:unlimited%%/mes). El equivalente al plan Business que uso yo, que Hostinger ha renombrado. Más recursos, copias de seguridad diarias y la posibilidad de alojar aplicaciones Node.js. Es el adecuado si gestionas varias webs de clientes o quieres proyectos más ambiciosos.
+- **Unlimited — desde %%precio:hostinger:unlimited%%/mes** (renueva a %%renovacion:hostinger:unlimited%%/mes). El equivalente al Business Web Hosting que uso yo: desde julio de 2026 Hostinger lo vende con el nombre Unlimited. Más recursos, copias de seguridad diarias y la posibilidad de alojar aplicaciones Node.js. Es el adecuado si gestionas varias webs de clientes o quieres proyectos más ambiciosos.
 - **Cloud Startup — desde %%precio:hostinger:cloud%%/mes** (renueva a %%renovacion:hostinger:cloud%%/mes). Para webs con mucho tráfico o tiendas que necesitan recursos garantizados.
 
 *Precios comprobados el %%fecha:hostinger%%, %%nota:hostinger%%. Fíjate en la diferencia entre el precio de oferta y el de renovación: es justo lo que te comentaba antes.*
