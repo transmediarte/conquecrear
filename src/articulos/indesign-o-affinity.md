@@ -11,6 +11,8 @@ probado: true
 veredicto: "InDesign sigue mandando en el mundo editorial; Affinity basta para la mayoría de proyectos de maquetación, gratis, y además funciona en iPad."
 herramientas: []
 borrador: false
+imagen: /articulos/indesign-o-affinity.webp
+imagenAlt: "Icono de InDesign frente al de Affinity, separados por un VS"
 ---
 
 Para maquetar revistas, libros, catálogos o dosieres, la elección está entre InDesign y el estudio de maquetación de Affinity. Esta es la parte editorial de la comparativa general [Adobe o Affinity](/crear/programas-diseno/adobe-o-affinity/).
