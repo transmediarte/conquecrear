@@ -12,6 +12,8 @@ veredicto: "Bueno, bonito y gratis. Para opinar y tener tu newsletter sin compli
 herramientas: []
 producto: "Substack"
 borrador: false
+imagen: /articulos/substack-analisis.webp
+imagenAlt: "Persona escribiendo una newsletter en un portátil, con un café y un sobre lacrado sobre la mesa"
 ---
 
 Publico en Substack para poder opinar de cosas y tener una newsletter. No cobro a mis lectores: lo uso gratis, y para eso es difícil pedirle más. Bueno, bonito y gratis.
