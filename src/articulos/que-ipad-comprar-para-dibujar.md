@@ -10,8 +10,7 @@ destacado: true
 probado: true
 veredicto: "El iPad Air de 13 pulgadas: pantalla grande para dibujar, compatible con el Apple Pencil Pro y potencia de sobra. El Pro solo compensa si editas vídeo exigente."
 herramientas: [procreate]
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
 He tenido cinco o seis iPad a lo largo de los años. De la gama actual he probado el iPad básico, el iPad Air de 11 y de 13 pulgadas y el iPad Pro, y tengo además un iPad mini. Para mí la elección fue el **iPad Air de 13 pulgadas**, y en esta comparativa explico por qué y cuándo te conviene otro.
