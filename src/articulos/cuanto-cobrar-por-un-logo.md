@@ -10,6 +10,8 @@ destacado: false
 probado: false
 herramientas: []
 borrador: false
+imagen: /articulos/cuanto-cobrar-por-un-logo.webp
+imagenAlt: "Un creativo pensativo rodeado de bocetos de logotipos y una etiqueta amarilla con el símbolo del euro y una interrogación"
 ---
 
 «¿Cuánto me cobras por un logo?» es la pregunta que más miedo da a quien empieza. La respuesta honesta es que depende, pero «depende» no es un presupuesto. Esta guía te da un método para calcular un precio que puedas explicar y defender, en lugar de inventarte una cifra.
