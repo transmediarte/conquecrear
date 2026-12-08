@@ -57,3 +57,7 @@ En los artículos se usan marcas que se sustituyen al construir la web:
 - `%%enlace:hostinger%%` → enlace de afiliado (o web oficial si aún no hay)
 
 Al cambiar un dato en ese archivo, se actualiza en todos los artículos. Una marca mal escrita hace fallar la construcción, para que nunca se publique un precio roto.
+
+## Amazon Afiliados
+
+ID de afiliado: `conquecrear-21`. Enlace a un producto: `https://www.amazon.es/dp/ASIN?tag=conquecrear-21`, siempre con `rel="sponsored nofollow"`. El aviso obligatorio de Amazon ya está en el pie y en /afiliacion/. La cuenta es provisional hasta conseguir 3 ventas en 180 días (registro: 8 de diciembre de 2026).
