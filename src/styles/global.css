@@ -57,6 +57,14 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.1; letter-spacing: -0.0
   .js .menu a[aria-current="page"] { border-bottom-color: var(--linea); color: var(--verde-texto); }
   .js .menu a:hover { border-bottom-color: var(--linea); }
 }
+@media (max-width: 480px) {
+  .cabecera { flex-wrap: wrap; row-gap: 8px; }
+  .logo { min-width: 0; gap: 10px; }
+  .logo-simbolo { width: 40px; height: 40px; border-radius: 12px; font-size: 28px; }
+  .logo-nombre { font-size: 20px; white-space: nowrap; }
+  .menu-boton { width: 48px; padding: 0; justify-content: center; }
+  .menu-boton span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
 
 /* Botones y etiquetas */
 .boton { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 24px; border-radius: 999px; font-weight: 700; text-decoration: none; border: 2px solid transparent; font-family: inherit; font-size: 16px; cursor: pointer; }
