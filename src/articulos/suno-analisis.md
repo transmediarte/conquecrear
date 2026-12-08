@@ -12,6 +12,8 @@ veredicto: "Impresionante para hacer canciones desde cero, y una barbaridad si s
 herramientas: []
 producto: "Suno"
 borrador: false
+imagen: /articulos/suno-analisis.webp
+imagenAlt: "Estudio casero de música con teclado MIDI, auriculares, micrófono y un portátil con pistas de audio"
 ---
 
 Suno es muy impresionante. Lo uso con el plan de pago, sobre todo para dos cosas: los arreglos de mis canciones y la música de videojuegos.
