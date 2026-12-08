@@ -1,6 +1,6 @@
 // Lee todos los artículos de src/articulos/*.md y los ordena por fecha.
 // Campos del encabezado de cada artículo:
-// titulo, descripcion, fase, subcategoria, tipo (analisis | comparativa | guia),
+// titulo, descripcion, fase, subcategoria, tipo (analisis | comparativa | guia | opinion),
 // fecha (AAAA-MM-DD), actualizado, destacado (true/false), probado (true/false),
 // veredicto, herramientas (lista), imagen (ruta en public, 1200 × 675), imagenAlt
 const modulos = import.meta.glob('../articulos/*.md', { eager: true });
@@ -19,4 +19,4 @@ export const articulos = Object.entries(modulos)
   .filter((a) => !a.borrador)
   .sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
 
-export const tipos = { analisis: 'Análisis', comparativa: 'Comparativa', guia: 'Guía' };
+export const tipos = { analisis: 'Análisis', comparativa: 'Comparativa', guia: 'Guía', opinion: 'Opinión' };
