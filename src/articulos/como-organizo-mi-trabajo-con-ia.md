@@ -10,7 +10,7 @@ destacado: true
 probado: true
 veredicto: "Dejar que la IA ordene el correo, prepare borradores y lleve el calendario es lo mejor que he hecho en mi vida para organizarme."
 herramientas: []
-borrador: true
+borrador: false
 ---
 
 Doy clase en varias universidades, llevo un estudio, proyectos propios y esta web. He probado gestores de tareas y siempre acababa igual: con el calendario y la bandeja de entrada desbordada. Hoy me organizo con Claude: me ordena el correo, me deja preparadas las respuestas en borrador y me lleva el calendario de clases y eventos. Es lo mejor que he hecho en mi vida y me ayuda muchísimo.
