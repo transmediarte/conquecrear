@@ -15,8 +15,6 @@ borrador: true
 
 Tu primera factura da más respeto del que merece. En cuanto entiendes qué tiene que llevar y por qué, se convierte en un trámite de cinco minutos. Esta guía explica lo esencial para un diseñador, ilustrador o creativo autónomo en España. No sustituye a una gestoría, pero te evita los errores más habituales.
 
-> **[Pendiente Sergio]** Si quieres, una frase tuya sobre tu experiencia facturando o el error que más ves en alumnos que empiezan.
-
 ## Qué datos tiene que llevar una factura
 
 Una factura completa en España debe incluir:
@@ -54,7 +52,9 @@ Verifactu es el sistema de Hacienda para que los programas de facturación regis
 
 En la práctica, lo más cómodo es empezar ya con un programa de facturación que se adapte solo a Verifactu, en lugar de hacer facturas a mano en un documento.
 
-> **[Pendiente Sergio]** ¿Usas algún programa de facturación? Si es así, cuál y qué te parece.
+Yo siempre he facturado con Excel y con Billin. Para un autónomo con pocas facturas al mes, una hoja de cálculo bien hecha basta mientras la ley lo permita, pero un programa te ahorra errores de numeración y te deja los informes trimestrales hechos. Billin, que ahora se llama TS Facturas Billin, ya está adaptado a Verifactu. Sus planes empiezan en 6,60 € al mes más IVA con pago anual, y tiene 30 días de prueba gratis. Precio comprobado el 8 de diciembre de 2026.
+
+Si facturas muy poco, Hacienda también ofrece una aplicación gratuita para emitir facturas que cumplen con Verifactu.
 
 ## Cuota de autónomos y precios
 

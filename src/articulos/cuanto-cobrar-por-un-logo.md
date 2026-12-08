@@ -10,12 +10,12 @@ destacado: false
 probado: false
 herramientas: []
 borrador: true
-# PENDIENTE: opinión de Sergio en los huecos marcados y OK al texto
+# PENDIENTE: OK de Sergio al texto
 ---
 
 «¿Cuánto me cobras por un logo?» es la pregunta que más miedo da a quien empieza. La respuesta honesta es que depende, pero «depende» no es un presupuesto. Esta guía te da un método para calcular un precio que puedas explicar y defender, en lugar de inventarte una cifra.
 
-> **[Pendiente Sergio]** Tu experiencia: qué ves que cobran tus alumnos al empezar, o el error de precio más habitual.
+Muchos de mis alumnos, cuando empiezan, cobran 50 euros por un logo. Es lo peor que pueden hacer: no cubre ni las horas, enseña al cliente que tu trabajo vale eso y te encierra en clientes que solo buscan precio.
 
 ## Un logo no es un dibujo: es un proceso
 
@@ -48,8 +48,6 @@ La mitad de los problemas con un logo vienen de no haber dejado claro qué entra
 - **Formatos y archivos que entregas.**
 - **Qué derechos cedes** y para qué usos.
 - **Plazos** y qué pasa si el cliente se retrasa en dar respuestas.
-
-> **[Pendiente Sergio]** ¿Cuántas propuestas y revisiones recomiendas incluir?
 
 ## Errores habituales
 
