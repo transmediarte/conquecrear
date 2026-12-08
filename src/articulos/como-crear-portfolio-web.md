@@ -9,6 +9,8 @@ actualizado: 2026-12-08
 destacado: true
 probado: false
 herramientas: [hostinger]
+imagen: /articulos/como-crear-portfolio-web.webp
+imagenAlt: "Tableta mostrando una web de portfolio con ilustraciones, diseño de producto y packaging en cuadrícula"
 borrador: false
 ---
 
