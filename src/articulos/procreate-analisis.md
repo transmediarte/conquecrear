@@ -11,7 +11,7 @@ probado: true
 veredicto: "La app de dibujo más fluida del iPad, por un pago único que cuesta menos que un mes de cualquier suscripción. Para ilustrar, no le echo nada en falta."
 herramientas: [procreate]
 producto: "Procreate"
-borrador: true
+borrador: false
 # PENDIENTE: OK de Sergio al texto
 ---
 
