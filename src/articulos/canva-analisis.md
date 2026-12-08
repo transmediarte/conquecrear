@@ -12,6 +12,8 @@ veredicto: "Esencial para redes sociales. Para una publicación tan efímera com
 herramientas: []
 producto: Canva
 borrador: false
+imagen: /articulos/canva-analisis.webp
+imagenAlt: "Mano sosteniendo un móvil con el editor de vídeo de Canva abierto junto a una taza de café"
 ---
 
 Pago Canva Pro y creo que es esencial para redes sociales. Que sí, que Adobe está muy bien, pero para hacer una publicación tan efímera como un reel, Canva es mucho mejor por rápido.
