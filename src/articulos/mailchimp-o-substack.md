@@ -11,6 +11,8 @@ probado: true
 veredicto: "Substack si quieres escribir y crear comunidad. Mailchimp si gestionas grandes bases de datos de clientes."
 herramientas: []
 borrador: false
+imagen: /articulos/mailchimp-o-substack.webp
+imagenAlt: "Logotipos de Mailchimp y Substack enfrentados con un rayo y la palabra VS"
 ---
 
 Usaba Mailchimp para llevar a clientes con grandes bases de datos. Para mi propia newsletter uso Substack, porque Mailchimp no tiene esa función de blog que tanto me gusta. Son dos herramientas que sirven para enviar correos, pero piensan en cosas distintas.
