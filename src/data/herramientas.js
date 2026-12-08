@@ -42,6 +42,34 @@ export const herramientas = {
     planes: {
       app: { nombre: 'Procreate', precio: 14.99 }
     }
+  },
+  'huion-kamvas-13': {
+    nombre: 'Huion Kamvas 13 (Gen 3)',
+    web: 'https://www.huion.com/es/pen_display/Kamvas/kamvas-13-gen-3.html',
+    enlace: 'https://www.amazon.es/dp/B0CXXMJLB9?tag=conquecrear-21',
+    comprobado: '2026-12-08',
+    nota: 'precio de lanzamiento en Europa, IVA incluido; varía según tienda y ofertas',
+    planes: {
+      base: { nombre: 'Kamvas 13 (Gen 3)', precio: 279 }
+    }
+  },
+  'wacom-cintiq-16': {
+    nombre: 'Wacom Cintiq 16 (2025)',
+    web: 'https://www.wacom.com/es-es/products/pen-displays/wacom-cintiq',
+    enlace: 'https://www.amazon.es/dp/B0FGJWLXHS?tag=conquecrear-21',
+    comprobado: '2026-12-08',
+    nota: 'precio en una tienda española, IVA incluido; varía según tienda y ofertas',
+    planes: {
+      base: { nombre: 'Cintiq 16 (2025)', precio: 771.73 }
+    }
+  },
+  'xppen-artist-pro-16': {
+    nombre: 'XPPen Artist Pro 16 (Gen 2)',
+    web: 'https://www.xp-pen.es/',
+    enlace: 'https://www.amazon.es/s?k=xppen+artist+pro+16+gen+2&tag=conquecrear-21',
+    comprobado: '2026-12-08',
+    nota: 'precio variable según tienda',
+    planes: {}
   }
 };
 
