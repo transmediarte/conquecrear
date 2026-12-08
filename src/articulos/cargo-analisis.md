@@ -12,6 +12,8 @@ veredicto: "Lioso, caro para empezar y con plantillas con tanta personalidad que
 herramientas: []
 producto: "Cargo"
 borrador: false
+imagen: /articulos/cargo-analisis.webp
+imagenAlt: "Plantilla de Cargo con tipografía enorme en negro sobre fondo rojo intenso"
 ---
 
 Cargo tiene fama entre diseñadores y artistas como la plataforma «con estilo» para montar un portfolio. La he probado, y mi opinión es menos entusiasta que su fama: es liosa, cara para empezar y sus plantillas tienen tanta personalidad que acabarás cansándote de ellas.
