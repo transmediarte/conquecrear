@@ -11,6 +11,8 @@ probado: true
 veredicto: "La app de dibujo más fluida del iPad, por un pago único que cuesta menos que un mes de cualquier suscripción. Para ilustrar, no le echo nada en falta."
 herramientas: [procreate]
 producto: "Procreate"
+imagen: /articulos/procreate-analisis.webp
+imagenAlt: "iPad con una ilustración a medio colorear y un Apple Pencil trazando una pincelada de color"
 borrador: false
 # PENDIENTE: OK de Sergio al texto
 ---
