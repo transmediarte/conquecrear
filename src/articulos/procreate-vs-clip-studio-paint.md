@@ -11,6 +11,8 @@ probado: true
 veredicto: "Clip Studio es más completo, pero cuesta mucho más aprenderlo y en iPad no es lo más fluido. Procreate para dibujar a gusto; Clip Studio si haces cómic o animación en serio."
 herramientas: [procreate]
 borrador: false
+imagen: /articulos/procreate-vs-clip-studio-paint.webp
+imagenAlt: "Ilustración de un creativo pensativo con un lápiz entre Procreate y Clip Studio Paint, con un gran VS"
 ---
 
 He usado los dos durante años: Procreate en el iPad desde 2017 y Clip Studio Paint tanto en iPad como en Windows. No compiten exactamente en lo mismo, y elegir bien depende sobre todo de qué dibujas y de cuánto tiempo quieres dedicar a aprender la herramienta.
