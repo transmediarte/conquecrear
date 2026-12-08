@@ -59,5 +59,3 @@ ChatGPT fue la puerta de entrada de casi todo el mundo a la IA y sigue siendo la
 - **Para generar imágenes:** Gemini con Nano Banana. Claude no genera imágenes, así que conviene combinarlas.
 - **Para investigar a partir de tus documentos:** Gemini con NotebookLM.
 - **Si solo quieres pagar una:** Claude, y usar la versión gratuita de Gemini para las imágenes.
-
-<p><small>Transparencia: este artículo está escrito con la ayuda de Claude, la IA que uso a diario. La opinión y el veredicto son míos.</small></p>
