@@ -1,5 +1,5 @@
 ---
-titulo: "Por qué no uso WordPress para la web de un creativo (y cuándo sí)"
+titulo: "Por qué ya no uso WordPress para todo (y cuándo sí tiene sentido)"
 descripcion: "WordPress no es la única forma de tener una web. Cuándo te complica la vida, qué alternativas hay para un portfolio o una web de creativo y en qué casos sigue siendo la mejor opción."
 fase: publicar
 subcategoria: webs
@@ -10,10 +10,10 @@ destacado: false
 probado: true
 herramientas: [hostinger]
 borrador: true
-# PENDIENTE: opinión de Sergio en los huecos marcados y OK al texto
+# PENDIENTE: OK de Sergio al texto
 ---
 
-> **[Pendiente Sergio]** Tu postura en tus palabras: por qué dices que WordPress no es buena opción para la mayoría de webs de creativos. Este es el artículo más tuyo de la web; cuanto más directo, mejor.
+Durante años usé WordPress para todo. Hoy ya no tiene sentido: por velocidad y por la facilidad que me dan los constructores de webs y la inteligencia artificial. Puede tener su uso, pero nunca tan masivo como hace unos años.
 
 WordPress mueve una parte enorme de internet, y eso hace que mucha gente lo dé por hecho: si quieres una web, instalas WordPress. Para la web de un diseñador, un ilustrador o un pequeño estudio, muchas veces es matar moscas a cañonazos. Esta web, sin ir más lejos, no usa WordPress.
 
@@ -27,11 +27,9 @@ WordPress mueve una parte enorme de internet, y eso hace que mucha gente lo dé 
 
 **Plantillas que se parecen.** Los temas más vendidos se repiten en miles de webs. Para un portfolio, que debería ser una extensión de tu forma de crear, empezar desde una plantilla que usa medio mundo es justo lo contrario de lo que necesitas.
 
-> **[Pendiente Sergio]** Alguna experiencia concreta: una web que se rompió con una actualización, un cliente atrapado en un tema, etc.
-
 ## Qué usar en su lugar
 
-Depende de lo que sepas y de lo que quieras controlar:
+Lo que ha cambiado en los últimos años es que hacer una web sin WordPress ya no exige saber programar a fondo. Los constructores visuales son cada vez más potentes, y con la ayuda de la IA hoy se puede montar una web a medida en mucho menos tiempo. Depende de lo que sepas y de lo que quieras controlar:
 
 - **Una web estática hecha a mano o con un generador** como Astro, que es lo que usa esta web. No hay base de datos ni plugins que actualizar, carga rapidísimo y se puede alojar gratis o casi gratis. Lo explicamos en la [guía para crear tu portfolio web](/publicar/portfolio/como-crear-portfolio-web/).
 - **Un creador de webs visual,** como el de Hostinger, Framer o Cargo, si no quieres tocar código. Tú diseñas y ellos se ocupan del mantenimiento.
@@ -44,8 +42,6 @@ No todo es blanco o negro. WordPress sigue siendo una buena opción en algunos c
 - **Tiendas online con muchos productos,** gracias a WooCommerce y a su ecosistema de integraciones.
 - **Webs que actualizan muchas personas sin conocimientos técnicos** y necesitan un panel de edición conocido.
 - **Proyectos que necesitan funciones muy concretas** que ya existen como plugin y costaría mucho desarrollar.
-
-> **[Pendiente Sergio]** Tú tienes tiendas en WordPress con WooCommerce (kituxui y la tienda de Transmediarte). Conviene decirlo para que el artículo sea coherente: por qué ahí sí lo usas.
 
 ## En resumen
 

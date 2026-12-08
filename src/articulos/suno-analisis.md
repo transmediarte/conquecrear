@@ -8,14 +8,14 @@ fecha: 2026-12-09
 actualizado: 2026-12-09
 destacado: false
 probado: true
-veredicto: "[Pendiente Sergio: tu veredicto en una o dos frases]"
+veredicto: "Impresionante para hacer canciones desde cero, y una barbaridad si sabes algo de música: te eleva al máximo. Eso sí, es IA pura."
 herramientas: []
 producto: "Suno"
 borrador: true
-# PENDIENTE: opinión de Sergio en los huecos marcados y OK al texto
+# PENDIENTE: OK de Sergio al texto
 ---
 
-> **[Pendiente Sergio]** Desde cuándo usas Suno, para qué (canciones propias, música para vídeos, proyectos de clase…) y qué plan tienes.
+Suno es muy impresionante. Lo uso con el plan de pago, sobre todo para dos cosas: los arreglos de mis canciones y la música de videojuegos.
 
 ## Qué es Suno
 
@@ -25,7 +25,7 @@ Para un creativo que no es músico, abre una puerta que antes estaba cerrada: te
 
 ## Lo que hace bien
 
-> **[Pendiente Sergio]** Lo que más te gusta de Suno, con tus palabras.
+Es verdad que te hace canciones desde cero, pero donde de verdad brilla es si sabes un poco de música. Si haces tus propias bases o cantas, es la hostia: te eleva al máximo.
 
 - **Calidad sorprendente en estilos populares.** Pop, rock, electrónica, lofi o bandas sonoras suenan muy creíbles en las versiones recientes.
 - **Rapidez.** De la idea a una canción completa en minutos, y con varias versiones para elegir.
@@ -33,7 +33,7 @@ Para un creativo que no es músico, abre una puerta que antes estaba cerrada: te
 
 ## Lo que no hace (o hace peor)
 
-> **[Pendiente Sergio]** Lo que no te convence o echas en falta.
+Y no hay que perder de vista lo que es: IA pura. Lo que sale no lo has tocado tú, y conviene tenerlo claro según dónde y cómo vayas a usarlo.
 
 - **Las letras en español mejoran, pero fallan.** Acentos y pronunciación a veces se tuercen; conviene revisar cada toma.
 - **Poco control fino.** No es un estudio de grabación: si necesitas cambiar un compás concreto o una mezcla exacta, se queda corto.
@@ -48,13 +48,15 @@ Dos matices importantes sobre los derechos:
 - **Los derechos comerciales no son retroactivos.** Lo que generaste con el plan gratuito sigue siendo de uso personal aunque después te pases a uno de pago.
 - **Las canciones creadas mientras pagas siguen siendo tuyas para usarlas comercialmente** aunque canceles después la suscripción.
 
-Si vas a usar la música en un proyecto de cliente, en un vídeo monetizado o en una tienda, revisa siempre las condiciones vigentes de Suno antes de publicar.
+Con un plan de pago puedes vender tus creaciones y publicarlas en Spotify y otras plataformas. Si vas a usar la música en un proyecto de cliente, en un vídeo monetizado o en una tienda, revisa siempre las condiciones vigentes de Suno antes de publicar.
 
 <p><a class="boton boton-verde" href="https://suno.com/" rel="nofollow" data-herramienta="suno">Probar Suno</a></p>
 
 ## Para quién es
 
-> **[Pendiente Sergio]** Para quién lo recomiendas y para quién no.
+- **Si sabes algo de música:** es donde más rinde. Úsalo para arreglos, para probar ideas o para vestir tus bases y tu voz.
+- **Si necesitas música para tus proyectos:** vídeos, podcasts o videojuegos con música propia, sin depender de bibliotecas de audio.
+- **Si quieres publicar y vender lo que haces:** necesitas un plan de pago.
 
 ## Preguntas frecuentes
 

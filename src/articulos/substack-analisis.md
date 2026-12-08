@@ -8,14 +8,14 @@ fecha: 2026-12-09
 actualizado: 2026-12-09
 destacado: false
 probado: true
-veredicto: "[Pendiente Sergio: tu veredicto en una o dos frases]"
+veredicto: "Bueno, bonito y gratis. Para opinar y tener tu newsletter sin complicarte, cuesta mucho encontrar algo mejor."
 herramientas: []
 producto: "Substack"
 borrador: true
-# PENDIENTE: opinión de Sergio en los huecos marcados y OK al texto
+# PENDIENTE: OK de Sergio al texto
 ---
 
-> **[Pendiente Sergio]** Desde cuándo publicas en Substack, qué publicas allí (Transmediarte, fanzines, artículos…) y si tienes suscripciones de pago.
+Publico en Substack para poder opinar de cosas y tener una newsletter. No cobro a mis lectores: lo uso gratis, y para eso es difícil pedirle más. Bueno, bonito y gratis.
 
 ## Qué es Substack
 
@@ -25,15 +25,11 @@ Para un creativo, su gran ventaja es que junta en un solo sitio tres cosas que n
 
 ## Lo que hace bien
 
-> **[Pendiente Sergio]** Lo que más te gusta de Substack, con tus palabras.
-
 - **Empezar cuesta cero.** Publicar es gratis aunque tengas miles de suscriptores, mientras tu contenido sea gratuito.
 - **Descubrimiento.** Las recomendaciones entre publicaciones y Notes ayudan a que te encuentren lectores que no te conocían, algo que una newsletter en tu propia web no tiene.
 - **Te olvidas de la técnica.** Envíos, web, suscripciones y pagos vienen resueltos.
 
 ## Lo que no hace (o hace peor)
-
-> **[Pendiente Sergio]** Lo que no te convence o echas en falta.
 
 - **Diseño muy limitado.** Todas las publicaciones se parecen. Para un creativo que cuida su imagen, es la pega más evidente.
 - **Automatizaciones básicas.** No hay secuencias de bienvenida elaboradas ni segmentación avanzada como en herramientas de email marketing.
@@ -41,7 +37,7 @@ Para un creativo, su gran ventaja es que junta en un solo sitio tres cosas que n
 
 ## Cuánto cuesta
 
-Substack no cobra cuota mensual. Si activas las suscripciones de pago, se queda el 10 % de cada pago, y Stripe, que procesa los cobros, cobra además su comisión por tarjeta: 2,9 % más 0,30 dólares por transacción, más un pequeño porcentaje por los pagos recurrentes. En la práctica te quedas con algo menos del 87 % de lo que pagan tus lectores. Datos comprobados el 9 de diciembre de 2026.
+Si lo usas como yo, nada: Substack no cobra cuota mensual ni por número de suscriptores. Solo cobra si activas las suscripciones de pago, se queda el 10 % de cada pago, y Stripe, que procesa los cobros, cobra además su comisión por tarjeta: 2,9 % más 0,30 dólares por transacción, más un pequeño porcentaje por los pagos recurrentes. En la práctica te quedas con algo menos del 87 % de lo que pagan tus lectores. Datos comprobados el 9 de diciembre de 2026.
 
 Puedes activar el pago y seguir publicando todo gratis, de modo que la suscripción sea una forma voluntaria de apoyarte.
 
@@ -49,7 +45,9 @@ Puedes activar el pago y seguir publicando todo gratis, de modo que la suscripci
 
 ## Para quién es
 
-> **[Pendiente Sergio]** Para quién lo recomiendas y para quién no.
+- **Si quieres opinar, escribir y tener una newsletter sin pagar nada:** es la mejor opción para empezar.
+- **Si tu newsletter es un negocio con muchos suscriptores de pago:** haz números, porque una cuota fija puede salirte más barata que el 10 %.
+- **Si para ti el diseño de la newsletter es parte de tu marca:** te vas a sentir limitado.
 
 ## Preguntas frecuentes
 
