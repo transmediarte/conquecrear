@@ -9,8 +9,7 @@ actualizado: 2026-12-08
 destacado: true
 probado: false
 herramientas: [hostinger]
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
 Llevo años revisando portfolios de alumnos de diseño, ilustración y comunicación, y el fallo más repetido no es técnico. Casi todos se parecen: fondo blanco, tipografía de palo seco, una cuadrícula de miniaturas y un «Hola, soy diseñador» en la portada. Parecen correctos, pero no dicen nada de quien los ha hecho.
