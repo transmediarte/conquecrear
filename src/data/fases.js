@@ -57,6 +57,7 @@ export const fases = [
   },
   {
     slug: 'gestionar',
+    imagen: '/ilustracion-gestionar.webp',
     nombre: 'Gestionar',
     color: '#AEB8FF',
     suave: '#E9ECFF',
