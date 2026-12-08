@@ -11,8 +11,7 @@ probado: true
 veredicto: "Buena opción para hacer un portfolio sin saber programar, con una interfaz engorrosa pero potente. Da buenos resultados si le dedicas mucho tiempo."
 herramientas: []
 producto: "Framer"
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
 Framer es una buena opción para hacer un portfolio sin saber programar, pero eso no quita que sea complicado. Su interfaz es engorrosa, aunque muy potente, y los resultados son buenos si le dedicas mucho tiempo. Esa es la idea con la que conviene entrar: no es un creador de webs de arrastrar y soltar en una tarde.
