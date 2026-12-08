@@ -40,6 +40,7 @@ export const fases = [
   },
   {
     slug: 'difundir',
+    imagen: '/ilustracion-difundir.webp',
     nombre: 'Difundir',
     color: '#FF9A8B',
     suave: '#FFE4E0',
