@@ -10,8 +10,9 @@ destacado: true
 probado: true
 veredicto: "Claude para todo; para generar imágenes, Nano Banana de Gemini. ChatGPT, cada vez menos."
 herramientas: []
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
+imagen: /articulos/chatgpt-gemini-o-claude.webp
+imagenAlt: "Iconos de Claude, ChatGPT y Gemini enfrentados"
 ---
 
 Uso Claude para todo, y las otras, la que tenga a mano cuando necesito generar imágenes. Gemini lo uso para investigar, sobre todo con NotebookLM. ChatGPT, cada vez menos: en mi experiencia sus versiones han bajado mucho de calidad, y el modelo del plan Go, que tengo por una promoción, me parece muy malo.
@@ -33,7 +34,9 @@ Precios para España comprobados el 8 de diciembre de 2026. Los tres tienen vers
 
 ## Claude: la que uso para todo
 
-Claude es la que mejor me conoce: recuerda el contexto de mis proyectos y de cómo trabajo, y eso hace que cada respuesta parta de donde lo dejé. Para un creativo, además, tiene algo que las otras no ofrecen igual: puede crear documentos, presentaciones, páginas web y diseños que se abren en un editor visual, con una forma de trabajar que recuerda a Figma, y los artefactos, pequeñas webs y herramientas que se pueden compartir con un enlace.
+Para mí es la mejor de las tres, y con mucha diferencia, en lo que más hago: organizar mi día a día, hacer webs, programar y crear sistemas de diseño.
+
+Además, es la que mejor me conoce: recuerda el contexto de mis proyectos y de cómo trabajo, y eso hace que cada respuesta parta de donde lo dejé. Para un creativo, además, tiene algo que las otras no ofrecen igual: puede crear documentos, presentaciones, páginas web y diseños que se abren en un editor visual, con una forma de trabajar que recuerda a Figma, y los artefactos, pequeñas webs y herramientas que se pueden compartir con un enlace.
 
 Su pega es clara: no genera imágenes. Puede analizar una imagen, escribirte el concepto o el texto de un cartel, pero para dibujarlo necesitas otra herramienta.
 
@@ -55,7 +58,7 @@ ChatGPT fue la puerta de entrada de casi todo el mundo a la IA y sigue siendo la
 
 ## Cuál elegir
 
-- **Para casi todo lo que hace un creativo:** textos, ideas, presentaciones, documentos, código o una web, Claude. Es la que recomiendo a todos.
+- **Para casi todo lo que hace un creativo:** organizar el día a día, textos, ideas, presentaciones, webs, programación o sistemas de diseño, Claude. Es la que recomiendo a todos.
 - **Para generar imágenes:** Gemini con Nano Banana. Claude no genera imágenes, así que conviene combinarlas.
 - **Para investigar a partir de tus documentos:** Gemini con NotebookLM.
 - **Si solo quieres pagar una:** Claude, y usar la versión gratuita de Gemini para las imágenes.
