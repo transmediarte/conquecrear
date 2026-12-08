@@ -10,6 +10,8 @@ destacado: false
 probado: true
 herramientas: [hostinger]
 borrador: false
+imagen: /articulos/cuando-no-usar-wordpress.webp
+imagenAlt: "Funeral bajo la lluvia con un ataúd con el logotipo de WordPress y un hombre con gafas despidiéndose"
 ---
 
 Durante años usé WordPress para todo. Hoy ya no tiene sentido: por velocidad y por la facilidad que me dan los constructores de webs y la inteligencia artificial. Puede tener su uso, pero nunca tan masivo como hace unos años.
