@@ -9,7 +9,7 @@ actualizado: 2026-12-08
 destacado: false
 probado: false
 herramientas: []
-borrador: true
+borrador: false
 imagen: /articulos/la-ia-va-a-quitar-trabajo-a-los-disenadores.webp
 imagenAlt: "Hombre con gafas y barba abrazando una tableta mientras un robot con el logotipo de OpenAI intenta quitársela"
 ---
