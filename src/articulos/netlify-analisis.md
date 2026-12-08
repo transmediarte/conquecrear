@@ -12,6 +12,8 @@ veredicto: "Un pepino para publicar webs estáticas. Para un portfolio que no se
 herramientas: []
 producto: Netlify
 borrador: false
+imagen: /articulos/netlify-analisis.webp
+imagenAlt: "Dibujo de Sergio con gorra y gafas sonriendo frente a un monitor con su portfolio publicado"
 ---
 
 Netlify me parece un pepino para hacer despliegues. Subes tu web y en unos segundos está publicada, con su dirección segura y lista para enseñar. Para un portfolio que no se va a mover mucho, mola: es muchísimo más fácil que hacerlo con GitHub, aunque menos potente.
