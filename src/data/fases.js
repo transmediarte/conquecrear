@@ -3,13 +3,14 @@
 export const fases = [
   {
     slug: 'crear',
+    imagen: '/ilustracion-crear.webp',
     nombre: 'Crear',
     color: '#1FD16B',
     suave: '#E3F8EA',
     borde: '#0A7A3D',
     lema: 'Herramientas para dar forma a tus ideas: IA, dibujo digital, imagen y sonido.',
     resumen: 'IA para diseño, tabletas, apps de dibujo y herramientas de imagen.',
-    ilustracion: 'Un creativo dibujando en una tableta mientras pequeñas herramientas de IA le pasan pinceles y colores.',
+    ilustracion: 'Un creativo dibujando con lápiz en su tableta, en un estudio lleno de bocetos.',
     subcategorias: [
       { slug: 'ia-imagen', nombre: 'IA para imagen', descripcion: 'Generadores de imágenes con IA para trabajo profesional.' },
       { slug: 'ia-vectores-logos', nombre: 'IA para vectores y logos', descripcion: 'Herramientas de IA que trabajan en vectorial y ayudan con identidad visual.' },
@@ -29,7 +30,7 @@ export const fases = [
     borde: '#8A6400',
     lema: 'Todo lo que necesitas para enseñar tu trabajo al mundo: portfolio, web y hosting.',
     resumen: 'Hosting, portfolios y webs para enseñar tu trabajo.',
-    ilustracion: 'Una ilustradora colgando sus obras en una galería que en realidad es una página web.',
+    ilustracion: 'Una ilustradora colgando sus obras en una galería.',
     subcategorias: [
       { slug: 'hosting', nombre: 'Hosting', descripcion: 'Dónde alojar tu web o tu portfolio sin complicarte.' },
       { slug: 'portfolio', nombre: 'Portfolios', descripcion: 'Plataformas y formas de crear tu portfolio online.' },
@@ -47,7 +48,7 @@ export const fases = [
     borde: '#9E3A2C',
     lema: 'Haz que tu trabajo llegue a quien tiene que verlo: redes, newsletters y contenidos.',
     resumen: 'Redes sociales, newsletters y programación de contenidos.',
-    ilustracion: 'Un megáfono que lanza pequeñas ilustraciones que se convierten en publicaciones.',
+    ilustracion: 'Una creativa con un megáfono del que salen sus ilustraciones y publicaciones.',
     subcategorias: [
       { slug: 'redes-sociales', nombre: 'Redes sociales', descripcion: 'Programar, analizar y gestionar tus redes.' },
       { slug: 'newsletter', nombre: 'Newsletters', descripcion: 'Herramientas para crear y enviar tu newsletter.' }
