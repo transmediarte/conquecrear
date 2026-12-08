@@ -13,6 +13,8 @@ herramientas: [hostinger]
 producto: "Hostinger"
 borrador: false
 # PENDIENTE: cambiar el enlace en src/data/herramientas.js cuando llegue el de afiliado
+imagen: /articulos/hostinger-analisis.webp
+imagenAlt: "Logotipo de Hostinger sobre fondo morado"
 ---
 
 ## Mi experiencia con Hostinger
