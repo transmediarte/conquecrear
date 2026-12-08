@@ -14,7 +14,7 @@ borrador: true
 # PENDIENTE: OK de Sergio al texto
 ---
 
-He tenido cinco o seis iPad a lo largo de los años, y de la gama actual he probado el iPad básico, el iPad Air de 11 y de 13 pulgadas y el iPad Pro. Para mí la elección fue el **iPad Air de 13 pulgadas**, y en esta comparativa explico por qué y cuándo te conviene otro.
+He tenido cinco o seis iPad a lo largo de los años. De la gama actual he probado el iPad básico, el iPad Air de 11 y de 13 pulgadas y el iPad Pro, y tengo además un iPad mini. Para mí la elección fue el **iPad Air de 13 pulgadas**, y en esta comparativa explico por qué y cuándo te conviene otro.
 
 ## Lo que importa de verdad para dibujar
 
@@ -31,7 +31,7 @@ Para ilustrar, el chip importa mucho menos de lo que parece. Lo que marca la dif
 | Tamaños | 11" | 11" y 13" | 11" y 13" | 8,5" |
 | Pantalla | Liquid Retina | Liquid Retina | Ultra Retina XDR (OLED) | Super Retina XDR (OLED) |
 | Lápiz | Apple Pencil (USB-C) o de 1.ª generación | Apple Pencil Pro o USB-C | Apple Pencil Pro o USB-C | Apple Pencil Pro |
-| ¿Lo he probado? | Sí | Sí, los dos tamaños | Sí | No |
+| ¿Lo he probado? | Sí | Sí, los dos tamaños | Sí | Sí, pero no para dibujar |
 
 Los precios cambian con cada lanzamiento y con las ofertas, así que consulta el actual en la web de Apple o en la tienda antes de decidir.
 
@@ -65,7 +65,7 @@ Si tu presupuesto solo llega a este modelo, sirve para empezar, pero cómpralo s
 
 ## ¿Y el iPad mini?
 
-No lo he probado para dibujar. Es compatible con el Apple Pencil Pro y su pantalla es de gran calidad, pero 8,5 pulgadas se quedan pequeñas para ilustrar. Tiene sentido como cuaderno de bocetos de bolsillo, no como herramienta principal.
+Tengo uno, y lo uso para consumir contenido: leer, ver vídeos, revisar cosas en el sofá. Para eso es estupendo. Para dibujar, no sirve: aunque el modelo actual es compatible con el Apple Pencil Pro, la pantalla se queda demasiado pequeña para ilustrar con comodidad. No lo compres pensando en dibujar.
 
 ## Qué Apple Pencil necesitas
 
