@@ -10,6 +10,8 @@ destacado: true
 probado: true
 veredicto: "El iPad Air de 13 pulgadas: pantalla grande para dibujar, compatible con el Apple Pencil Pro y potencia de sobra. El Pro solo compensa si editas vídeo exigente."
 herramientas: [procreate]
+imagen: /articulos/que-ipad-comprar-para-dibujar.webp
+imagenAlt: "iPad de distintos tamaños sobre una mesa, del más grande al mini, con un Apple Pencil delante"
 borrador: false
 ---
 
