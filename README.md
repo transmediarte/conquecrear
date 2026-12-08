@@ -61,3 +61,7 @@ Al cambiar un dato en ese archivo, se actualiza en todos los artículos. Una mar
 ## Amazon Afiliados
 
 ID de afiliado: `conquecrear-21`. Enlace a un producto: `https://www.amazon.es/dp/ASIN?tag=conquecrear-21`, siempre con `rel="sponsored nofollow"`. El aviso obligatorio de Amazon ya está en el pie y en /afiliacion/. La cuenta es provisional hasta conseguir 3 ventas en 180 días (registro: 8 de diciembre de 2026).
+
+## Calculadora de cuota de autónomos
+
+Las tablas y el tipo están en `src/data/autonomos.js`. Cambian cada año: revisarlas en enero con la página oficial de la Seguridad Social y actualizar `anio`, `comprobado`, `tipo`, `tarifaPlana` y `tramos`.

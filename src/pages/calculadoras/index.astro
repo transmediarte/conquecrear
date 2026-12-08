@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { fases } from '../../data/fases.js';
-const calculadoras = fases.filter((f) => f.calculadora).map((f) => ({ ...f.calculadora, fase: f }));
+const calculadoras = fases.flatMap((f) => (f.calculadoras || []).map((c) => ({ ...c, fase: f })));
 ---
 <Base titulo="Calculadoras para creativos" descripcion="Calculadoras gratuitas para diseñadores, ilustradores y creativos: tarifa freelance, coste de tus herramientas y más." faseActiva="calculadoras">
   <section style="background:var(--lavanda); border-bottom:2px solid var(--tinta)">

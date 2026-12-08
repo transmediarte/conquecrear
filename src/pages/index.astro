@@ -6,7 +6,7 @@ import { articulos } from '../data/articulos.js';
 
 const recientes = articulos.slice(0, 6);
 const tareas = fases.flatMap((f) => f.tareas.map((t) => ({ texto: t, url: `/${f.slug}/` })));
-const calculadoras = fases.filter((f) => f.calculadora).map((f) => f.calculadora);
+const calculadoras = fases.flatMap((f) => f.calculadoras || []);
 ---
 <Base>
   <section class="contenedor" style="padding-top:40px; padding-bottom:72px; display:flex; flex-wrap:wrap; gap:48px; align-items:center">

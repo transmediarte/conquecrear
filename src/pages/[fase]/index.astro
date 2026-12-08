@@ -72,17 +72,19 @@ const cuenta = (sub) => deLaFase.filter((a) => a.subcategoria === sub).length;
       : <div class="vacio">Estamos probando las primeras herramientas de {fase.nombre}. Muy pronto, aquí.</div>}
   </section>
 
-  {fase.calculadora && (
-    <section class="contenedor" style="padding-bottom:40px">
-      <div style={`border-radius:32px; background:${fase.suave}; border:2px solid var(--tinta); padding:clamp(24px, 4vw, 40px); display:flex; flex-wrap:wrap; gap:20px; align-items:center; justify-content:space-between`}>
-        <div style="flex:1 1 360px; min-width:0">
-          <h2 style="font-weight:800; font-size:30px">{fase.calculadora.nombre}</h2>
-          <p style="margin:8px 0 0; font-size:17px; color:var(--gris)">{fase.calculadora.texto}</p>
+  {(fase.calculadoras || []).length > 0 && (
+    <section class="contenedor" style="padding-bottom:40px; display:flex; flex-direction:column; gap:20px">
+      {fase.calculadoras.map((c) => (
+        <div style={`border-radius:32px; background:${fase.suave}; border:2px solid var(--tinta); padding:clamp(24px, 4vw, 40px); display:flex; flex-wrap:wrap; gap:20px; align-items:center; justify-content:space-between`}>
+          <div style="flex:1 1 360px; min-width:0">
+            <h2 style="font-weight:800; font-size:30px">{c.nombre}</h2>
+            <p style="margin:8px 0 0; font-size:17px; color:var(--gris)">{c.texto}</p>
+          </div>
+          {c.url
+            ? <a class="boton boton-tinta" href={c.url}>Abrir calculadora</a>
+            : <span class="etiqueta etiqueta-probado" style="font-size:15px; padding:10px 18px">Próximamente</span>}
         </div>
-        {fase.calculadora.url
-          ? <a class="boton boton-tinta" href={fase.calculadora.url}>Abrir calculadora</a>
-          : <span class="etiqueta etiqueta-probado" style="font-size:15px; padding:10px 18px">Próximamente</span>}
-      </div>
+      ))}
     </section>
   )}
 </Base>

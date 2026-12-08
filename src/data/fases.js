@@ -19,7 +19,7 @@ export const fases = [
       { slug: 'apps-dibujo', nombre: 'Apps de dibujo', descripcion: 'Aplicaciones para ilustrar y pintar en digital.' }
     ],
     tareas: ['Generar imágenes con IA', 'Crear un logo', 'Dibujar en digital', 'Hacer música con IA'],
-    calculadora: { nombre: '¿Con qué IA lo hago?', texto: 'Dinos la tarea y tu presupuesto y te recomendamos dos o tres opciones.', url: null }
+    calculadoras: [{ nombre: '¿Con qué IA lo hago?', texto: 'Dinos la tarea y tu presupuesto y te recomendamos dos o tres opciones.', url: null }]
   },
   {
     slug: 'publicar',
@@ -37,7 +37,7 @@ export const fases = [
       { slug: 'webs', nombre: 'Webs para creativos', descripcion: 'Creadores de webs y alternativas para tu presencia online.' }
     ],
     tareas: ['Montar mi portfolio', 'Elegir hosting', 'Crear mi web'],
-    calculadora: { nombre: '¿Qué hosting necesito?', texto: 'Según tus visitas, el peso de tus imágenes y si vas a vender.', url: null }
+    calculadoras: [{ nombre: '¿Qué hosting necesito?', texto: 'Según tus visitas, el peso de tus imágenes y si vas a vender.', url: null }]
   },
   {
     slug: 'difundir',
@@ -54,7 +54,7 @@ export const fases = [
       { slug: 'newsletter', nombre: 'Newsletters', descripcion: 'Herramientas para crear y enviar tu newsletter.' }
     ],
     tareas: ['Programar mis redes', 'Crear una newsletter'],
-    calculadora: null
+    calculadoras: []
   },
   {
     slug: 'gestionar',
@@ -72,7 +72,10 @@ export const fases = [
       { slug: 'organizacion', nombre: 'Organización', descripcion: 'Gestión de proyectos, clientes y tiempo.' }
     ],
     tareas: ['Saber cuánto cobrar', 'Facturar como autónomo'],
-    calculadora: { nombre: '¿Cuánto cobro?', texto: 'Tu tarifa freelance con gastos, cuota de autónomo e impuestos.', url: '/calculadoras/tarifa-freelance/' }
+    calculadoras: [
+      { nombre: '¿Cuánto cobro?', texto: 'Tu tarifa freelance con gastos, cuota de autónomo e impuestos.', url: '/calculadoras/tarifa-freelance/' },
+      { nombre: '¿Cuánto pago de autónomo?', texto: 'Tu tramo y tu cuota a la Seguridad Social según lo que facturas y gastas.', url: '/calculadoras/cuota-autonomos/' }
+    ]
   }
 ];
 
