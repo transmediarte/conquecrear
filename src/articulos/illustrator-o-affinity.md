@@ -11,6 +11,8 @@ probado: true
 veredicto: "Illustrator es el estándar para identidad y vector profesional; Affinity es una alternativa gratuita muy capaz, y en iPad gana con diferencia."
 herramientas: []
 borrador: false
+imagen: /articulos/illustrator-o-affinity.webp
+imagenAlt: "Icono de Illustrator frente al de Affinity, separados por un VS"
 ---
 
 Para logotipos, iconos, ilustración vectorial e identidad visual, la elección está entre Illustrator y el estudio vectorial de Affinity. Uso Illustrator a diario en Windows y Affinity en el iPad. Esta es la parte vectorial de la comparativa general [Adobe o Affinity](/crear/programas-diseno/adobe-o-affinity/).
