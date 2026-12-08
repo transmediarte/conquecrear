@@ -9,6 +9,8 @@ actualizado: 2026-12-08
 destacado: true
 probado: false
 herramientas: []
+imagen: /articulos/cuanto-cobrar-disenador-freelance.webp
+imagenAlt: "Un creativo pensativo ante una balanza con un reloj en un plato y monedas y billetes en el otro, junto a una calculadora sonriente"
 ---
 
 «¿Cuánto cobro?» es probablemente la pregunta más difícil para cualquier creativo que empieza por su cuenta. Se suele responder mirando lo que cobran otros o con una cifra que «suena bien». Las dos cosas fallan por lo mismo: no tienen en cuenta tus gastos, tus impuestos ni el tiempo que de verdad puedes cobrar.
