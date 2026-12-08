@@ -12,6 +12,8 @@ veredicto: "El editor para montajes rápidos cuando no tienes tiempo ni ganas de
 herramientas: []
 producto: CapCut
 borrador: false
+imagen: /articulos/capcut-analisis.webp
+imagenAlt: "Logotipo de CapCut sobre fondo negro con un degradado turquesa y violeta"
 ---
 
 CapCut lo usé y lo sigo usando para hacer montajes de vídeo rápidos, cuando no tengo ni tiempo ni ganas de abrir Premiere. Para eso es imbatible.

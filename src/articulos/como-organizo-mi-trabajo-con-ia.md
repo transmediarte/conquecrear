@@ -11,6 +11,8 @@ probado: true
 veredicto: "Dejar que la IA ordene el correo, prepare borradores y lleve el calendario es lo mejor que he hecho en mi vida para organizarme."
 herramientas: []
 borrador: false
+imagen: /articulos/como-organizo-mi-trabajo-con-ia.webp
+imagenAlt: "Dibujo de un robot sonriente organizando tareas en un tablero junto a un calendario y un portátil"
 ---
 
 Doy clase en varias universidades, llevo un estudio, proyectos propios y esta web. He probado gestores de tareas y siempre acababa igual: con el calendario y la bandeja de entrada desbordada. Hoy me organizo con Claude: me ordena el correo, me deja preparadas las respuestas en borrador y me lleva el calendario de clases y eventos. Es lo mejor que he hecho en mi vida y me ayuda muchísimo.
