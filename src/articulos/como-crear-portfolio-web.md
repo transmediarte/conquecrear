@@ -50,9 +50,9 @@ Es gratis y tiene comunidad: los estudios y los reclutadores buscan perfiles all
 
 Viene incluido en varias suscripciones de Creative Cloud y se conecta con Behance, así que publicar es rápido. Sus plantillas son limpias, pero también bastante previsibles: te va a costar salir del molde minimalista.
 
-### Si quieres un portfolio con personalidad sin programar: Cargo
+### Cargo: personalidad de sobra (quizá demasiada)
 
-Cargo nació para artistas y diseñadores, y sus plantillas se alejan mucho del portfolio de cuadrícula. Permite composiciones libres, tipografía con carácter y conectar tu dominio. Cuesta unos 14 dólares al mes con pago anual. Es una buena opción si tu estilo es experimental y no quieres tocar código.
+Cargo nació para artistas y diseñadores, y sus plantillas tienen mucha personalidad. Demasiada, quizá: son tan llamativas que acabarás cansándote de ellas, y es fácil que la plantilla hable más que tu trabajo. Además, es lioso y caro para empezar: 14 dólares al mes con pago anual. Si pillas alguna oferta, puede estar bien. Te lo cuento en el [análisis de Cargo](/publicar/portfolio/cargo-analisis/).
 
 ### Si quieres tu propia web con dominio sin programar: un creador de webs
 

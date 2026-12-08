@@ -8,14 +8,13 @@ fecha: 2026-12-08
 actualizado: 2026-12-08
 destacado: false
 probado: true
-veredicto: "Lioso, caro para empezar y con plantillas muy modernas que pasan de moda. Solo compensa si pillas una oferta."
+veredicto: "Lioso, caro para empezar y con plantillas con tanta personalidad que acabarás cansándote. Solo compensa si pillas una oferta."
 herramientas: []
 producto: "Cargo"
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
-Cargo tiene fama entre diseñadores y artistas como la plataforma «con estilo» para montar un portfolio. La he probado, y mi opinión es menos entusiasta que su fama: es liosa, cara para empezar y sus plantillas, aunque muy modernas, son de las que pasan de moda.
+Cargo tiene fama entre diseñadores y artistas como la plataforma «con estilo» para montar un portfolio. La he probado, y mi opinión es menos entusiasta que su fama: es liosa, cara para empezar y sus plantillas tienen tanta personalidad que acabarás cansándote de ellas.
 
 ## Qué es Cargo
 
@@ -33,7 +32,7 @@ Cargo es un constructor de webs pensado para creativos: portfolios, webs de arti
 
 **Es caro para empezar.** Cargo tiene un único plan, Standard, que cuesta 14 dólares al mes con pago anual. Para un primer portfolio, sobre todo si estás estudiando, hay opciones mucho más baratas o gratuitas. Precio comprobado el 8 de diciembre de 2026.
 
-**Sus plantillas son de dudoso gusto.** Son muy modernas, pero de esas que dentro de dos años se ven antiguas. Y como mucha gente parte de las mismas, acabas con un portfolio que se parece al de otros usuarios de Cargo.
+**Sus plantillas tienen demasiada personalidad.** Tienen mucha personalidad. Demasiada, quizá: son tan llamativas que acabarás cansándote de ellas, y como mucha gente parte de las mismas, la plantilla acaba hablando más que tu trabajo.
 
 ## ¿Merece la pena?
 
