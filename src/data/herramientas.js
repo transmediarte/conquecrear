@@ -63,10 +63,10 @@ export const herramientas = {
       base: { nombre: 'Cintiq 16 (2025)', precio: 771.73 }
     }
   },
-  'xppen-artist-pro-16': {
-    nombre: 'XPPen Artist Pro 16 (Gen 2)',
-    web: 'https://www.xp-pen.es/',
-    enlace: 'https://www.amazon.es/s?k=xppen+artist+pro+16+gen+2&tag=conquecrear-21',
+  'xppen-artist-13-pro': {
+    nombre: 'XPPen Artist 13.3 Pro V2',
+    web: 'https://www.xp-pen.com/la-es/product/artist-13-3-pro-v2.html',
+    enlace: 'https://www.amazon.es/dp/B0DM1SCWWF?tag=conquecrear-21',
     comprobado: '2026-12-08',
     nota: 'precio variable según tienda',
     planes: {}
