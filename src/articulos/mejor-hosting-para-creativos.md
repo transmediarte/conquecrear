@@ -10,7 +10,7 @@ destacado: true
 probado: true
 veredicto: "Hostinger para casi todo. Netlify si tu portfolio es estático y no quieres pagar. Vercel, para proyectos con código."
 herramientas: [hostinger]
-borrador: true
+borrador: false
 ---
 
 He pasado por unos cuantos hostings. IONOS fue mi hosting anterior, desde 2018 uso Hostinger, Netlify me encanta para webs estáticas, un cliente tenía Raiola y algunos de mis alumnos usan Vercel. Esta comparativa sale de esa experiencia.

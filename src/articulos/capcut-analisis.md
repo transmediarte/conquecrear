@@ -11,7 +11,7 @@ probado: true
 veredicto: "El editor para montajes rápidos cuando no tienes tiempo ni ganas de abrir Premiere."
 herramientas: []
 producto: CapCut
-borrador: true
+borrador: false
 ---
 
 CapCut lo usé y lo sigo usando para hacer montajes de vídeo rápidos, cuando no tengo ni tiempo ni ganas de abrir Premiere. Para eso es imbatible.

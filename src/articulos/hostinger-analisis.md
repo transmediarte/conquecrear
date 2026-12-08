@@ -21,7 +21,7 @@ imagenAlt: "Logotipo de Hostinger sobre fondo morado"
 
 Uso Hostinger desde 2018. En todo este tiempo he alojado allí mis propias webs y las de mis clientes: portfolios, webs corporativas, tiendas y proyectos personales. Esta misma web, Con Qué Crear, está alojada en Hostinger. Si lo que quieres es montar tu portfolio, tienes la guía completa en [cómo crear tu portfolio web paso a paso](/publicar/portfolio/como-crear-portfolio-web/), y si dudas entre WordPress y otras opciones, lee [por qué ya no uso WordPress para todo](/publicar/webs/cuando-no-usar-wordpress/).
 
-No es una prueba de unas semanas. Es la experiencia de años con el día a día de un hosting: montar webs, mantenerlas, renovar planes y resolver lo que va surgiendo.
+Lo que cuento sale de años de día a día con un hosting: montar webs, mantenerlas, renovar planes y resolver lo que va surgiendo.
 
 ## Lo que más me gusta
 

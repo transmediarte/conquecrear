@@ -11,7 +11,7 @@ probado: true
 veredicto: "Un pepino para publicar webs estáticas. Para un portfolio que no se va a mover, mola: gratis y mucho más fácil que hacerlo con GitHub, aunque menos potente."
 herramientas: []
 producto: Netlify
-borrador: true
+borrador: false
 ---
 
 Netlify me parece un pepino para hacer despliegues. Subes tu web y en unos segundos está publicada, con su dirección segura y lista para enseñar. Para un portfolio que no se va a mover mucho, mola: es muchísimo más fácil que hacerlo con GitHub, aunque menos potente.

@@ -11,7 +11,7 @@ probado: true
 veredicto: "Esencial para redes sociales. Para una publicación tan efímera como un reel, mucho mejor que Adobe por rápido."
 herramientas: []
 producto: Canva
-borrador: true
+borrador: false
 ---
 
 Pago Canva Pro y creo que es esencial para redes sociales. Que sí, que Adobe está muy bien, pero para hacer una publicación tan efímera como un reel, Canva es mucho mejor por rápido.
