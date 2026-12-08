@@ -1,7 +1,4 @@
-# Web en construcción: no indexar todavía.
-# El día del lanzamiento, sustituir por:
-# User-agent: *
-# Allow: /
-# Sitemap: https://conquecrear.com/sitemap.xml
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://conquecrear.com/sitemap.xml

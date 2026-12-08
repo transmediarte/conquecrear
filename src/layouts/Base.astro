@@ -4,7 +4,7 @@ import { fases } from '../data/fases.js';
 
 // Mientras la web no esté lista para el público, no se indexa en Google.
 // Cambiar a true el día del lanzamiento (y actualizar public/robots.txt).
-const LANZADA = false;
+const LANZADA = true;
 
 const { titulo, descripcion = 'Comparativas honestas y herramientas probadas de verdad para diseñadores, ilustradores y creativos.', faseActiva = null, tipoOg = 'website', migas = null, esquema = null, imagen = null, imagenAlt = null } = Astro.props;
 const tituloCompleto = titulo ? `${titulo} · Con Qué Crear` : 'Con Qué Crear · Elige bien. Crea mejor.';
