@@ -10,6 +10,8 @@ destacado: false
 probado: false
 herramientas: []
 borrador: true
+imagen: /articulos/la-ia-va-a-quitar-trabajo-a-los-disenadores.webp
+imagenAlt: "Hombre con gafas y barba abrazando una tableta mientras un robot con el logotipo de OpenAI intenta quitársela"
 ---
 
 Cada curso me hacen la misma pregunta en clase, con más o menos angustia: si merece la pena estudiar diseño si la IA va a hacerlo todo. Mi respuesta es siempre la misma. Más que a la IA, yo le tendría miedo a dónde voy a estar dentro de unos años si no aprendo a usarla.
