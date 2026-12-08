@@ -63,13 +63,15 @@ Un creador de webs con plantillas te deja montar la web arrastrando bloques, con
 
 Es el camino que más esfuerzo pide y el que más libertad da. Sin plantillas, el portfolio puede ser exactamente como tú: una animación que solo tú harías, una navegación rara, una estética que no encaja en ningún editor. Una web hecha a mano con HTML y CSS se sube a cualquier hosting, pesa poco y carga rapidísimo. Es lo que hacen mis alumnos de diseño web, y suele dar los portfolios más memorables.
 
+Y puede salirte casi gratis. Para un primer portfolio, una opción muy buena es publicarlo en Netlify, que tiene un plan gratuito con dominio propio y certificado de seguridad incluidos, y pagar solo el dominio, unos 10 € al año. La pega es que el plan gratuito funciona con un saldo mensual de créditos con tope fijo: cada vez que publicas cambios gastas una parte, y si lo agotas, la web se detiene hasta el mes siguiente. Para un portfolio que actualizas de vez en cuando es más que suficiente. Cuando crezca, o si quieres correo con tu dominio, un hosting como Hostinger te da más margen.
+
 | Camino | Coste | Dominio propio | Libertad para ser tú | Esfuerzo |
 |---|---|---|---|---|
 | Behance | Gratis | No | Baja | Bajo |
 | Adobe Portfolio | Incluido en Creative Cloud | Sí | Media-baja | Bajo |
 | Cargo | Unos 14 $/mes | Sí | Alta | Medio |
 | Creador de webs | Desde %%precio:hostinger:premium%%/mes el primer periodo | Sí | Media | Medio |
-| HTML y CSS a mano | El hosting y el dominio | Sí | Total | Alto |
+| HTML y CSS a mano | Desde unos 10 €/año (solo el dominio, con Netlify) | Sí | Total | Alto |
 
 Si dudas, combina: una web propia como casa y Behance como escaparate para que te encuentren.
 
