@@ -49,6 +49,8 @@ Mi recomendación es sencilla: **empieza por el gratuito**. Si solo gestionas tu
 
 <p><a class="boton boton-verde" href="%%enlace:metricool%%" rel="sponsored nofollow" data-herramienta="metricool">Probar Metricool gratis</a></p>
 
+Si te registras desde este enlace y usas el código **CONQUECREAR26**, tienes 30 días de Premium gratis (solo si nunca has tenido Premium).
+
 ## Para quién sí y para quién no
 
 **Metricool es para ti si…**
@@ -77,5 +79,7 @@ Sí, para eso están los planes de pago: permiten varias marcas y, en el plan Ad
 Para el día a día, sí. Si necesitas análisis muy detallados, se queda corta.
 
 <p><a class="boton boton-verde" href="%%enlace:metricool%%" rel="sponsored nofollow" data-herramienta="metricool">Probar Metricool gratis</a></p>
+
+Si te registras desde este enlace y usas el código **CONQUECREAR26**, tienes 30 días de Premium gratis (solo si nunca has tenido Premium).
 
 <p style="font-size:14px; color:var(--gris-claro)">Enlace de afiliado: si contratas un plan de pago a través de él, recibo una comisión sin coste para ti.</p>
