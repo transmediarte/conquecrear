@@ -16,7 +16,8 @@ export const fases = [
       { slug: 'ia-vectores-logos', nombre: 'IA para vectores y logos', descripcion: 'Herramientas de IA que trabajan en vectorial y ayudan con identidad visual.' },
       { slug: 'ia-musica', nombre: 'IA para música', descripcion: 'Crear y producir música con ayuda de la IA.' },
       { slug: 'tabletas', nombre: 'Tabletas y equipo', descripcion: 'iPad, tabletas gráficas y accesorios para dibujar en digital.' },
-      { slug: 'apps-dibujo', nombre: 'Apps de dibujo', descripcion: 'Aplicaciones para ilustrar y pintar en digital.' }
+      { slug: 'apps-dibujo', nombre: 'Apps de dibujo', descripcion: 'Aplicaciones para ilustrar y pintar en digital.' },
+      { slug: 'programas-diseno', nombre: 'Programas de diseño', descripcion: 'Suites para foto, vector y maquetación: Adobe, Affinity y alternativas.' }
     ],
     tareas: ['Generar imágenes con IA', 'Crear un logo', 'Dibujar en digital', 'Hacer música con IA'],
     calculadoras: [{ nombre: '¿Con qué IA lo hago?', texto: 'Dinos la tarea y tu presupuesto y te recomendamos dos o tres opciones.', url: null }]
