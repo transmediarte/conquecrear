@@ -7,3 +7,7 @@ ErrorDocument 404 /404.html
   ExpiresByType image/svg+xml "access plus 1 month"
   ExpiresByType text/html "access plus 0 seconds"
 </IfModule>
+
+# Subsecciones fusionadas en IA para diseño (8 dic 2026)
+Redirect 301 /crear/ia-imagen/ https://conquecrear.com/crear/ia-diseno/
+Redirect 301 /crear/ia-vectores-logos/ https://conquecrear.com/crear/ia-diseno/

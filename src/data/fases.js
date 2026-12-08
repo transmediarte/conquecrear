@@ -12,8 +12,7 @@ export const fases = [
     resumen: 'IA para diseño, tabletas, apps de dibujo y herramientas de imagen.',
     ilustracion: 'Un creativo dibujando con lápiz en su tableta, en un estudio lleno de bocetos.',
     subcategorias: [
-      { slug: 'ia-imagen', nombre: 'IA para imagen', descripcion: 'Generadores de imágenes con IA para trabajo profesional.' },
-      { slug: 'ia-vectores-logos', nombre: 'IA para vectores y logos', descripcion: 'Herramientas de IA que trabajan en vectorial y ayudan con identidad visual.' },
+      { slug: 'ia-diseno', nombre: 'IA para diseño', descripcion: 'Generadores de imágenes, vectores y logos con IA para trabajo profesional.' },
       { slug: 'ia-musica', nombre: 'IA para música', descripcion: 'Crear y producir música con ayuda de la IA.' },
       { slug: 'tabletas', nombre: 'Tabletas y equipo', descripcion: 'iPad, tabletas gráficas y accesorios para dibujar en digital.' },
       { slug: 'apps-dibujo', nombre: 'Apps de dibujo', descripcion: 'Aplicaciones para ilustrar y pintar en digital.' },
