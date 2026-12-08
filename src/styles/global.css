@@ -44,6 +44,20 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.1; letter-spacing: -0.0
 .menu a[aria-current="page"] { border-bottom-color: var(--verde); }
 .menu a:hover { border-bottom-color: var(--tinta); }
 
+/* Menú móvil */
+.menu-boton { display: none; align-items: center; gap: 8px; min-height: 48px; padding: 10px 16px; border: 2px solid var(--tinta); border-radius: 999px; background: transparent; color: var(--tinta); font: inherit; font-weight: 700; cursor: pointer; }
+.menu-boton .icono-cerrar { display: none; }
+.menu-boton[aria-expanded="true"] .icono-abrir { display: none; }
+.menu-boton[aria-expanded="true"] .icono-cerrar { display: block; }
+@media (max-width: 820px) {
+  .js .menu-boton { display: inline-flex; }
+  .js .menu { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 0; border-top: 2px solid var(--tinta); }
+  .js .menu.abierto { display: flex; }
+  .js .menu a { padding: 14px 4px; font-size: 20px; font-family: var(--display); font-weight: 800; border-bottom: 1px solid var(--linea); }
+  .js .menu a[aria-current="page"] { border-bottom-color: var(--linea); color: var(--verde-texto); }
+  .js .menu a:hover { border-bottom-color: var(--linea); }
+}
+
 /* Botones y etiquetas */
 .boton { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 24px; border-radius: 999px; font-weight: 700; text-decoration: none; border: 2px solid transparent; font-family: inherit; font-size: 16px; cursor: pointer; }
 .boton-verde { background: var(--verde); color: var(--tinta); }

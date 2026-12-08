@@ -46,6 +46,7 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <script is:inline>document.documentElement.classList.add('js');</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{tituloCompleto}</title>
   <meta name="description" content={descripcion}>
@@ -89,13 +90,34 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
       <span class="logo-simbolo" aria-hidden="true">¿</span>
       <span class="logo-nombre">Con Qué Crear</span>
     </a>
-    <nav class="menu" aria-label="Principal">
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <svg class="icono-abrir" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="icono-cerrar" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      <span>Menú</span>
+    </button>
+    <nav class="menu" id="menu-principal" aria-label="Principal">
       {fases.map((f) => (
         <a href={`/${f.slug}/`} aria-current={faseActiva === f.slug ? 'page' : undefined}>{f.nombre}</a>
       ))}
       <a href="/calculadoras/" aria-current={faseActiva === 'calculadoras' ? 'page' : undefined}>Calculadoras</a>
     </nav>
   </header>
+
+  <script is:inline>
+    (function () {
+      var boton = document.querySelector('.menu-boton');
+      var menu = document.getElementById('menu-principal');
+      if (!boton || !menu) return;
+      function cerrar() { boton.setAttribute('aria-expanded', 'false'); menu.classList.remove('abierto'); }
+      boton.addEventListener('click', function () {
+        var abierto = boton.getAttribute('aria-expanded') === 'true';
+        boton.setAttribute('aria-expanded', String(!abierto));
+        menu.classList.toggle('abierto', !abierto);
+      });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('abierto')) { cerrar(); boton.focus(); } });
+      window.matchMedia('(min-width: 821px)').addEventListener('change', cerrar);
+    })();
+  </script>
 
   <main id="contenido">
     <slot />
