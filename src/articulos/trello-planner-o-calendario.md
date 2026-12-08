@@ -11,6 +11,8 @@ probado: true
 veredicto: "Trello y Planner, para equipos con metodologías ágiles. Si trabajas solo, un calendario, de Gmail o de Outlook, es más flexible y te basta."
 herramientas: []
 borrador: false
+imagen: /articulos/trello-planner-o-calendario.webp
+imagenAlt: "Dibujo de un escritorio con agendas, café, lápices, notas adhesivas y un portátil"
 ---
 
 He usado Microsoft Planner, Trello y los calendarios de Gmail y Outlook. Trello y Planner están bien, pero para llevar metodologías ágiles a equipos. Para una sola persona creo que se quedan demasiado largos, son demasiado complicados y poco flexibles. Por eso siempre acababa volviendo al calendario.
