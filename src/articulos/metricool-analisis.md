@@ -13,6 +13,8 @@ herramientas: [metricool]
 producto: "Metricool"
 borrador: false
 # PENDIENTE: cambiar el enlace en src/data/herramientas.js cuando llegue el de afiliado
+imagen: /articulos/metricool-analisis.webp
+imagenAlt: "Panel de Metricool con el calendario de publicaciones, la bandeja de mensajes y la gráfica de seguidores"
 ---
 
 ## Mi experiencia con Metricool

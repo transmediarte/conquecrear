@@ -11,6 +11,8 @@ probado: true
 veredicto: "La Wacom es mejor en todo, pero no el doble de mejor aunque cueste casi el triple. Huion para empezar con pantalla; Wacom si vives de dibujar."
 herramientas: [huion-kamvas-13, wacom-cintiq-16, xppen-artist-13-pro]
 borrador: false
+imagen: /articulos/tabletas-graficas-con-pantalla.webp
+imagenAlt: "Tableta gráfica con pantalla mostrando una ilustración a todo color"
 ---
 
 ## Por qué una tableta con pantalla
