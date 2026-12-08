@@ -43,6 +43,9 @@ Y en iPad, de nuevo, es mucho más completo que Illustrator.
 
 ## Cuál elegir
 
+Illustrator es más potente, pero con Affinity puedes hacer de todo, y no tengo claro que la diferencia compense lo carísima que es la suscripción de Adobe.
+
+
 - **Identidad visual para clientes que trabajan con Adobe, o en un estudio:** Illustrator.
 - **Logos, iconos e ilustración vectorial sin pagar suscripción:** Affinity.
 - **Si diseñas en iPad:** Affinity.

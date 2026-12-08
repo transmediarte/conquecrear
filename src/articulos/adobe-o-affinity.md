@@ -8,15 +8,15 @@ fecha: 2026-12-08
 actualizado: 2026-12-08
 destacado: true
 probado: true
-veredicto: "Adobe por costumbre y potencia; Affinity por gratuidad y futuro. En iPad, Affinity sin discusión."
+veredicto: "Adobe es más potente, pero no está claro que compense lo carísimo que es: con Affinity puedes hacer de todo, gratis. En iPad, Affinity sin discusión."
 herramientas: []
 borrador: true
 # PENDIENTE: OK de Sergio al texto
 ---
 
-Uso los dos. En Windows, Adobe es lo que abro cada día, aunque también he trabajado con Affinity. En los grados en los que doy clase solemos usar Adobe, pero en el Máster de Ilustración usábamos Affinity porque es gratuito. Y en el iPad, Affinity sin dudarlo, porque la suite de Adobe en iOS es deleznable.
+Uso los dos. En Windows, Adobe es lo que abro cada día, aunque también he trabajado con Affinity. En los grados en los que doy clase solemos usar Adobe, pero en el Máster de Ilustración usábamos Affinity porque es gratuito. Y en el iPad, Affinity sin dudarlo: la suite de Adobe en iOS no está a la altura de la de Windows, y con Affinity puedes hacer de todo.
 
-Si tuviera que resumir por qué elegir cada uno: Adobe, por costumbre y potencia. Affinity, por gratuidad y futuro.
+Si tuviera que resumir por qué elegir cada uno: Adobe, por costumbre y potencia. Affinity, por gratuidad y futuro. Photoshop, Illustrator e InDesign son más potentes, pero no tengo claro que compensen lo carísimos que son.
 
 ## Qué ha cambiado: Affinity ahora es gratis
 
@@ -39,7 +39,7 @@ Precios de Adobe para España con IVA, comprobados el 8 de diciembre de 2026. Ad
 
 Adobe es el estándar del sector. Es lo que usan los estudios, las agencias y las imprentas, lo que piden las ofertas de empleo y lo que se enseña en la mayoría de grados. Sus programas son los más completos en casi todo, y el ecosistema (fuentes, integraciones entre apps, plugins, tutoriales) no tiene rival.
 
-La pega es el precio y la suscripción: si dejas de pagar, pierdes el acceso. Y en iPad, sus aplicaciones se quedan muy por debajo de lo que ofrecen en el ordenador.
+La pega es el precio: es carísimo, y no tengo claro que esa potencia extra compense para la mayoría. Además, es una suscripción: si dejas de pagar, pierdes el acceso. Y en iPad, sus aplicaciones se quedan muy por debajo de lo que ofrecen en el ordenador.
 
 <p><a class="boton" href="https://www.adobe.com/es/creativecloud/plans.html" rel="nofollow" data-herramienta="adobe">Ver planes de Adobe</a></p>
 

@@ -43,6 +43,9 @@ Su gran baza, además del precio, es el iPad: la versión para tableta es casi t
 
 ## Cuál elegir
 
+Photoshop es más potente, pero con Affinity puedes hacer de todo, y no tengo claro que la diferencia compense lo carísima que es la suscripción de Adobe.
+
+
 - **Retoque profesional, fotografía publicitaria o trabajo en equipo con Adobe:** Photoshop.
 - **Diseño e ilustración del día a día sin pagar suscripción:** Affinity.
 - **En iPad:** Affinity.

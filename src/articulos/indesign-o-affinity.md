@@ -43,6 +43,9 @@ En iPad funciona, aunque la versión de tableta llegó sin la función de libros
 
 ## Cuál elegir
 
+InDesign es más potente, pero con Affinity puedes hacer de todo, y no tengo claro que la diferencia compense lo carísima que es la suscripción de Adobe.
+
+
 - **Trabajo editorial profesional, revistas o colaboración con editoriales:** InDesign.
 - **Catálogos, dosieres, fanzines o portfolios en PDF sin pagar suscripción:** Affinity.
 - **Si quieres maquetar en el iPad:** Affinity, la única opción de las dos.
