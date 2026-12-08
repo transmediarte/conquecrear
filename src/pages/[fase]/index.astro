@@ -22,10 +22,16 @@ const cuenta = (sub) => deLaFase.filter((a) => a.subcategoria === sub).length;
         <h1 style="font-weight:800; font-size:clamp(56px, 9vw, 96px); line-height:0.95; letter-spacing:-0.035em">{fase.nombre}</h1>
         <p style="margin:0; font-size:20px; line-height:1.5; max-width:560px">{fase.lema}</p>
       </div>
-      <div class="hueco" style={`flex:1 1 360px; min-width:0; min-height:300px; background:rgba(251,248,241,.55); border-color:${fase.borde}`}>
-        <p style="margin:0; font-weight:700; color:var(--tinta)">Ilustración de la sección</p>
-        <p style="margin:6px 0 0; max-width:320px">{fase.ilustracion}</p>
-      </div>
+      {fase.imagen ? (
+        <div style="flex:1 1 360px; min-width:0">
+          <img src={fase.imagen} alt={`Ilustración: ${fase.ilustracion}`} width="1200" height="900" fetchpriority="high" class="ilustracion-marco">
+        </div>
+      ) : (
+        <div class="hueco" style={`flex:1 1 360px; min-width:0; min-height:300px; background:rgba(251,248,241,.55); border-color:${fase.borde}`}>
+          <p style="margin:0; font-weight:700; color:var(--tinta)">Ilustración de la sección</p>
+          <p style="margin:6px 0 0; max-width:320px">{fase.ilustracion}</p>
+        </div>
+      )}
     </div>
   </section>
 

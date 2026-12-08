@@ -22,6 +22,7 @@ export const fases = [
   },
   {
     slug: 'publicar',
+    imagen: '/ilustracion-publicar.webp',
     nombre: 'Publicar',
     color: '#FFC83D',
     suave: '#FFF3CC',

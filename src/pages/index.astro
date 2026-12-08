@@ -20,10 +20,8 @@ const calculadoras = fases.filter((f) => f.calculadora).map((f) => f.calculadora
       </div>
       <p style="margin:0; font-size:15px; color:var(--gris)">Por <a href="/sobre-el-autor/" style="color:var(--tinta); font-weight:700">Sergio García Cabezas</a>, profesor de UX e IA aplicada al diseño</p>
     </div>
-    <div class="hueco" style="flex:1 1 420px; min-width:0; min-height:420px">
-      <span aria-hidden="true" style="font-family:var(--display); font-weight:800; font-size:120px; line-height:1; color:var(--verde)">¿</span>
-      <p style="margin:8px 0 0; font-weight:700; font-size:18px; color:var(--tinta)">Ilustración principal</p>
-      <p style="margin:6px 0 0; max-width:320px">Un creativo en su mesa rodeado de herramientas que flotan alrededor de un gran «¿».</p>
+    <div style="flex:1 1 420px; min-width:0; display:flex; justify-content:center">
+      <img src="/ilustracion-portada.webp" alt="Ilustración: una persona creativa en su mesa, pensativa, rodeada de herramientas flotantes alrededor de un gran signo de interrogación" width="1100" height="1100" fetchpriority="high" style="width:100%; max-width:560px; height:auto; mix-blend-mode:multiply">
     </div>
   </section>
 
@@ -33,7 +31,7 @@ const calculadoras = fases.filter((f) => f.calculadora).map((f) => f.calculadora
     <div class="rejilla" style="grid-template-columns:repeat(auto-fit, minmax(240px, 1fr))">
       {fases.map((f) => (
         <a class="fase" href={`/${f.slug}/`} style={`background:${f.color}`}>
-          <div class="fase-mini" aria-hidden="true">Ilustración: {f.nombre}</div>
+          {f.imagen ? <img class="fase-img" src={f.imagen} alt="" width="1200" height="900" loading="lazy"> : <div class="fase-mini" aria-hidden="true">Ilustración: {f.nombre}</div>}
           <span class="fase-titulo">{f.nombre}</span>
           <span style="font-size:16px; line-height:1.45">{f.resumen}</span>
         </a>
