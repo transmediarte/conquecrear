@@ -5,7 +5,9 @@ const { articulo } = Astro.props;
 const fase = getFase(articulo.fase);
 ---
 <article class="tarjeta">
-  <div class="tarjeta-imagen" aria-hidden="true" style={fase ? `background:${fase.suave}; border-bottom-color:${fase.borde}` : ''}>Ilustración del artículo</div>
+  {articulo.imagen
+    ? <img class="tarjeta-foto" src={articulo.imagen} alt="" width="1200" height="675" loading="lazy">
+    : <div class="tarjeta-imagen" aria-hidden="true" style={fase ? `background:${fase.suave}; border-bottom-color:${fase.borde}` : ''}>Ilustración del artículo</div>}
   <div class="tarjeta-cuerpo">
     <div style="display:flex; flex-wrap:wrap; gap:8px">
       {fase && <span class="etiqueta" style={`background:${fase.color}`}>{fase.nombre}</span>}

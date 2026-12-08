@@ -6,10 +6,10 @@ import { fases } from '../data/fases.js';
 // Cambiar a true el día del lanzamiento (y actualizar public/robots.txt).
 const LANZADA = false;
 
-const { titulo, descripcion = 'Comparativas honestas y herramientas probadas de verdad para diseñadores, ilustradores y creativos.', faseActiva = null, tipoOg = 'website', migas = null, esquema = null } = Astro.props;
+const { titulo, descripcion = 'Comparativas honestas y herramientas probadas de verdad para diseñadores, ilustradores y creativos.', faseActiva = null, tipoOg = 'website', migas = null, esquema = null, imagen = null, imagenAlt = null } = Astro.props;
 const tituloCompleto = titulo ? `${titulo} · Con Qué Crear` : 'Con Qué Crear · Elige bien. Crea mejor.';
 const canonica = new URL(Astro.url.pathname, Astro.site).href;
-const imagenOg = new URL('/og.png', Astro.site).href;
+const imagenOg = new URL(imagen || '/og.png', Astro.site).href;
 const sitio = Astro.site.href;
 
 // Datos estructurados comunes a toda la web
@@ -63,8 +63,8 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
   <meta property="og:locale" content="es_ES">
   <meta property="og:image" content={imagenOg}>
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Con Qué Crear. Elige bien. Crea mejor.">
+  <meta property="og:image:height" content={imagen ? '675' : '630'}>
+  <meta property="og:image:alt" content={imagen ? (imagenAlt || titulo) : 'Con Qué Crear. Elige bien. Crea mejor.'}>
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#1FD16B">
   <script type="application/ld+json" set:html={jsonld} />

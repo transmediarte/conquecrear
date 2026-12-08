@@ -34,7 +34,7 @@ const relacionados = articulos
   .filter((a) => a.slug !== articulo.slug && (a.subcategoria === articulo.subcategoria || (a.herramientas || []).some((h) => (articulo.herramientas || []).includes(h))))
   .slice(0, 3);
 ---
-<Base titulo={articulo.titulo} descripcion={articulo.descripcion} faseActiva={articulo.fase} tipoOg="article" esquema={esquemaArt} migas={[{ nombre: 'Inicio', url: '/' }, { nombre: fase.nombre, url: `/${fase.slug}/` }, { nombre: sub?.nombre, url: `/${fase.slug}/${sub?.slug}/` }, { nombre: articulo.titulo, url: articulo.url }]}>
+<Base titulo={articulo.titulo} descripcion={articulo.descripcion} imagen={articulo.imagen} imagenAlt={articulo.imagenAlt} faseActiva={articulo.fase} tipoOg="article" esquema={esquemaArt} migas={[{ nombre: 'Inicio', url: '/' }, { nombre: fase.nombre, url: `/${fase.slug}/` }, { nombre: sub?.nombre, url: `/${fase.slug}/${sub?.slug}/` }, { nombre: articulo.titulo, url: articulo.url }]}>
   <article class="contenedor" style="padding-top:24px; padding-bottom:56px">
     <header style="display:flex; flex-direction:column; gap:18px; max-width:860px">
       <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> / <a href={`/${fase.slug}/`}>{fase.nombre}</a> / <a href={`/${fase.slug}/${sub?.slug}/`}>{sub?.nombre}</a></nav>
@@ -47,6 +47,7 @@ const relacionados = articulos
       <p style="margin:0; font-size:15px; color:var(--gris); display:flex; align-items:center; gap:10px; flex-wrap:wrap"><img src="/sergio-garcia-cabezas.webp" alt="" width="40" height="40" loading="lazy" style="width:40px; height:40px; border-radius:50%; object-fit:cover"><span>Por <a href="/sobre-el-autor/" style="color:var(--tinta); font-weight:700">Sergio García Cabezas</a> · {articulo.actualizado ? `Actualizado el ${fecha(articulo.actualizado)}` : fecha(articulo.fecha)}</span></p>
       {articulo.veredicto && <p style="margin:0; padding:18px 22px; border-radius:18px; background:var(--amarillo-suave); font-size:18px; line-height:1.5"><strong>Veredicto:</strong> {articulo.veredicto}</p>}
     </header>
+    {articulo.imagen && <img src={articulo.imagen} alt={articulo.imagenAlt || ''} width="1200" height="675" fetchpriority="high" class="ilustracion-marco" style="max-width:960px; margin-top:32px">}
     <div class="prosa" style="margin-top:40px">
       <Content />
     </div>

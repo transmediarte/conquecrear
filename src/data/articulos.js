@@ -2,7 +2,7 @@
 // Campos del encabezado de cada artículo:
 // titulo, descripcion, fase, subcategoria, tipo (analisis | comparativa | guia),
 // fecha (AAAA-MM-DD), actualizado, destacado (true/false), probado (true/false),
-// veredicto, herramientas (lista)
+// veredicto, herramientas (lista), imagen (ruta en public, 1200 × 675), imagenAlt
 const modulos = import.meta.glob('../articulos/*.md', { eager: true });
 
 export const articulos = Object.entries(modulos)
