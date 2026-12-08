@@ -24,7 +24,7 @@ export const herramientas = {
   metricool: {
     nombre: 'Metricool',
     web: 'https://metricool.com/es/premium/',
-    enlace: null, // PENDIENTE: enlace de afiliado
+    enlace: "https://i.mtr.cool/conquecrear",
     comprobado: '2026-12-08',
     nota: 'sin IVA, con pago anual',
     planes: {
