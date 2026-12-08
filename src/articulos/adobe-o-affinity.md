@@ -42,7 +42,7 @@ Adobe es el estándar del sector. Es lo que usan los estudios, las agencias y la
 
 La pega es el precio: es carísimo, y no tengo claro que esa potencia extra compense para la mayoría. Además, es una suscripción: si dejas de pagar, pierdes el acceso. Y en iPad, sus aplicaciones se quedan muy por debajo de lo que ofrecen en el ordenador.
 
-<p><a class="boton" href="https://www.adobe.com/es/creativecloud/plans.html" rel="nofollow" data-herramienta="adobe">Ver planes de Adobe</a></p>
+<p><a class="boton boton-borde" href="https://www.adobe.com/es/creativecloud/plans.html" rel="nofollow" data-herramienta="adobe">Ver planes de Adobe</a></p>
 
 ## Affinity: gratuidad y futuro
 

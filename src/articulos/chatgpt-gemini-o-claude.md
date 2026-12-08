@@ -48,13 +48,13 @@ Gemini brilla en dos cosas. La primera es la investigación, sobre todo con Note
 
 Además, Google tiene el plan de pago más barato de los tres, y sus planes incluyen almacenamiento en la nube de Google.
 
-<p><a class="boton" href="https://gemini.google.com/" rel="nofollow" data-herramienta="gemini">Probar Gemini</a></p>
+<p><a class="boton boton-borde" href="https://gemini.google.com/" rel="nofollow" data-herramienta="gemini">Probar Gemini</a></p>
 
 ## ChatGPT: cada vez menos
 
 ChatGPT fue la puerta de entrada de casi todo el mundo a la IA y sigue siendo la más conocida. Genera imágenes, tiene modo de voz y una enorme cantidad de funciones. Pero en mi uso diario ha ido perdiendo terreno: noto que sus versiones han bajado mucho de calidad, y el plan Go, el más barato, usa un modelo que me parece muy flojo. Si lo pruebas, hazlo con el plan gratuito antes de pagar.
 
-<p><a class="boton" href="https://chatgpt.com/" rel="nofollow" data-herramienta="chatgpt">Probar ChatGPT</a></p>
+<p><a class="boton boton-borde" href="https://chatgpt.com/" rel="nofollow" data-herramienta="chatgpt">Probar ChatGPT</a></p>
 
 ## Cuál elegir
 

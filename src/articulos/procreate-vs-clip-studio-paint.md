@@ -48,7 +48,7 @@ El precio de tanta potencia es la complejidad. La interfaz está llena de panele
 
 En cuanto al precio, en iPad funciona con suscripción: el plan PRO para un dispositivo cuesta 3,99 € al mes o 25,49 € al año, y el EX, 7,99 € al mes o 68,99 € al año. En Windows y macOS también puedes comprar una licencia indefinida: 52,99 € la PRO y 233,99 € la EX.
 
-<p><a class="boton" href="https://www.clipstudio.net/es/" rel="nofollow" data-herramienta="clip-studio">Ver Clip Studio Paint</a></p>
+<p><a class="boton boton-borde" href="https://www.clipstudio.net/es/" rel="nofollow" data-herramienta="clip-studio">Ver Clip Studio Paint</a></p>
 
 ## Cuál elegir
 

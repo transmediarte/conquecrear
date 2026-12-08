@@ -50,13 +50,13 @@ Es compatible con el Apple Pencil Pro, el lápiz más completo de Apple, con sen
 
 Tiene el mismo chip y el mismo lápiz que el de 13, en un formato que cabe en cualquier mochila. Si dibujas sobre todo fuera de casa, en clase o en el transporte, o si el presupuesto aprieta, es la opción equilibrada. Para sesiones largas de dibujo, la pantalla se nota más pequeña.
 
-<p><a class="boton" href="https://www.amazon.es/s?k=ipad+air+11+m4&tag=conquecrear-21" rel="sponsored nofollow" data-herramienta="ipad-air-11">Ver el iPad Air de 11 pulgadas en Amazon</a></p>
+<p><a class="boton boton-borde" href="https://www.amazon.es/s?k=ipad+air+11+m4&tag=conquecrear-21" rel="sponsored nofollow" data-herramienta="ipad-air-11">Ver el iPad Air de 11 pulgadas en Amazon</a></p>
 
 ## iPad Pro: solo si editas vídeo exigente
 
 Tiene la mejor pantalla de la gama, OLED y con una fluidez superior, y el chip más potente. Es una maravilla, pero para dibujar no justifica la diferencia de precio con el Air. Compensa si además vas a editar vídeo pesado o trabajar con proyectos 3D muy exigentes.
 
-<p><a class="boton" href="https://www.amazon.es/s?k=ipad+pro+m5&tag=conquecrear-21" rel="sponsored nofollow" data-herramienta="ipad-pro">Ver el iPad Pro en Amazon</a></p>
+<p><a class="boton boton-borde" href="https://www.amazon.es/s?k=ipad+pro+m5&tag=conquecrear-21" rel="sponsored nofollow" data-herramienta="ipad-pro">Ver el iPad Pro en Amazon</a></p>
 
 ## iPad básico: cuidado con el lápiz
 
@@ -76,7 +76,7 @@ Tengo uno, y lo uso para consumir contenido: leer, ver vídeos, revisar cosas en
 
 Antes de comprar, comprueba siempre el modelo exacto en la página de compatibilidad de Apple.
 
-<p><a class="boton" href="https://www.amazon.es/s?k=apple+pencil+pro&tag=conquecrear-21" rel="sponsored nofollow" data-herramienta="apple-pencil">Ver el Apple Pencil Pro en Amazon</a></p>
+<p><a class="boton boton-borde" href="https://www.amazon.es/s?k=apple+pencil+pro&tag=conquecrear-21" rel="sponsored nofollow" data-herramienta="apple-pencil">Ver el Apple Pencil Pro en Amazon</a></p>
 
 ## Cuál elegir
 

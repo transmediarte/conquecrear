@@ -40,7 +40,7 @@ Cargo es un constructor de webs pensado para creativos: portfolios, webs de arti
 
 Si pillas alguna oferta, puede estar bien, sobre todo si quieres portfolio y tienda en el mismo sitio sin tocar código. A precio normal, para empezar, no es la opción que recomiendo.
 
-<p><a class="boton" href="https://cargo.site/" rel="nofollow" data-herramienta="cargo">Ver Cargo</a></p>
+<p><a class="boton boton-borde" href="https://cargo.site/" rel="nofollow" data-herramienta="cargo">Ver Cargo</a></p>
 
 ## Alternativas
 

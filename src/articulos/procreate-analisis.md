@@ -44,7 +44,7 @@ Para muchos ilustradores es un motivo más para elegirla: lo que dibujas es tuyo
 
 Procreate se puede usar con el dedo, pero no tiene sentido. Para dibujar de verdad necesitas el Apple Pencil: la presión, la inclinación y la precisión son las que convierten el iPad en una herramienta de ilustración profesional. Antes de comprarlo, comprueba qué modelo de Apple Pencil es compatible con tu iPad.
 
-<p><a class="boton" href="https://www.amazon.es/s?k=apple+pencil&tag=conquecrear-21" rel="sponsored nofollow" data-herramienta="apple-pencil">Ver modelos de Apple Pencil en Amazon</a></p>
+<p><a class="boton boton-borde" href="https://www.amazon.es/s?k=apple+pencil&tag=conquecrear-21" rel="sponsored nofollow" data-herramienta="apple-pencil">Ver modelos de Apple Pencil en Amazon</a></p>
 <p><small>Enlace de afiliado: si compras a través de él, recibimos una pequeña comisión sin coste para ti.</small></p>
 
 ## Para quién sí y para quién no

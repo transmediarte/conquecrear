@@ -54,7 +54,7 @@ Ahora bien, la diferencia no está a la altura del precio. Cuesta casi el triple
 
 No la he probado, así que me limito a lo que dicen sus especificaciones. Compite de tú a tú con la Huion Kamvas 13: mismo tamaño, misma resolución Full HD y un precio parecido. Lo que la distingue es el lápiz, con 16.384 niveles de presión, y el dial rojo con ocho teclas de acceso rápido en el lateral, pensados para cambiar de pincel o hacer zoom sin tocar el teclado. Es algo más pesada, alrededor de 1,1 kg sin el soporte, y XPPen indica la cobertura de color en NTSC y no en sRGB, así que no se puede comparar directamente con la Huion en ese punto.
 
-<p><a class="boton" href="%%enlace:xppen-artist-13-pro%%" rel="sponsored nofollow" data-herramienta="xppen-artist-13-pro">Ver la XPPen Artist 13.3 Pro V2 en Amazon</a></p>
+<p><a class="boton boton-borde" href="%%enlace:xppen-artist-13-pro%%" rel="sponsored nofollow" data-herramienta="xppen-artist-13-pro">Ver la XPPen Artist 13.3 Pro V2 en Amazon</a></p>
 
 ## Cuál elegir
 

@@ -40,7 +40,7 @@ Framer es un constructor de webs que nació como herramienta de diseño de inter
 
 Framer tiene un plan gratuito para probarlo, con un subdominio de Framer y su marca en la web. Para usar tu propio dominio necesitas un plan de pago: Basic cuesta 10 dólares al mes por web con pago anual (15 dólares pagando mes a mes) y Pro, pensado para equipos y webs de empresa, 30 dólares al mes con pago anual. Para un portfolio personal basta con Basic. Precios comprobados el 8 de diciembre de 2026.
 
-<p><a class="boton" href="https://www.framer.com/" rel="nofollow" data-herramienta="framer">Ver Framer</a></p>
+<p><a class="boton boton-borde" href="https://www.framer.com/" rel="nofollow" data-herramienta="framer">Ver Framer</a></p>
 
 ## Para quién es
 
