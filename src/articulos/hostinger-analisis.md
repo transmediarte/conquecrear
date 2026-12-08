@@ -12,7 +12,7 @@ veredicto: "Rápido y muy fácil de usar; ideal para portfolios y webs pequeñas
 herramientas: [hostinger]
 producto: "Hostinger"
 borrador: true
-# PENDIENTE ANTES DE PUBLICAR: enlace de afiliado/recomendado (ENLACE_HOSTINGER), precios y fecha de comprobación.
+# PENDIENTE ANTES DE PUBLICAR: enlace en src/data/herramientas.js
 ---
 
 ## Mi experiencia con Hostinger
@@ -27,7 +27,7 @@ No es una prueba de unas semanas. Es la experiencia de años con el día a día 
 
 **La sencillez.** El panel de control de Hostinger, hPanel, es de los más claros que he usado. Crear una web, conectar un dominio o instalar un certificado de seguridad se hace en unos pocos clics y sin pelearse con menús técnicos. Si vienes del diseño y no del desarrollo, se agradece mucho.
 
-**Que ahora sirve también para proyectos grandes.** Durante años, el hosting compartido tenía un techo claro: estaba bien para webs sencillas o WordPress, pero en cuanto querías una aplicación moderna tenías que irte a un servidor propio. Desde que Hostinger admite aplicaciones Node.js en el plan Business y en los planes Cloud, puedes alojar proyectos hechos con frameworks actuales sin montar ni mantener un servidor.
+**Que ahora sirve también para proyectos grandes.** Durante años, el hosting compartido tenía un techo claro: estaba bien para webs sencillas o WordPress, pero en cuanto querías una aplicación moderna tenías que irte a un servidor propio. Desde que Hostinger admite aplicaciones Node.js en el plan Unlimited (antes llamado Business) y en los planes Cloud, puedes alojar proyectos hechos con frameworks actuales sin montar ni mantener un servidor.
 
 ## Lo que menos me gusta
 
@@ -45,15 +45,15 @@ Mis consejos para que no te pille por sorpresa:
 
 ## Qué plan elegir
 
-- **Premium — desde [PRECIO]/mes.** Suficiente para un portfolio, una web personal o la de un pequeño estudio. Incluye dominio gratuito el primer año si contratas al menos doce meses.
-- **Business — desde [PRECIO]/mes.** El que uso yo. Más recursos, copias de seguridad diarias y la posibilidad de alojar aplicaciones Node.js. Es el adecuado si gestionas varias webs de clientes o quieres proyectos más ambiciosos.
-- **Cloud Startup — desde [PRECIO]/mes.** Para webs con mucho tráfico o tiendas que necesitan recursos garantizados.
+- **Premium — desde %%precio:hostinger:premium%%/mes** (renueva a %%renovacion:hostinger:premium%%/mes). Suficiente para un portfolio, una web personal o la de un pequeño estudio. Incluye dominio gratuito el primer año.
+- **Unlimited — desde %%precio:hostinger:unlimited%%/mes** (renueva a %%renovacion:hostinger:unlimited%%/mes). El equivalente al plan Business que uso yo, que Hostinger ha renombrado. Más recursos, copias de seguridad diarias y la posibilidad de alojar aplicaciones Node.js. Es el adecuado si gestionas varias webs de clientes o quieres proyectos más ambiciosos.
+- **Cloud Startup — desde %%precio:hostinger:cloud%%/mes** (renueva a %%renovacion:hostinger:cloud%%/mes). Para webs con mucho tráfico o tiendas que necesitan recursos garantizados.
 
-*Precios comprobados el [FECHA]. Los precios de oferta suelen exigir contratar varios años por adelantado.*
+*Precios comprobados el %%fecha:hostinger%%, %%nota:hostinger%%. Fíjate en la diferencia entre el precio de oferta y el de renovación: es justo lo que te comentaba antes.*
 
 Si no lo tienes claro, empieza por Premium: puedes subir de plan más adelante sin perder nada. Y si en los primeros 30 días ves que no te convence, Hostinger te devuelve el dinero.
 
-<p><a class="boton boton-verde" href="ENLACE_HOSTINGER" rel="sponsored nofollow" data-herramienta="hostinger">Ver planes de Hostinger</a></p>
+<p><a class="boton boton-verde" href="%%enlace:hostinger%%" rel="sponsored nofollow" data-herramienta="hostinger">Ver planes de Hostinger</a></p>
 
 ## Para quién sí y para quién no
 
@@ -86,6 +86,6 @@ Incluye cuentas de correo con tu dominio, pero para un uso profesional se quedan
 **¿Qué pasa al acabar el periodo contratado?**
 El plan se renueva a un precio más alto que el de la oferta inicial. Revisa la fecha y decide antes si te compensa renovar o cambiar de plan.
 
-<p><a class="boton boton-verde" href="ENLACE_HOSTINGER" rel="sponsored nofollow" data-herramienta="hostinger">Ver planes de Hostinger</a></p>
+<p><a class="boton boton-verde" href="%%enlace:hostinger%%" rel="sponsored nofollow" data-herramienta="hostinger">Ver planes de Hostinger</a></p>
 
 <p style="font-size:14px; color:var(--gris-claro)">Enlace de afiliado: si contratas a través de él, recibes un descuento y yo una pequeña comisión.</p>

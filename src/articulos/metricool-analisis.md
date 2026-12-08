@@ -12,7 +12,7 @@ veredicto: "La forma más cómoda de llevar todas tus redes desde un mismo sitio
 herramientas: [metricool]
 producto: "Metricool"
 borrador: true
-# PENDIENTE ANTES DE PUBLICAR: enlace de afiliado (ENLACE_METRICOOL), precios y fecha de comprobación.
+# PENDIENTE ANTES DE PUBLICAR: enlace en src/data/herramientas.js
 ---
 
 ## Mi experiencia con Metricool
@@ -38,14 +38,14 @@ Para una herramienta que lleva «métricas» en el nombre, las estadísticas no 
 ## Qué plan elegir
 
 - **Free — gratis.** Para tus propias cuentas. Incluye una marca, hasta 20 publicaciones programadas al mes y 30 días de estadísticas. No permite conectar LinkedIn ni X.
-- **Starter — desde [PRECIO]/mes.** Cuando empiezas a llevar las redes de otros: varias marcas, publicaciones sin límite práctico e histórico completo de estadísticas.
-- **Advanced — desde [PRECIO]/mes.** Para agencias o equipos: muchas más marcas, gestión de clientes y equipo, y aprobación de publicaciones antes de salir.
+- **Starter — desde %%precio:metricool:starter%%/mes** (%%mensual:metricool:starter%% si pagas mes a mes). Cuando empiezas a llevar las redes de otros: varias marcas, publicaciones sin límite práctico e histórico completo de estadísticas.
+- **Advanced — desde %%precio:metricool:advanced%%/mes** (%%mensual:metricool:advanced%% si pagas mes a mes). Para agencias o equipos: muchas más marcas, gestión de clientes y equipo, y aprobación de publicaciones antes de salir.
 
-*Precios comprobados el [FECHA], sin IVA.*
+*Precios comprobados el %%fecha:metricool%%, %%nota:metricool%%.*
 
 Mi recomendación es sencilla: **empieza por el gratuito**. Si solo gestionas tus redes, probablemente no necesitarás más. **Pasa a un plan de pago cuando lleves redes de clientes**: ahí el tiempo que ahorras compensa con creces lo que cuesta.
 
-<p><a class="boton boton-verde" href="ENLACE_METRICOOL" rel="sponsored nofollow" data-herramienta="metricool">Probar Metricool gratis</a></p>
+<p><a class="boton boton-verde" href="%%enlace:metricool%%" rel="sponsored nofollow" data-herramienta="metricool">Probar Metricool gratis</a></p>
 
 ## Para quién sí y para quién no
 
@@ -74,6 +74,6 @@ Sí, para eso están los planes de pago: permiten varias marcas y, en el plan Ad
 **¿Sus estadísticas son suficientes?**
 Para el día a día, sí. Si necesitas análisis muy detallados, se queda corta.
 
-<p><a class="boton boton-verde" href="ENLACE_METRICOOL" rel="sponsored nofollow" data-herramienta="metricool">Probar Metricool gratis</a></p>
+<p><a class="boton boton-verde" href="%%enlace:metricool%%" rel="sponsored nofollow" data-herramienta="metricool">Probar Metricool gratis</a></p>
 
 <p style="font-size:14px; color:var(--gris-claro)">Enlace de afiliado: si contratas un plan de pago a través de él, recibo una comisión sin coste para ti.</p>

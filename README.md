@@ -43,3 +43,17 @@ En los artículos, los enlaces de afiliado se escriben en HTML con `rel="sponsor
 ```
 
 Umami cuenta cada clic como `clic-afiliado` (con destino, herramienta y página). El resto de enlaces externos se cuentan como `clic-externo`.
+
+## Precios y enlaces de herramientas
+
+Los precios, planes, fechas de comprobación y enlaces de afiliado están en `src/data/herramientas.js`.
+En los artículos se usan marcas que se sustituyen al construir la web:
+
+- `%%precio:hostinger:premium%%` → precio del plan
+- `%%renovacion:hostinger:premium%%` → precio de renovación
+- `%%mensual:metricool:starter%%` → precio con pago mensual
+- `%%fecha:hostinger%%` → fecha de comprobación
+- `%%nota:hostinger%%` → condiciones del precio
+- `%%enlace:hostinger%%` → enlace de afiliado (o web oficial si aún no hay)
+
+Al cambiar un dato en ese archivo, se actualiza en todos los artículos. Una marca mal escrita hace fallar la construcción, para que nunca se publique un precio roto.
