@@ -10,8 +10,7 @@ destacado: false
 probado: true
 veredicto: "Photoshop sigue siendo el más potente y el estándar; Affinity hace casi todo lo que necesitas gratis, y en iPad es mucho mejor."
 herramientas: []
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
 Photoshop es el programa que todo el mundo conoce, y Affinity, desde que es gratis, la alternativa más seria. Uso Photoshop a diario en Windows y Affinity en el iPad. Esta es la parte de imagen de la comparativa general [Adobe o Affinity](/crear/programas-diseno/adobe-o-affinity/).

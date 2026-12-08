@@ -10,8 +10,7 @@ destacado: true
 probado: true
 veredicto: "Adobe es más potente, pero no está claro que compense lo carísimo que es: con Affinity puedes hacer de todo, gratis. En iPad, Affinity sin discusión."
 herramientas: []
-borrador: true
-# PENDIENTE: OK de Sergio al texto
+borrador: false
 ---
 
 Uso los dos. En Windows, Adobe es lo que abro cada día, aunque también he trabajado con Affinity. En los grados en los que doy clase solemos usar Adobe, pero en el Máster de Ilustración usábamos Affinity porque es gratuito. Y en el iPad, Affinity sin dudarlo: la suite de Adobe en iOS no está a la altura de la de Windows, y con Affinity puedes hacer de todo.
