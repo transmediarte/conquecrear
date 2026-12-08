@@ -7,9 +7,10 @@ export function GET({ site }) {
     '/como-probamos/', '/sobre-el-autor/', '/afiliacion/',
     '/aviso-legal/', '/privacidad/', '/cookies/',
     ...fases.map((f) => `/${f.slug}/`),
-    ...fases.flatMap((f) => f.subcategorias.map((s) => `/${f.slug}/${s.slug}/`)),
-    ...articulos.map((a) => a.url)
+    ...fases.flatMap((f) => f.subcategorias.filter((s) => articulos.some((a) => a.fase === f.slug && a.subcategoria === s.slug)).map((s) => `/${f.slug}/${s.slug}/`))
   ];
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rutas.map((r) => `  <url><loc>${new URL(r, site).href}</loc></url>`).join('\n')}\n</urlset>\n`;
+  const fechas = Object.fromEntries(articulos.map((a) => [a.url, a.actualizado || a.fecha]));
+  rutas.push(...articulos.map((a) => a.url));
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rutas.map((r) => `  <url><loc>${new URL(r, site).href}</loc>${fechas[r] ? `<lastmod>${new Date(fechas[r]).toISOString().slice(0, 10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 }

@@ -4,8 +4,8 @@ descripcion: "Cómo funciona Substack, cuánto se queda de tus suscripciones de 
 fase: difundir
 subcategoria: newsletter
 tipo: analisis
-fecha: 2026-12-09
-actualizado: 2026-12-09
+fecha: 2026-12-08
+actualizado: 2026-12-08
 destacado: false
 probado: true
 veredicto: "Bueno, bonito y gratis. Para opinar y tener tu newsletter sin complicarte, cuesta mucho encontrar algo mejor."

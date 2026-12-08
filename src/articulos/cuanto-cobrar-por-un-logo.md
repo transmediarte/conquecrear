@@ -4,8 +4,8 @@ descripcion: "Cómo poner precio al diseño de un logotipo o una identidad visua
 fase: gestionar
 subcategoria: tarifas
 tipo: guia
-fecha: 2026-12-09
-actualizado: 2026-12-09
+fecha: 2026-12-08
+actualizado: 2026-12-08
 destacado: false
 probado: false
 herramientas: []

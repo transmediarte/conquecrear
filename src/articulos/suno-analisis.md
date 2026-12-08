@@ -4,8 +4,8 @@ descripcion: "Qué hace bien Suno, qué no, cuánto cuesta y qué derechos tiene
 fase: crear
 subcategoria: ia-musica
 tipo: analisis
-fecha: 2026-12-09
-actualizado: 2026-12-09
+fecha: 2026-12-08
+actualizado: 2026-12-08
 destacado: false
 probado: true
 veredicto: "Impresionante para hacer canciones desde cero, y una barbaridad si sabes algo de música: te eleva al máximo. Eso sí, es IA pura."

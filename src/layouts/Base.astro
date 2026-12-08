@@ -6,8 +6,8 @@ import { fases } from '../data/fases.js';
 // Cambiar a true el día del lanzamiento (y actualizar public/robots.txt).
 const LANZADA = true;
 
-const { titulo, descripcion = 'Comparativas honestas y herramientas probadas de verdad para diseñadores, ilustradores y creativos.', faseActiva = null, tipoOg = 'website', migas = null, esquema = null, imagen = null, imagenAlt = null } = Astro.props;
-const tituloCompleto = titulo ? `${titulo} · Con Qué Crear` : 'Con Qué Crear · Elige bien. Crea mejor.';
+const { titulo, descripcion = 'Comparativas honestas y herramientas probadas de verdad para diseñadores, ilustradores y creativos.', faseActiva = null, tipoOg = 'website', migas = null, esquema = null, imagen = null, imagenAlt = null, noindex = false } = Astro.props;
+const tituloCompleto = titulo ? (titulo.length > 48 ? titulo : `${titulo} · Con Qué Crear`) : 'Con Qué Crear · Elige bien. Crea mejor.';
 const canonica = new URL(Astro.url.pathname, Astro.site).href;
 const imagenOg = new URL(imagen || '/og.png', Astro.site).href;
 const sitio = Astro.site.href;
@@ -51,7 +51,7 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
   <title>{tituloCompleto}</title>
   <meta name="description" content={descripcion}>
   <link rel="canonical" href={canonica}>
-  {!LANZADA && <meta name="robots" content="noindex, nofollow">}
+  {(!LANZADA || noindex) && <meta name="robots" content={LANZADA ? "noindex, follow" : "noindex, nofollow"}>}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="sitemap" href="/sitemap.xml">

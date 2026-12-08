@@ -4,8 +4,8 @@ descripcion: "WordPress no es la única forma de tener una web. Cuándo te compl
 fase: publicar
 subcategoria: webs
 tipo: guia
-fecha: 2026-12-09
-actualizado: 2026-12-09
+fecha: 2026-12-08
+actualizado: 2026-12-08
 destacado: false
 probado: true
 herramientas: [hostinger]

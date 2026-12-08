@@ -4,8 +4,8 @@ descripcion: "Qué datos debe llevar tu factura, cuándo aplicar IVA y retenció
 fase: gestionar
 subcategoria: facturacion
 tipo: guia
-fecha: 2026-12-09
-actualizado: 2026-12-09
+fecha: 2026-12-08
+actualizado: 2026-12-08
 destacado: false
 probado: false
 herramientas: []
