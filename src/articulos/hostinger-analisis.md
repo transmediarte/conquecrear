@@ -11,8 +11,8 @@ probado: true
 veredicto: "Rápido y muy fácil de usar; ideal para portfolios y webs pequeñas, y desde que admite Node.js también para proyectos serios. Flojea en renovaciones, soporte y correo."
 herramientas: [hostinger]
 producto: "Hostinger"
-borrador: true
-# PENDIENTE ANTES DE PUBLICAR: enlace en src/data/herramientas.js
+borrador: false
+# PENDIENTE: cambiar el enlace en src/data/herramientas.js cuando llegue el de afiliado
 ---
 
 ## Mi experiencia con Hostinger

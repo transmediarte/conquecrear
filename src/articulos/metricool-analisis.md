@@ -11,8 +11,8 @@ probado: true
 veredicto: "La forma más cómoda de llevar todas tus redes desde un mismo sitio. El plan gratuito sobra para tus propias cuentas; el de pago compensa cuando gestionas las de otros. Sus métricas cumplen, pero no deslumbran."
 herramientas: [metricool]
 producto: "Metricool"
-borrador: true
-# PENDIENTE ANTES DE PUBLICAR: enlace en src/data/herramientas.js
+borrador: false
+# PENDIENTE: cambiar el enlace en src/data/herramientas.js cuando llegue el de afiliado
 ---
 
 ## Mi experiencia con Metricool
