@@ -17,7 +17,7 @@ imagenAlt: "Iconos de Claude, ChatGPT y Gemini enfrentados"
 
 Uso Claude para todo, y las otras, la que tenga a mano cuando necesito generar imágenes. Gemini lo uso para investigar, sobre todo con NotebookLM. ChatGPT, cada vez menos: en mi experiencia sus versiones han bajado mucho de calidad, y el modelo del plan Go, que tengo por una promoción, me parece muy malo.
 
-Esta comparativa parte de ese uso diario, como profesor y como creativo, y la completo con lo que ofrece cada una y lo que cuesta.
+Esta comparativa parte de ese uso diario, como profesor y como creativo, y la completo con lo que ofrece cada una y lo que cuesta. Si te preocupa qué va a pasar con el trabajo de diseño, lo cuento en [¿La IA va a quitar trabajo a los diseñadores?](/crear/ia-diseno/la-ia-va-a-quitar-trabajo-a-los-disenadores/).
 
 ## Comparativa rápida
 

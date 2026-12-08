@@ -18,7 +18,7 @@ imagenAlt: "Un creativo pensativo rodeado de bocetos de logotipos y una etiqueta
 
 Muchos de mis alumnos, cuando empiezan, cobran 50 euros por un logo. Es lo peor que pueden hacer: no cubre ni las horas, enseña al cliente que tu trabajo vale eso y te encierra en clientes que solo buscan precio.
 
-## Un logo no es un dibujo: es un proceso
+## Lo que pagas cuando pagas un logo
 
 El cliente ve un símbolo. Tú sabes que detrás hay una investigación, varias rutas descartadas, pruebas en tamaños pequeños, versiones en blanco y negro y archivos preparados para usos distintos. Cobrar solo por «el dibujo» es la forma más rápida de trabajar por debajo de lo que necesitas.
 

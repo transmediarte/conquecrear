@@ -31,7 +31,7 @@ Funciona por **marcas**: cada marca agrupa las redes de un proyecto, por ejemplo
 
 Es su gran virtud. En lugar de entrar en cada red por separado, preparas, programas y revisas todo desde un único calendario. Ves de un vistazo qué se publica cada día y en qué red, y puedes adaptar el mismo contenido a cada una sin cambiar de aplicación.
 
-Para un creativo que lleva sus redes además de su trabajo, eso significa pasar menos tiempo publicando y más creando: dedicas un rato a preparar las publicaciones de la semana y te olvidas.
+Para un creativo que lleva sus redes además de su trabajo, eso significa pasar menos tiempo publicando y más creando: dedicas un rato a preparar las publicaciones de la semana y te olvidas. Y si además quieres una newsletter, en el [análisis de Substack](/difundir/newsletter/substack-analisis/) cuento por qué es la que uso.
 
 ## Lo que menos me gusta: las métricas
 

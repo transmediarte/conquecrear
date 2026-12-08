@@ -34,7 +34,7 @@ Es verdad que te hace canciones desde cero, pero donde de verdad brilla es si sa
 
 ## Lo que no hace (o hace peor)
 
-Y no hay que perder de vista lo que es: IA pura. Lo que sale no lo has tocado tú, y conviene tenerlo claro según dónde y cómo vayas a usarlo.
+Y no hay que perder de vista lo que es: IA pura. Lo que sale no lo has tocado tú, y conviene tenerlo claro según dónde y cómo vayas a usarlo. Sobre dónde debe quedar la creatividad cuando usas IA, tengo opinión en [¿La IA va a quitar trabajo a los diseñadores?](/crear/ia-diseno/la-ia-va-a-quitar-trabajo-a-los-disenadores/).
 
 - **Las letras en español mejoran, pero fallan.** Acentos y pronunciación a veces se tuercen; conviene revisar cada toma.
 - **Poco control fino.** No es un estudio de grabación: si necesitas cambiar un compás concreto o una mezcla exacta, se queda corto.

@@ -22,7 +22,7 @@ Publico en Substack para poder opinar de cosas y tener una newsletter. No cobro 
 
 Substack es una plataforma para publicar una newsletter: escribes, y cada texto llega por correo a tus suscriptores y queda publicado en una web propia. Además, puedes activar suscripciones de pago, hacer podcasts y conversar con tus lectores en comentarios y en Notes, su red social interna.
 
-Para un creativo, su gran ventaja es que junta en un solo sitio tres cosas que normalmente van separadas: el blog, la lista de correo y la comunidad.
+Para un creativo, su gran ventaja es que junta en un solo sitio tres cosas que normalmente van separadas: el blog, la lista de correo y la comunidad. Para mover cada texto en redes, yo uso [Metricool](/difundir/redes-sociales/metricool-analisis/).
 
 ## Lo que hace bien
 

@@ -18,7 +18,7 @@ borrador: false
 
 ## Mi experiencia con Procreate
 
-Dibujo con Procreate desde 2017. En todos estos años ha sido mi herramienta principal de ilustración en el iPad, siempre con el Apple Pencil. Y en todo este tiempo no he sentido la necesidad de cambiarla por otra.
+Dibujo con Procreate desde 2017. En todos estos años ha sido mi herramienta principal de ilustración en el iPad, siempre con el Apple Pencil. Y en todo este tiempo no he sentido la necesidad de cambiarla por otra. Si aún no tienes iPad, empieza por [qué iPad comprar para dibujar](/crear/tabletas/que-ipad-comprar-para-dibujar/); si dudas con otra app, tienes la comparativa [Procreate o Clip Studio Paint](/crear/apps-dibujo/procreate-vs-clip-studio-paint/).
 
 ## Lo que más me gusta
 

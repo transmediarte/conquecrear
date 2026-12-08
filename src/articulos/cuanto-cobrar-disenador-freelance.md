@@ -43,11 +43,11 @@ Súmalo todo en un año. Mucha gente se sorprende de lo que sale.
 
 ## Paso 3: la cuota de autónomos
 
-Desde 2023, la cuota a la Seguridad Social depende de tus rendimientos netos: cuanto más ganas, más pagas. En 2026, cotizando por la base mínima de cada tramo, va aproximadamente de 200 a 590 euros al mes.
+Desde 2023, la cuota a la Seguridad Social depende de tus rendimientos netos: cuanto más ganas, más pagas. En 2026, cotizando por la base mínima de cada tramo, va de 206 a 607 euros al mes.
 
-Si te das de alta por primera vez, puedes acogerte a la **tarifa plana**: unos 80 euros al mes durante el primer año (88,64 euros reales en 2026), ampliable otro año si tus ingresos no superan el salario mínimo.
+Si te das de alta por primera vez, puedes acogerte a la **tarifa plana**: 88,64 euros al mes en 2026 durante el primer año, ampliable otro año si tus ingresos no superan el salario mínimo.
 
-Para saber tu cuota exacta, usa el [simulador oficial de la Seguridad Social](https://portal.seg-social.gob.es/wps/portal/importass/importass/tramites/simuladorRETAPublico/inicio/).
+Para saber tu cuota exacta, usa nuestra [calculadora de cuota de autónomos](/calculadoras/cuota-autonomos/) o el [simulador oficial de la Seguridad Social](https://portal.seg-social.gob.es/wps/portal/importass/importass/tramites/simuladorRETAPublico/inicio/).
 
 ## Paso 4: los impuestos
 
@@ -111,7 +111,7 @@ Sin IVA. El IVA se añade en la factura y no es un ingreso tuyo.
 No. Solo en las facturas a empresas y otros profesionales en España. A los particulares no se les aplica.
 
 **¿Cuánto pago de autónomos el primer año?**
-Si te acoges a la tarifa plana, unos 80 euros al mes (88,64 euros reales en 2026) durante los primeros doce meses.
+Si te acoges a la tarifa plana, 88,64 euros al mes en 2026 durante los primeros doce meses.
 
 *Esta guía es orientativa y no sustituye el asesoramiento de una gestoría. Datos de cotización y fiscalidad vigentes en 2026.*
 
