@@ -1,6 +1,6 @@
 ---
 titulo: "Canva Pro: análisis y opinión para redes sociales"
-descripcion: "Pago Canva Pro para redes, presentaciones y miniaturas de YouTube. Qué hace bien, por qué no uso su IA, qué incluye y cuánto cuesta en 2026."
+descripcion: "Uso Canva con todas las funciones de Pro para redes, presentaciones y miniaturas de YouTube. Qué hace bien, por qué no uso su IA, qué incluye y cuánto cuesta en 2026."
 fase: difundir
 subcategoria: redes-sociales
 tipo: analisis
@@ -16,7 +16,7 @@ imagen: /articulos/canva-analisis.webp
 imagenAlt: "Mano sosteniendo un móvil con el editor de vídeo de Canva abierto junto a una taza de café"
 ---
 
-Pago Canva Pro y creo que es esencial para redes sociales. Que sí, que Adobe está muy bien, pero para hacer una publicación tan efímera como un reel, Canva es mucho mejor por rápido.
+Uso Canva con la licencia educativa, que incluye prácticamente todo lo de Pro, y creo que es esencial para redes sociales. Que sí, que Adobe está muy bien, pero para hacer una publicación tan efímera como un reel, Canva es mucho mejor por rápido.
 
 No solo lo uso para redes. Hago con Canva mis presentaciones, muchas publicaciones estáticas y todas las miniaturas de YouTube.
 
@@ -33,6 +33,8 @@ Lo que más tiempo me ahorra de la versión Pro:
 - **Redimensionar.** Un mismo diseño pasa de publicación cuadrada a historia o a reel con un clic.
 - **Quitar fondos.** Sin abrir otro programa.
 - **Kit de marca.** Tus colores, tipografías y logos guardados para que todo salga coherente.
+
+<figure><img src="/articulos/canva-analisis/kit-de-marca.webp" alt="Kit de marca de Canva con los logotipos de Transmediarte, la Universidad Nebrija y Óptica Leandro Cabezas"><figcaption>Mi kit de marca en Canva: los logos de mis proyectos, de la universidad y de un cliente, a mano en cualquier diseño.</figcaption></figure>
 - **Recursos premium.** Plantillas, fotos, vídeos y música que en la versión gratuita están bloqueados.
 - **Programar publicaciones.** Puedes publicar en redes desde la propia Canva, aunque yo lo hago con [Metricool](/difundir/redes-sociales/metricool-analisis/).
 
@@ -66,6 +68,8 @@ Canva no sustituye a un programa de diseño profesional. Para una identidad visu
 - **Gratis — 0 €.** Suficiente para empezar, con plantillas y recursos limitados.
 - **Pro — 110 € al año** para una persona, o unos 12 € si pagas mes a mes.
 - **Business — 170 € al año por persona**, para equipos que comparten marca y diseños.
+
+**Si eres docente o estudiante, revisa antes si tienes acceso gratis.** Canva Educación es gratuito para docentes de educación infantil, primaria y secundaria e incluye las funciones de Pro. No está disponible para el profesorado universitario: en ese caso, pregunta si tu universidad tiene Canva Universidades, que da acceso premium al personal y a los estudiantes.
 
 *Precios para España de la página de Canva, consultados el 8 de diciembre de 2026 en fuentes que los comprobaron en octubre. Canva hace con frecuencia ofertas para nuevos suscriptores.*
 
