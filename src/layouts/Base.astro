@@ -29,7 +29,8 @@ const grafo = [
     name: 'Con Qué Crear',
     url: sitio,
     logo: { '@type': 'ImageObject', url: new URL('/apple-touch-icon.png', Astro.site).href },
-    founder: { '@id': `${sitio}sobre-el-autor/#persona` }
+    founder: { '@id': `${sitio}sobre-el-autor/#persona` },
+    sameAs: ['https://www.instagram.com/conquecrear/']
   }
 ];
 // Migas de pan: lista de { nombre, url }
@@ -136,6 +137,7 @@ const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graf
         <a href="/aviso-legal/">Aviso legal</a>
         <a href="/privacidad/">Privacidad</a>
         <a href="/cookies/">Cookies</a>
+        <a href="https://www.instagram.com/conquecrear/" rel="me noopener" target="_blank">Instagram</a>
       </nav>
     </div>
   </footer>
