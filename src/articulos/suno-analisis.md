@@ -24,6 +24,8 @@ Suno es una herramienta de inteligencia artificial que genera canciones completa
 
 Para un creativo que no es músico, abre una puerta que antes estaba cerrada: tener música a medida para un vídeo, un podcast o una presentación sin pagar bibliotecas de audio ni depender de canciones que otros también usan. Para quien sí hace música, es otra cosa: un generador de ideas rápido, un boceto sonoro o una forma de probar arreglos.
 
+<figure><img src="/articulos/suno-analisis/crear-cancion.webp" alt="Pantalla de creación de Suno en modo avanzado, con campos de letra y estilos, opción instrumental y botón Crear"><figcaption>El modo avanzado de Suno: letra, estilo y opción instrumental, además de la posibilidad de subir tu propio audio o tu voz.</figcaption></figure>
+
 ## Lo que hace bien
 
 Es verdad que te hace canciones desde cero, pero donde de verdad brilla es si sabes un poco de música. Si haces tus propias bases o cantas, es una pasada: te eleva al máximo.
@@ -31,6 +33,8 @@ Es verdad que te hace canciones desde cero, pero donde de verdad brilla es si sa
 - **Calidad sorprendente en estilos populares.** Pop, rock, electrónica, lofi o bandas sonoras suenan muy creíbles en las versiones recientes.
 - **Rapidez.** De la idea a una canción completa en minutos, y con varias versiones para elegir.
 - **Control por partes.** Puedes alargar una canción, regenerar un fragmento o mantener una estructura y cambiar el estilo.
+
+<figure><img src="/articulos/suno-analisis/biblioteca.webp" alt="Biblioteca de Suno con pistas de estilo folk antiguo, ambiental y cinematográfico"><figcaption>Parte de mi biblioteca en Suno: la música que hice para Speculator, mi videojuego ambientado en la Roma antigua.</figcaption></figure>
 
 ## Lo que no hace (o hace peor)
 
