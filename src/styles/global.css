@@ -123,6 +123,10 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.1; letter-spacing: -0.0
 .prosa table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 16px; display: block; overflow-x: auto; }
 .prosa th, .prosa td { padding: 12px 14px; border-bottom: 1px solid var(--linea); text-align: left; }
 .prosa th { background: var(--tinta); color: var(--papel); }
+.prosa img { display: block; max-width: 100%; height: auto; margin: 28px auto; border: 1px solid var(--linea); border-radius: 6px; }
+.prosa figure { margin: 28px 0; }
+.prosa figure img { margin: 0 auto; }
+.prosa figcaption { font-size: 15px; line-height: 1.5; color: inherit; opacity: .75; margin-top: 10px; text-align: center; }
 @media (max-width: 640px) {
   .prosa table { font-size: 14px; line-height: 1.4; margin-left: -20px; margin-right: -20px; width: calc(100% + 40px); background: linear-gradient(to right, var(--papel) 30%, rgba(255,255,255,0)), linear-gradient(to left, var(--papel) 30%, rgba(255,255,255,0)) 100% 0, radial-gradient(farthest-side at 0 50%, rgba(0,0,0,.18), transparent), radial-gradient(farthest-side at 100% 50%, rgba(0,0,0,.18), transparent) 100% 0; background-repeat: no-repeat; background-size: 40px 100%, 40px 100%, 14px 100%, 14px 100%; background-attachment: local, local, scroll, scroll; }
   .prosa th, .prosa td { padding: 10px 8px; min-width: 88px; }
