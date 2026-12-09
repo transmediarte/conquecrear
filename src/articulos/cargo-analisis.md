@@ -28,6 +28,8 @@ Cargo es un constructor de webs pensado para creativos: portfolios, webs de arti
 - **Todo en uno.** Portfolio, dominio y tienda en la misma cuenta.
 - **Pensado para creativos.** Sus plantillas no parecen de empresa ni de blog genérico.
 
+<figure><img src="/articulos/cargo-analisis/tipografias.webp" alt="Probador de tipografías de Cargo con fuentes variables como Arizona, Diatype y Favorit"><figcaption>El catálogo de tipografías de Cargo, con su probador para ajustar peso, anchura o inclinación: de lo mejor que tiene.</figcaption></figure>
+
 ## Lo que no me convence
 
 **Es lioso.** Su editor no es intuitivo, y para alguien que solo quiere publicar su trabajo, la curva de aprendizaje es más alta de lo que debería.
@@ -39,6 +41,8 @@ Cargo es un constructor de webs pensado para creativos: portfolios, webs de arti
 ## El problema de fondo: eres cautivo
 
 Al usarla vi que las plantillas eran demasiado «Cargo»: se nota a la legua con qué está hecha la web. Pero el problema va más allá. Este tipo de constructores, como Wix o Framer, tienen su propio modo de hacer las cosas, y tienen una pega principal: eres cautivo de la plataforma.
+
+<figure><img src="/articulos/cargo-analisis/panel.webp" alt="Panel de Cargo con una plantilla de estilo editorial y el botón para comprar la suscripción"><figcaption>Mi panel de Cargo con la plantilla que probé. Arriba, el recordatorio permanente: para publicar hay que pagar la suscripción.</figcaption></figure>
 
 Tu web solo existe dentro de su sistema. Si suben el precio, cambian las condiciones o cierran, no puedes llevarte tu web tal cual a otro sitio: tendrías que rehacerla. Por eso creo que nunca superarán la libertad de programar tu propia web y tenerla en tu hosting.
 
