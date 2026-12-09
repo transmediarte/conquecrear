@@ -20,9 +20,13 @@ borrador: false
 
 Dibujo con Procreate desde 2017. En todos estos años ha sido mi herramienta principal de ilustración en el iPad, siempre con el Apple Pencil. Y en todo este tiempo no he sentido la necesidad de cambiarla por otra. Si aún no tienes iPad, empieza por [qué iPad comprar para dibujar](/crear/tabletas/que-ipad-comprar-para-dibujar/); si dudas con otra app, tienes la comparativa [Procreate o Clip Studio Paint](/crear/apps-dibujo/procreate-vs-clip-studio-paint/).
 
+<figure><img src="/articulos/procreate-analisis/galeria.webp" alt="Galería de Procreate con ilustraciones, portadas de libros y cómics de Sergio García Cabezas"><figcaption>Mi galería de Procreate: ilustración, portadas de libros y páginas de cómic, todo hecho en el iPad.</figcaption></figure>
+
 ## Lo que más me gusta
 
 **La fluidez.** Es lo primero que se nota y lo que la diferencia del resto. El trazo responde al instante, sin retardo, aunque trabajes con muchas capas o lienzos grandes. Dibujar en Procreate se parece mucho a dibujar en papel, y eso hace que te olvides de la herramienta y te centres en lo que estás haciendo.
+
+<figure><img src="/articulos/procreate-analisis/ilustracion-capas.webp" alt="Ilustración de una aventurera y su compañero animal en Procreate, con el panel de capas abierto"><figcaption>Una ilustración en proceso con el panel de capas abierto: cada elemento en su capa, y el trazo sigue igual de fluido.</figcaption></figure>
 
 **El precio.** Se paga una sola vez, sin suscripción: %%precio:procreate:app%% en la App Store (precio comprobado el %%fecha:procreate%%), y es tuya para siempre. En un momento en que casi todo el software creativo cobra cada mes, es difícil encontrar una herramienta profesional con mejor relación entre lo que cuesta y lo que ofrece. Además, admite En familia, así que se puede compartir con hasta seis miembros de la familia.
 
