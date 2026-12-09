@@ -62,7 +62,7 @@ Una factura de un creativo autónomo lleva, en la mayoría de casos, dos impuest
 - **IVA del 21 %**, que cobras a tu cliente y luego ingresas a Hacienda cada trimestre.
 - **Retención de IRPF del 15 %** cuando facturas a empresas u otros autónomos. Durante el año de alta y los dos siguientes puedes aplicar el 7 %. A particulares no se les aplica retención.
 
-Hay una excepción que interesa mucho a ilustradores, escritores y artistas: la cesión de derechos de autor que hace el propio autor, persona física, está exenta de IVA según el artículo 20.Uno.26 de la Ley del IVA. Una ilustración para un libro, por ejemplo, puede facturarse sin IVA indicando esa exención. El diseño gráfico para publicidad, en cambio, suele llevar IVA. La frontera no siempre es evidente, y otra vez es terreno de gestor.
+Hay una excepción que interesa mucho a ilustradores, escritores y artistas: la cesión de derechos de autor que hace el propio autor, persona física, está exenta de IVA según el artículo 20.Uno.26 de la Ley del IVA. Una ilustración para un libro, por ejemplo, puede facturarse sin IVA indicando esa exención. El diseño gráfico para publicidad, en cambio, suele llevar IVA. La frontera no siempre es evidente, y otra vez es terreno de gestor. Para calcular cada factura, con o sin IVA y con la retención que toque, tienes nuestra [calculadora de IVA e IRPF](/calculadoras/iva-irpf-factura/).
 
 Para calcular qué cobrar, tienes las guías de [cuánto cobrar como diseñador freelance](/gestionar/tarifas/cuanto-cobrar-disenador-freelance/) y [cuánto cobrar por un logo](/gestionar/tarifas/cuanto-cobrar-por-un-logo/).
 

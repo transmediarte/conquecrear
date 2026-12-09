@@ -1,0 +1,174 @@
+---
+import Base from '../../layouts/Base.astro';
+const url = 'https://conquecrear.com/calculadoras/iva-irpf-factura/';
+---
+<Base titulo="Calculadora de IVA e IRPF para facturas de autónomos" descripcion="Calcula el IVA, la retención de IRPF y el total de tu factura como autónomo. Suma o quita el IVA, con el 7 % para nuevos autónomos y la exención por derechos de autor." faseActiva="calculadoras" migas={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Calculadoras', url: '/calculadoras/' }, { nombre: 'IVA e IRPF', url: '/calculadoras/iva-irpf-factura/' }]} esquema={{ '@type': 'WebApplication', name: 'Calculadora de IVA e IRPF para facturas de autónomos', applicationCategory: 'FinanceApplication', operatingSystem: 'Web', inLanguage: 'es-ES', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, url }}>
+  <section style="background:var(--lavanda); border-bottom:2px solid var(--tinta)">
+    <div class="contenedor" style="padding-top:48px; padding-bottom:48px; display:flex; flex-direction:column; gap:16px">
+      <nav class="migas" aria-label="Ruta" style="color:var(--tinta)"><a href="/" style="color:var(--tinta)">Inicio</a> / <a href="/calculadoras/" style="color:var(--tinta)">Calculadoras</a> / IVA e IRPF</nav>
+      <h1 style="font-weight:800; font-size:clamp(40px, 6.5vw, 68px); line-height:1; letter-spacing:-0.03em">Calculadora de IVA e IRPF</h1>
+      <p style="margin:0; font-size:19px; max-width:660px">Calcula el IVA, la retención de IRPF y el total de tu factura. Suma o quita el IVA en un segundo, con los casos que de verdad tiene un creativo autónomo.</p>
+    </div>
+  </section>
+
+  <section class="contenedor seccion" style="display:flex; flex-wrap:wrap; gap:32px; align-items:flex-start">
+    <form id="calc" style="flex:1 1 460px; min-width:0; display:flex; flex-direction:column; gap:22px; padding:clamp(24px, 4vw, 36px); border-radius:28px; background:#fff; border:2px solid var(--tinta)" onsubmit="return false">
+      <h2 style="font-weight:800; font-size:28px">Tu factura</h2>
+
+      <fieldset class="grupo">
+        <legend>¿Qué importe tienes?</legend>
+        <label class="opcion"><input type="radio" name="modo" value="base" checked> <span><strong>La base, sin IVA</strong><br><span class="ayuda">Tu precio antes de impuestos. Sumamos el IVA y restamos la retención.</span></span></label>
+        <label class="opcion"><input type="radio" name="modo" value="total"> <span><strong>El total de la factura</strong><br><span class="ayuda">Lo que quieres cobrar o lo que pone la factura. Sacamos la base y quitamos el IVA.</span></span></label>
+      </fieldset>
+
+      <div class="campo">
+        <label for="importe" id="etiqueta-importe">Base imponible</label>
+        <div class="entrada"><input id="importe" type="number" inputmode="decimal" min="0" step="10" value="1000"><span>€</span></div>
+      </div>
+
+      <div class="campo">
+        <label for="iva">IVA</label>
+        <span class="ayuda" id="ayuda-iva">El general es el 21 %. Si cedes derechos de autor sobre tu propia obra, puede estar exento.</span>
+        <select id="iva" aria-describedby="ayuda-iva">
+          <option value="21" selected>21 % (general)</option>
+          <option value="10">10 % (reducido)</option>
+          <option value="4">4 % (superreducido)</option>
+          <option value="0">Exento: derechos de autor (art. 20.Uno.26 LIVA)</option>
+          <option value="0i">Sin IVA: cliente empresa de otro país de la UE</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="irpf">Retención de IRPF</label>
+        <span class="ayuda" id="ayuda-irpf">Solo si facturas a una empresa o a otro autónomo en España. A particulares y a clientes del extranjero no se les aplica.</span>
+        <select id="irpf" aria-describedby="ayuda-irpf">
+          <option value="15" selected>15 % (general)</option>
+          <option value="7">7 % (año de alta y los dos siguientes)</option>
+          <option value="0">Sin retención (particular o cliente extranjero)</option>
+        </select>
+      </div>
+    </form>
+
+    <aside style="flex:1 1 340px; min-width:0; position:sticky; top:20px; display:flex; flex-direction:column; gap:16px">
+      <div aria-live="polite" style="border-radius:28px; background:var(--tinta); color:var(--papel); padding:32px; display:flex; flex-direction:column; gap:8px">
+        <span style="font-size:15px; color:#D9D6CC">Total de la factura</span>
+        <span id="r-total" style="font-family:var(--display); font-weight:800; font-size:clamp(48px, 7vw, 68px); line-height:1; color:var(--verde)">—</span>
+        <span style="font-size:15px; color:#D9D6CC">lo que te ingresa el cliente</span>
+      </div>
+      <dl style="margin:0; border-radius:24px; background:#fff; border:2px solid var(--tinta); padding:24px; display:grid; grid-template-columns:1fr auto; gap:12px 16px; font-size:16px">
+        <dt>Base imponible</dt><dd id="r-base" style="margin:0; font-weight:700; text-align:right">—</dd>
+        <dt id="t-iva">IVA</dt><dd id="r-iva" style="margin:0; font-weight:700; text-align:right">—</dd>
+        <dt id="t-irpf">Retención IRPF</dt><dd id="r-irpf" style="margin:0; font-weight:700; text-align:right">—</dd>
+        <div aria-hidden="true" style="grid-column:1 / -1; border-top:2px solid var(--tinta)"></div>
+        <dt style="color:var(--tinta); font-weight:700">Total</dt><dd id="r-total2" style="margin:0; font-weight:800; text-align:right">—</dd>
+      </dl>
+      <div style="border-radius:24px; background:var(--papel); border:2px solid var(--tinta); padding:20px 24px; display:flex; flex-direction:column; gap:10px; font-size:15px; line-height:1.5">
+        <span><strong>De ese total, para Hacienda:</strong> el IVA, que declaras cada trimestre en el modelo 303.</span>
+        <span id="r-nota-irpf"></span>
+        <button type="button" id="copiar" class="boton boton-borde" style="align-self:flex-start; cursor:pointer">Copiar desglose</button>
+        <span id="copiado" role="status" style="font-size:14px; color:var(--gris)"></span>
+      </div>
+      <p style="margin:0; font-size:14px; line-height:1.55; color:var(--gris)">Herramienta orientativa, no asesoramiento fiscal. Si dudas qué IVA o qué retención te corresponde, consúltalo con tu gestoría.</p>
+    </aside>
+  </section>
+
+  <section class="contenedor" style="padding-bottom:40px">
+    <div class="prosa">
+      <h2>Cómo se calcula una factura de autónomo</h2>
+      <p>Una factura tiene tres piezas: la <strong>base imponible</strong>, que es tu precio; el <strong>IVA</strong>, que cobras al cliente y luego ingresas a Hacienda; y la <strong>retención de IRPF</strong>, que el cliente descuenta y paga a Hacienda en tu nombre como adelanto de tu renta.</p>
+      <p>La cuenta es siempre la misma: <strong>total = base + IVA − retención</strong>.</p>
+      <p>Por ejemplo, si facturas 1.000 euros a una empresa con el 21 % de IVA y el 15 % de retención, la factura queda así: 1.000 euros de base, 210 de IVA y 150 de retención. El total es 1.060 euros. Esos 210 euros de IVA no son tuyos: los declaras en el modelo 303. Los 150 de retención ya están pagados a cuenta de tu declaración de la renta.</p>
+
+      <h2>Cómo quitar el IVA de un precio</h2>
+      <p>Para sacar la base de un precio con IVA no basta con restar el 21 %: hay que dividir. Con el 21 %, la base es el precio entre 1,21. Un precio de 121 euros con IVA tiene una base de 100 euros, no de 95,59. Elige «El total de la factura» arriba y la calculadora lo hace por ti, con o sin retención.</p>
+
+      <h2>Qué IVA aplicar si eres creativo</h2>
+      <p>Lo habitual en diseño, desarrollo web, fotografía de encargo o servicios de comunicación es el <strong>21 %</strong>.</p>
+      <p>Hay una excepción importante para ilustradores, escritores, guionistas y artistas: la cesión de derechos de autor que hace el propio autor, persona física, está <strong>exenta de IVA</strong> según el artículo 20.Uno.26 de la Ley del IVA. Una ilustración para la portada de un libro, por ejemplo, puede facturarse sin IVA, indicando la exención en la factura. El diseño para publicidad o para la imagen de una empresa, en cambio, suele llevar IVA. La frontera no siempre es evidente: si dudas, consúltalo con tu gestoría.</p>
+      <p>Si tu cliente es una empresa de otro país de la Unión Europea dada de alta en el registro de operadores intracomunitarios (VIES), la factura de servicios va sin IVA español: lo declara el cliente en su país, y tú lo indicas en la factura.</p>
+
+      <h2>Cuándo aplicar el 15 %, el 7 % o ninguna retención</h2>
+      <ul>
+        <li><strong>15 %:</strong> el tipo general cuando facturas a empresas o a otros autónomos en España.</li>
+        <li><strong>7 %:</strong> puedes aplicarlo el año en que te das de alta y los dos siguientes, siempre que no hayas tenido actividad profesional en el año anterior al alta. Tienes que comunicárselo a tu cliente.</li>
+        <li><strong>Sin retención:</strong> cuando el cliente es un particular o una empresa extranjera.</li>
+      </ul>
+
+      <h2>Otras calculadoras y guías para autónomos</h2>
+      <p>Si estás empezando, tienes la guía de <a href="/gestionar/facturacion/como-hacerse-autonomo-siendo-creativo/">cómo hacerse autónomo siendo creativo</a> y la de la <a href="/gestionar/facturacion/tarifa-plana-autonomos/">tarifa plana de autónomos</a>. Para saber cuánto pagarás a la Seguridad Social, usa la <a href="/calculadoras/cuota-autonomos/">calculadora de cuota de autónomos</a>, y para fijar tu precio, la <a href="/calculadoras/tarifa-freelance/">calculadora de tarifa freelance</a>.</p>
+    </div>
+  </section>
+
+  <style>
+    .campo { display:flex; flex-direction:column; gap:6px; }
+    .campo > label { font-weight:700; font-size:16px; }
+    .ayuda { font-size:14px; line-height:1.45; color:var(--gris); font-weight:400; }
+    .entrada { display:flex; align-items:center; border:2px solid var(--tinta); border-radius:14px; background:var(--papel); overflow:hidden; }
+    .entrada input { flex:1; min-width:0; border:0; background:transparent; padding:14px 16px; font-family:inherit; font-size:18px; font-weight:600; color:var(--tinta); }
+    .entrada input:focus { outline:none; }
+    .entrada:focus-within, select:focus { box-shadow:0 0 0 3px var(--verde); outline:none; }
+    .entrada span { padding:0 16px; font-weight:600; color:var(--gris); white-space:nowrap; }
+    select { border:2px solid var(--tinta); border-radius:14px; background:var(--papel); padding:14px 16px; font-family:inherit; font-size:17px; font-weight:600; color:var(--tinta); width:100%; }
+    .grupo { border:0; margin:0; padding:0; display:flex; flex-direction:column; gap:10px; }
+    .grupo legend { font-weight:700; font-size:16px; margin-bottom:8px; padding:0; }
+    .opcion { display:flex; gap:12px; align-items:flex-start; padding:14px 16px; border:2px solid var(--tinta); border-radius:14px; background:var(--papel); cursor:pointer; line-height:1.4; }
+    .opcion input { margin-top:4px; accent-color:var(--tinta); width:18px; height:18px; flex:none; }
+    .opcion:has(input:checked) { background:var(--lavanda); }
+    .opcion:focus-within { box-shadow:0 0 0 3px var(--verde); }
+    dt { color:var(--gris); }
+    @media (max-width: 760px) { aside { position: static !important; } }
+  </style>
+
+  <script is:inline>
+    (function () {
+      var eur = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      function $(id) { return document.getElementById(id); }
+      function modo() { return document.querySelector('input[name="modo"]:checked').value; }
+      function r2(n) { return Math.round(n * 100) / 100; }
+      var ultimo = '';
+      function calcular() {
+        var importe = parseFloat(String($('importe').value).replace(',', '.'));
+        var ivaSel = $('iva').value;
+        var iva = parseFloat(ivaSel) / 100;
+        var irpf = parseFloat($('irpf').value) / 100;
+        $('etiqueta-importe').textContent = modo() === 'base' ? 'Base imponible' : 'Total de la factura';
+        if (isNaN(importe) || importe < 0) { ['r-total', 'r-total2', 'r-base', 'r-iva', 'r-irpf'].forEach(function (i) { $(i).textContent = '—'; }); ultimo = ''; return; }
+        var base = modo() === 'base' ? importe : importe / (1 + iva - irpf);
+        base = r2(base);
+        var cuotaIva = r2(base * iva);
+        var ret = r2(base * irpf);
+        var total = r2(base + cuotaIva - ret);
+        var etIva = ivaSel === '0' ? 'IVA (exento)' : ivaSel === '0i' ? 'IVA (no sujeto, cliente UE)' : 'IVA (' + (iva * 100) + ' %)';
+        var etIrpf = 'Retención IRPF (' + (irpf * 100) + ' %)';
+        $('t-iva').textContent = etIva;
+        $('t-irpf').textContent = etIrpf;
+        $('r-base').textContent = eur.format(base);
+        $('r-iva').textContent = eur.format(cuotaIva);
+        $('r-irpf').textContent = (ret > 0 ? '− ' : '') + eur.format(ret);
+        $('r-total').textContent = eur.format(total);
+        $('r-total2').textContent = eur.format(total);
+        $('r-nota-irpf').innerHTML = ret > 0 ? '<strong>Retención:</strong> el cliente ingresa ' + eur.format(ret) + ' a Hacienda en tu nombre, como adelanto de tu renta.' : '<strong>Sin retención:</strong> el IRPF lo pagarás tú en tus pagos trimestrales o en la renta.';
+        ultimo = 'Base imponible: ' + eur.format(base) + '\n' + etIva + ': ' + eur.format(cuotaIva) + '\n' + etIrpf + ': -' + eur.format(ret) + '\nTotal factura: ' + eur.format(total);
+        if (ivaSel === '0') ultimo += '\nOperación exenta de IVA según el artículo 20.Uno.26 de la Ley 37/1992 del IVA.';
+        if (ivaSel === '0i') ultimo += '\nOperación no sujeta a IVA en España: inversión del sujeto pasivo.';
+      }
+      var usada = false;
+      function alCambiar() {
+        calcular();
+        $('copiado').textContent = '';
+        if (!usada && window.umami) { usada = true; window.umami.track('calculadora-iva'); }
+      }
+      $('importe').addEventListener('input', alCambiar);
+      $('iva').addEventListener('change', alCambiar);
+      $('irpf').addEventListener('change', alCambiar);
+      document.querySelectorAll('input[name="modo"]').forEach(function (r) { r.addEventListener('change', alCambiar); });
+      $('copiar').addEventListener('click', function () {
+        if (!ultimo) return;
+        try {
+          navigator.clipboard.writeText(ultimo).then(function () { $('copiado').textContent = 'Desglose copiado.'; }, function () { $('copiado').textContent = 'No se ha podido copiar.'; });
+        } catch (e) { $('copiado').textContent = 'No se ha podido copiar.'; }
+      });
+      calcular();
+    })();
+  </script>
+</Base>

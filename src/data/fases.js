@@ -74,7 +74,8 @@ export const fases = [
     tareas: ['Saber cuánto cobrar', 'Facturar como autónomo'],
     calculadoras: [
       { nombre: '¿Cuánto cobro?', texto: 'Tu tarifa freelance con gastos, cuota de autónomo e impuestos.', url: '/calculadoras/tarifa-freelance/' },
-      { nombre: '¿Cuánto pago de autónomo?', texto: 'Tu tramo y tu cuota a la Seguridad Social según lo que facturas y gastas.', url: '/calculadoras/cuota-autonomos/' }
+      { nombre: '¿Cuánto pago de autónomo?', texto: 'Tu tramo y tu cuota a la Seguridad Social según lo que facturas y gastas.', url: '/calculadoras/cuota-autonomos/' },
+      { nombre: 'IVA e IRPF de tu factura', texto: 'Suma o quita el IVA y calcula la retención y el total de tus facturas.', url: '/calculadoras/iva-irpf-factura/' }
     ]
   }
 ];

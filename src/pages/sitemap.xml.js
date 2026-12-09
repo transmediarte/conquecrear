@@ -3,7 +3,7 @@ import { articulos } from '../data/articulos.js';
 
 export function GET({ site }) {
   const rutas = [
-    '/', '/calculadoras/', '/calculadoras/tarifa-freelance/', '/calculadoras/cuota-autonomos/',
+    '/', '/calculadoras/', '/calculadoras/tarifa-freelance/', '/calculadoras/cuota-autonomos/', '/calculadoras/iva-irpf-factura/',
     '/como-probamos/', '/sobre-el-autor/', '/afiliacion/',
     '/aviso-legal/', '/privacidad/', '/cookies/',
     ...fases.map((f) => `/${f.slug}/`),
