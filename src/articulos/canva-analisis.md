@@ -33,10 +33,10 @@ Lo que más tiempo me ahorra de la versión Pro:
 - **Redimensionar.** Un mismo diseño pasa de publicación cuadrada a historia o a reel con un clic.
 - **Quitar fondos.** Sin abrir otro programa.
 - **Kit de marca.** Tus colores, tipografías y logos guardados para que todo salga coherente.
-
-<figure><img src="/articulos/canva-analisis/kit-de-marca.webp" alt="Kit de marca de Canva con los logotipos de Transmediarte, la Universidad Nebrija y Óptica Leandro Cabezas"><figcaption>Mi kit de marca en Canva: los logos de mis proyectos, de la universidad y de un cliente, a mano en cualquier diseño.</figcaption></figure>
 - **Recursos premium.** Plantillas, fotos, vídeos y música que en la versión gratuita están bloqueados.
 - **Programar publicaciones.** Puedes publicar en redes desde la propia Canva, aunque yo lo hago con [Metricool](/difundir/redes-sociales/metricool-analisis/).
+
+<figure><img src="/articulos/canva-analisis/kit-de-marca.webp" alt="Kit de marca de Canva con los logotipos de Transmediarte, la Universidad Nebrija y Óptica Leandro Cabezas"><figcaption>Mi kit de marca en Canva: los logos de mis proyectos, de la universidad y de un cliente, a mano en cualquier diseño.</figcaption></figure>
 
 ## Presentaciones
 
