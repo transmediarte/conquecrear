@@ -10,6 +10,8 @@ destacado: false
 probado: false
 herramientas: []
 borrador: false
+imagen: /articulos/tarifa-plana-autonomos.webp
+imagenAlt: "Ilustración de una persona preocupada, con papeles de la Agencia Tributaria bajo el brazo, frente a una oficina de Hacienda"
 ---
 
 La tarifa plana es la ayuda que más alivia el primer año de cualquier creativo que se da de alta como autónomo. En lugar de pagar la cuota que te corresponde por tus ingresos, pagas una cantidad fija y reducida durante doce meses, y en muchos casos durante veinticuatro. Aquí tienes cuánto es en 2026, quién puede pedirla, cómo se solicita paso a paso y cómo prepararte para cuando se acabe.
