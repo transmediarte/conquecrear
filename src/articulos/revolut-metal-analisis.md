@@ -11,8 +11,10 @@ probado: true
 veredicto: "Una pasada si eres autónomo: huchas para apartar impuestos y suscripciones incluidas que un creativo sí aprovecha. Compensa si usas lo que trae."
 herramientas: []
 producto: Revolut Metal
-borrador: true
+borrador: false
 ---
+
+Puede extrañar que una web de herramientas para creativos hable de un banco. Pero si trabajas como autónomo, el banco también es una herramienta de trabajo: ahí cobras a tus clientes, pagas las suscripciones de tus programas y te juegas llegar al trimestre con el dinero de los impuestos apartado. En mi caso, además, Revolut me paga parte de las herramientas que uso. Por eso está aquí.
 
 Uso Revolut Metal y es una pasada. Lo que más me cambia el día a día es poder apartar en una hucha el dinero de los impuestos en cuanto cobro. Y luego están las suscripciones incluidas: el año pasado tuve Perplexity, este año ChatGPT, también Lovable, y suma y sigue. Además, gano puntos con cada compra.
 
