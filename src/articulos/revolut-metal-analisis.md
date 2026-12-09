@@ -12,6 +12,8 @@ veredicto: "Una pasada si eres autónomo: huchas para apartar impuestos y suscri
 herramientas: []
 producto: Revolut Metal
 borrador: false
+imagen: /articulos/revolut-metal-analisis.webp
+imagenAlt: "Tres tarjetas de Revolut sobre pedestales de piedra, tela y madera"
 ---
 
 Puede extrañar que una web de herramientas para creativos hable de un banco. Pero si trabajas como autónomo, el banco también es una herramienta de trabajo: ahí cobras a tus clientes, pagas las suscripciones de tus programas y te juegas llegar al trimestre con el dinero de los impuestos apartado. En mi caso, además, Revolut me paga parte de las herramientas que uso. Por eso está aquí.
