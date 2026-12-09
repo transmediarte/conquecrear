@@ -35,6 +35,8 @@ Esto es lo que diferencia a Substack de cualquier otra herramienta de newsletter
 - **Comentarios y chat.** Cada texto tiene su conversación, y puedes abrir un chat con tus suscriptores, que funciona como un grupo privado.
 - **La app.** Tus lectores pueden leerte desde la app de Substack sin abrir el correo, y desde ahí llegan también a Notes y a otras publicaciones.
 
+<figure><img src="/articulos/substack-analisis/perfil-transmediarte.webp" alt="Publicación de Transmediarte en la app de Substack: una nota presentando el cómic Credo"><figcaption>Mi publicación, Transmediarte, en la app de Substack: así se ve una nota que enlaza a un post.</figcaption></figure>
+
 Una newsletter en tu propia web o en Mailchimp no tiene nada de esto: cada lector nuevo lo tienes que traer tú.
 
 ## Lo que hace bien
@@ -43,6 +45,8 @@ Una newsletter en tu propia web o en Mailchimp no tiene nada de esto: cada lecto
 - **Llega directamente.** Escribes, pulsas publicar y el texto está en la bandeja de entrada de tus lectores. No compites con un algoritmo por cada visualización.
 - **Descubrimiento.** Las recomendaciones y Notes te traen lectores nuevos sin hacer nada aparte de escribir y participar.
 - **Te olvidas de la técnica.** Envíos, web, suscripciones, pagos y la autenticación de tus correos para que no caigan en spam vienen resueltos.
+
+<figure><img src="/articulos/substack-analisis/estadisticas-post.webp" alt="Estadísticas de un post en Substack: 24 visualizaciones, 22 de ellas por apertura del correo"><figcaption>Las estadísticas de uno de mis posts: casi todas las lecturas llegan por el correo.</figcaption></figure>
 
 ## Lo que no hace (o hace peor)
 

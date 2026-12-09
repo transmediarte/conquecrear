@@ -29,6 +29,8 @@ Lo que cuento sale de años de día a día con un hosting: montar webs, mantener
 
 **La sencillez.** El panel de control de Hostinger, hPanel, es de los más claros que he usado. Crear una web, conectar un dominio o instalar un certificado de seguridad se hace en unos pocos clics y sin pelearse con menús técnicos. Si vienes del diseño y no del desarrollo, se agradece mucho.
 
+<figure><img src="/articulos/hostinger-analisis/hpanel-sitios-web.webp" alt="Panel hPanel de Hostinger con la lista de sitios web alojados en el plan Business"><figcaption>Mi hPanel: varias webs en un mismo plan Business, cada una con su botón para administrarla.</figcaption></figure>
+
 **Que ahora sirve también para proyectos grandes.** Durante años, el hosting compartido tenía un techo claro: estaba bien para webs sencillas o WordPress, pero en cuanto querías una aplicación moderna tenías que irte a un servidor propio. Desde que Hostinger admite aplicaciones Node.js en el plan Unlimited (antes Business Web Hosting) y en los planes Cloud, puedes alojar proyectos hechos con frameworks actuales sin montar ni mantener un servidor.
 
 ## Lo que menos me gusta
