@@ -44,6 +44,8 @@ Empecé a hacer mis presentaciones en Canva para que no parecieran de PowerPoint
 
 Aun así, Canva sigue teniendo puntos a favor: comparte el kit de marca con el resto de tus piezas, puedes meter vídeo y animaciones sin complicarte y presentar directamente desde el navegador. También exporta a PDF y a PowerPoint si te piden el archivo, aunque al pasar a PowerPoint algunas tipografías y animaciones pueden descolocarse.
 
+<figure><img src="/articulos/canva-analisis/presentacion.webp" alt="Editor de presentaciones de Canva con la portada de una ponencia sobre IA e inclusión educativa y las miniaturas de las diapositivas"><figcaption>Una de mis presentaciones en Canva: la ponencia para el I Foro Iberoamericano de Inclusión Educativa.</figcaption></figure>
+
 ## Miniaturas de YouTube
 
 Todas mis miniaturas salen de Canva. Es el caso perfecto: una pieza que tiene que llamar la atención, se hace en un rato y se repite con la misma estructura en cada vídeo.
