@@ -1,6 +1,6 @@
 ---
-titulo: "ChatGPT, Gemini o Claude: qué IA usar si eres creativo"
-descripcion: "Comparativa de las tres grandes IA generalistas para diseñadores, ilustradores y creativos: para qué sirve cada una, cuánto cuesta y cuál uso yo a diario."
+titulo: "Claude vs ChatGPT vs Gemini: qué IA usar si eres creativo"
+descripcion: "Claude vs ChatGPT vs Gemini para diseñadores, ilustradores y creativos: para qué sirve cada una, cuánto cuesta y cuál uso yo a diario."
 fase: crear
 subcategoria: ia-diseno
 tipo: comparativa
