@@ -4,7 +4,7 @@ import { articulos } from '../data/articulos.js';
 export function GET({ site }) {
   const rutas = [
     '/', '/calculadoras/', '/calculadoras/tarifa-freelance/', '/calculadoras/cuota-autonomos/', '/calculadoras/iva-irpf-factura/',
-    '/como-probamos/', '/sobre-el-autor/', '/afiliacion/',
+    '/como-analizo/', '/sobre-el-autor/', '/afiliacion/',
     '/aviso-legal/', '/privacidad/', '/cookies/',
     ...fases.map((f) => `/${f.slug}/`),
     ...fases.flatMap((f) => f.subcategorias.filter((s) => articulos.some((a) => a.fase === f.slug && a.subcategoria === s.slug)).map((s) => `/${f.slug}/${s.slug}/`))

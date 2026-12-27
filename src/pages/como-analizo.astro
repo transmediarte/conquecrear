@@ -1,0 +1,67 @@
+---
+import Pagina from '../layouts/Pagina.astro';
+import { protocolos } from '../data/protocolos.js';
+let n = 0;
+---
+<Pagina titulo="Cómo analizo las herramientas" antetitulo="Método y política de reseñas" descripcion="Cómo pruebo y analizo las herramientas de Con Qué Crear: política de reseñas, afiliación, método de pruebas y protocolos por categoría.">
+  <p>Antes de recomendarte una herramienta, la uso. En esta página explico cómo lo hago: de dónde salen los productos que analizo, cómo funciona la afiliación, qué pruebas hago y cómo puntúo. Así puedes juzgar por ti mismo si lo que lees es fiable. Si eres de una marca, aquí tienes también las condiciones con las que trabajo. Y si das clase, es un método que puedes comprobar y replicar con tus alumnos.</p>
+
+  <nav aria-label="En esta página" style="margin:28px 0; padding:20px 24px; border:2px solid var(--tinta); border-radius:20px; background:#fff">
+    <strong>En esta página</strong>
+    <ul style="margin:10px 0 0">
+      <li><a href="#politica">Política de reseñas</a></li>
+      <li><a href="#afiliacion">Afiliación y transparencia</a></li>
+      <li><a href="#metodo">Cómo pruebo</a></li>
+      <li><a href="#protocolos">Protocolos por categoría</a></li>
+      <li><a href="#marcas">Para marcas</a></li>
+    </ul>
+  </nav>
+
+  <h2 id="politica">Política de reseñas</h2>
+  <p>Las herramientas que analizo llegan de tres formas: las compro o las pago con mi dinero, las uso con licencias que tengo por mi trabajo como docente, o me las prestan o ceden las marcas. En cada análisis indico de cuál de las tres se trata, porque es un dato que te ayuda a leerlo.</p>
+  <p>Ninguna marca revisa ni aprueba mis textos antes de publicarlos. Que me presten un producto no compra una opinión favorable: si algo no me convence, lo digo, igual que si lo hubiera comprado yo.</p>
+  <p>Pruebo cada herramienta durante un tiempo de uso real antes de escribir sobre ella. No hago análisis a partir de fichas técnicas ni de notas de prensa. Cuando doy un dato que no he podido comprobar yo, como la gama de color de una pantalla, que exige un colorímetro que no tengo, lo atribuyo a su fuente, que normalmente es el fabricante.</p>
+  <p>El sello <strong>Probado de verdad</strong> significa dos cosas: que he usado la herramienta yo, y que lo que afirmo se puede ver en fotos, capturas o vídeos propios.</p>
+  <p>Todos los análisis llevan fecha, y los actualizo cuando cambia algo importante, como el precio, la versión o las funciones. En la cabecera de cada uno verás la fecha de la última actualización.</p>
+
+  <h2 id="afiliacion">Afiliación y transparencia</h2>
+  <p>Algunos enlaces de la web son de afiliado: si compras o contratas algo a través de ellos, recibo una comisión y tú no pagas más. En algunos casos, incluso tienes un descuento.</p>
+  <p>Los enlaces de afiliado no deciden qué recomiendo. Cuando la mejor opción es una herramienta gratuita o una marca sin programa de afiliados, la recomiendo igual. Cada página con enlaces de afiliado lo indica de forma visible, y tienes todos los detalles en <a href="/afiliacion/">cómo se financia la web</a>.</p>
+
+  <h2 id="metodo">Cómo pruebo</h2>
+  <p>Para cada categoría de herramientas preparo un banco de pruebas: las mismas pruebas, con el mismo protocolo, para todos los productos. Así cada análisis se puede comparar con los demás de su categoría, y cada producto nuevo actualiza la comparativa general.</p>
+  <p>En cada prueba anoto siempre las mismas condiciones: la fecha, el sistema operativo, la versión del software o del driver, el precio en la fecha de la prueba y la procedencia del producto. Y una regla que no me salto: solo afirmo lo que puedo enseñar. Si un resultado no se puede ver en una foto, una captura o un vídeo, no lo doy como hecho.</p>
+  <p>No pongo una nota global única, porque esconde matices: una tableta puede ser excelente para entintar y floja en color, y una sola cifra no lo cuenta. Puntúo por bloques, del 1 al 5, y cierro cada análisis con un veredicto por perfil, para estudiantes, aficionados y profesionales, y con una valoración de la relación calidad-precio según el precio en la fecha de la prueba.</p>
+  <p>Este método lo aplico a partir de diciembre de 2026. Los análisis publicados antes se irán adaptando a él a medida que los actualice.</p>
+
+  <h2 id="protocolos">Protocolos por categoría</h2>
+  <p>Cada categoría tiene su propio protocolo. Estos son los que tengo publicados:</p>
+
+  {protocolos.map((p) => (
+    <section id={p.id} style="margin-top:24px">
+      <h3>{p.nombre}</h3>
+      <p>{p.intro}</p>
+      <div style="overflow-x:auto">
+        <table>
+          <thead><tr><th scope="col">Bloque</th><th scope="col">Pruebas</th></tr></thead>
+          <tbody>
+            {p.bloques.map((b) => (
+              <tr>
+                <th scope="row" style="vertical-align:top; white-space:nowrap; background:var(--verde-suave); color:var(--tinta)">{b.nombre}{b.nota && <><br /><span style="font-weight:400; font-size:14px">({b.nota})</span></>}</th>
+                <td>
+                  <ol start={n + 1} style="margin:0; padding-left:22px">
+                    {b.pruebas.map(([titulo, texto]) => { n++; return <li style="margin-bottom:8px"><strong>{titulo}</strong>: {texto}</li>; })}
+                  </ol>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {p.exclusivas && <p>{p.exclusivas}</p>}
+    </section>
+  ))}
+
+  <h2 id="marcas">Para marcas</h2>
+  <p>Si quieres que pruebe un producto o una licencia de tu marca, se aplican estas mismas condiciones y ninguna otra: lo pruebo con el protocolo de su categoría, indico que me lo has prestado o cedido y no envío el texto para su revisión antes de publicarlo. Puedes escribirme a <a href="mailto:sergio@transmediarte.com">sergio@transmediarte.com</a>.</p>
+</Pagina>

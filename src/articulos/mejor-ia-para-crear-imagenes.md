@@ -5,7 +5,7 @@ fase: crear
 subcategoria: ia-diseno
 tipo: comparativa
 fecha: 2026-12-09
-actualizado: 2026-12-09
+actualizado: 2026-12-27
 destacado: false
 probado: true
 veredicto: "Nano Banana si puedo, Midjourney para lo más estético. Freepik si quieres muchos modelos en un solo sitio. Firefly, ni pagándola."
@@ -44,7 +44,7 @@ Para la mayoría de la gente, basta con la versión gratuita de Gemini. Si la us
 
 ## Midjourney: la otra grande
 
-Midjourney sigue siendo la referencia en estética: luz, composición y acabado. Si buscas una imagen que impresione a la primera, con un estilo muy cuidado, es la mejor. Hoy funciona desde su web, sin necesidad de Discord, y su modelo actual, la versión 8, incluye un editor para cambiar partes de la imagen.
+Midjourney sigue siendo la referencia en estética: luz, composición y acabado. Si buscas una imagen que impresione a la primera, con un estilo muy cuidado, es la mejor. Hoy funciona desde su web, sin necesidad de Discord, y su modelo actual, la V9, ha recortado mucho la distancia con Nano Banana. Lo cuento a fondo en mi [análisis de Midjourney V9](/crear/ia-diseno/midjourney-analisis/).
 
 No tiene plan gratuito. El plan Basic cuesta 10 dólares al mes y el Standard 30, con un 20 % de descuento si pagas el año por adelantado. A partir de Standard tienes generaciones ilimitadas en modo lento, y todos los planes de pago permiten uso comercial.
 
