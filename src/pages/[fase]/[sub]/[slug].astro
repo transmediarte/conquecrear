@@ -36,7 +36,7 @@ const relleno = articulos.filter((a) => a.slug !== articulo.slug && a.fase === a
 relacionados.push(...relleno);
 relacionados.splice(3);
 ---
-<Base titulo={articulo.titulo} descripcion={articulo.descripcion} imagen={articulo.imagen} imagenAlt={articulo.imagenAlt} faseActiva={articulo.fase} tipoOg="article" esquema={esquemaArt} migas={[{ nombre: 'Inicio', url: '/' }, { nombre: fase.nombre, url: `/${fase.slug}/` }, { nombre: sub?.nombre, url: `/${fase.slug}/${sub?.slug}/` }, { nombre: articulo.titulo, url: articulo.url }]}>
+<Base titulo={articulo.tituloSeo || articulo.titulo} descripcion={articulo.descripcion} imagen={articulo.imagen} imagenAlt={articulo.imagenAlt} faseActiva={articulo.fase} tipoOg="article" esquema={esquemaArt} migas={[{ nombre: 'Inicio', url: '/' }, { nombre: fase.nombre, url: `/${fase.slug}/` }, { nombre: sub?.nombre, url: `/${fase.slug}/${sub?.slug}/` }, { nombre: articulo.titulo, url: articulo.url }]}>
   <article class="contenedor" style="padding-top:24px; padding-bottom:56px">
     <header style="display:flex; flex-direction:column; gap:18px; max-width:860px">
       <nav class="migas" aria-label="Ruta"><a href="/">Inicio</a> / <a href={`/${fase.slug}/`}>{fase.nombre}</a> / <a href={`/${fase.slug}/${sub?.slug}/`}>{sub?.nombre}</a></nav>
