@@ -51,7 +51,7 @@ Mis consejos para que no te pille por sorpresa:
 
 - **Premium — desde %%precio:hostinger:premium%%/mes** (renueva a %%renovacion:hostinger:premium%%/mes). Suficiente para un portfolio, una web personal o la de un pequeño estudio. Incluye dominio gratuito el primer año.
 - **Unlimited — desde %%precio:hostinger:unlimited%%/mes** (renueva a %%renovacion:hostinger:unlimited%%/mes). El equivalente al Business Web Hosting que uso yo: desde julio de 2026 Hostinger lo vende con el nombre Unlimited. Más recursos, copias de seguridad diarias y la posibilidad de alojar aplicaciones Node.js. Es el adecuado si gestionas varias webs de clientes o quieres proyectos más ambiciosos.
-- **Cloud Startup — desde %%precio:hostinger:cloud%%/mes** (renueva a %%renovacion:hostinger:cloud%%/mes). Para webs con mucho tráfico o tiendas que necesitan recursos garantizados.
+- **Pro (cloud hosting) — desde %%precio:hostinger:cloud%%/mes** (renueva a %%renovacion:hostinger:cloud%%/mes). Para webs con mucho tráfico o tiendas que necesitan recursos garantizados.
 
 *Precios comprobados el %%fecha:hostinger%%, %%nota:hostinger%%. Fíjate en la diferencia entre el precio de oferta y el de renovación: es justo lo que te comentaba antes.*
 
