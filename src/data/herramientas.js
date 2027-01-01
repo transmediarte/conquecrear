@@ -12,20 +12,20 @@ export const herramientas = {
     nombre: 'Hostinger',
     web: 'https://www.hostinger.com/es/precios',
     enlace: null, // PENDIENTE: enlace del programa de recomendados/afiliados
-    comprobado: '2026-12-08',
+    comprobado: '2027-01-01',
     nota: 'sin IVA, contratando 48 meses',
     planes: {
       single: { nombre: 'Single', precio: 1.49, renovacion: 6.99 },
-      premium: { nombre: 'Premium', precio: 1.79, renovacion: 9.99 },
-      unlimited: { nombre: 'Unlimited', precio: 2.49, renovacion: 16.99 },
-      cloud: { nombre: 'Cloud Startup', precio: 7.99, renovacion: 23.99 }
+      premium: { nombre: 'Premium', precio: 1.99, renovacion: 9.99 },
+      unlimited: { nombre: 'Unlimited', precio: 2.99, renovacion: 16.99 },
+      cloud: { nombre: 'Pro', precio: 6.99, renovacion: 23.99 } // antes «Cloud Startup»; Hostinger lo llama ahora Pro (cloud)
     }
   },
   metricool: {
     nombre: 'Metricool',
     web: 'https://metricool.com/es/premium/',
     enlace: "https://i.mtr.cool/conquecrear",
-    comprobado: '2026-12-08',
+    comprobado: '2027-01-01',
     nota: 'sin IVA, con pago anual',
     planes: {
       free: { nombre: 'Free', precio: 0 },
